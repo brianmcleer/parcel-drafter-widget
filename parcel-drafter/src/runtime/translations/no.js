@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverse lastet fra valgte pakkelinjer.",
         editLoadedNoPolygon: "Traverse lastet, men ingen eksisterende pakke polygon ble funnet her. Lagring vil legge til en ny polygon i stedet for å oppdatere en.",
         noLayersConfigured: "Konfigurer minst ett mållag i elementinnstillingene før du lagrer.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Lagret {lines} linjer og {points} poeng.",
         saveFailed: "Lagring mislyktes. Sjekk konsol- og lagrettighetene.",
         polygonSaved: "Parcel polygon opprettet.",

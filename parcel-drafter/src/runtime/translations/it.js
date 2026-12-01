@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverso caricato da linee di pacchi selezionate.",
         editLoadedNoPolygon: "Traverso caricato, ma nessun poligono di pacco esistente è stato trovato qui. Il risparmio aggiungerà un nuovo poligono invece di aggiornarne uno.",
         noLayersConfigured: "Configurare almeno uno strato di destinazione nelle impostazioni del widget prima di salvare.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Salvataggio {lines} linee e {points} punti.",
         saveFailed: "Salva fallita. Controllare le autorizzazioni della console e dello strato.",
         polygonSaved: "Poligono di Parcel creato.",

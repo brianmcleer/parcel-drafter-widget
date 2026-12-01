@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Траверс загружается с выбранных линий посылок.",
         editLoadedNoPolygon: "Траверс загружен, но здесь не было найдено ни одного полигона. Экономия добавит новый полигон вместо обновления.",
         noLayersConfigured: "Настройка по меньшей мере одного целевого слоя в настройках виджета перед сохранением.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Спасенный {lines} линии и {points} очки.",
         saveFailed: "Спасти не удалось. Проверьте разрешения консоли и уровня.",
         polygonSaved: "Создан участок полигона.",

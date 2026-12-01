@@ -226,6 +226,7 @@ points are not tracked by object id), so points are only created on first save.
 
 ## Changelog
 
+- **2026-12-01, 1.8.5**: Save no longer reports that no target layers are configured when they are. The widget now creates the layer data sources itself instead of relying on another widget or the map to have loaded them, and a separate message covers layers that are configured but cannot be loaded.
 - **2026-09-17, 1.8.1**: Packaging: the Visual Studio editor shims are no longer in the release zip.
 
 ## Localization verification

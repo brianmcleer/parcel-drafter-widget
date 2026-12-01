@@ -80,6 +80,7 @@ export default {
   editLoaded: 'Traverse loaded from selected parcel lines.',
   editLoadedNoPolygon: 'Traverse loaded, but no existing parcel polygon was found here. Saving will add a new polygon instead of updating one.',
   noLayersConfigured: 'Configure at least one target layer in the widget settings before saving.',
+  layersNotLoaded: 'The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.',
   saveSuccess: 'Saved {lines} lines and {points} points.',
   saveFailed: 'Save failed. Check the console and layer permissions.',
   polygonSaved: 'Parcel polygon created.',

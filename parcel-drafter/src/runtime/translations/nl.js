@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverse geladen van geselecteerde pakketlijnen.",
         editLoadedNoPolygon: "Traverse geladen, maar er is hier geen bestaande veelhoek gevonden. Opslaan zal een nieuwe veelhoek toevoegen in plaats van het bijwerken van een.",
         noLayersConfigured: "Configureer ten minste één doellaag in de widget-instellingen voordat u opslaat.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Opgeslagen {lines} lijnen en {points} punten.",
         saveFailed: "Opslaan is mislukt. Controleer de console en laagrechten.",
         polygonSaved: "Parcel veelhoek gecreëerd.",

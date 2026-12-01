@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Trawers załadowany z wybranych linii paczek.",
         editLoadedNoPolygon: "Podróż załadowana, ale nie znaleziono tu istniejącego wielokąta. Zapisywanie doda nowy wielokąt zamiast aktualizacji.",
         noLayersConfigured: "Konfiguracja co najmniej jednej warstwy docelowej w ustawieniach widżetu przed zapisaniem.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Uratowana {lines} linie oraz {points} punkty.",
         saveFailed: "Zapisz nieudany. Sprawdź ustawienia konsoli i warstw.",
         polygonSaved: "Powstał wielokąt Parcel.",

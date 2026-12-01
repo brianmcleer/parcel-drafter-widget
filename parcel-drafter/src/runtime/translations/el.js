@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Τράβερς φορτωμένο από επιλεγμένες γραμμές δεμάτων.",
         editLoadedNoPolygon: "Τράβερς φορτωμένο, αλλά δεν υπάρχει πολυγώνο δεμάτων εδώ. Η αποθήκευση θα προσθέσει ένα νέο πολύγωνο αντί να ενημερώσει ένα.",
         noLayersConfigured: "Configure τουλάχιστον ενός στρώματος στόχου στις ρυθμίσεις γραφικού συστατικού πριν από την αποθήκευση.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Αποθήκευση {lines} γραμμές και {points} Σημεία.",
         saveFailed: "Αποτυχία αποθήκευσης. Ελέγξτε τις άδειες κονσόλας και στρώματος.",
         polygonSaved: "Το πολύγωνο Parcel δημιουργήθηκε.",

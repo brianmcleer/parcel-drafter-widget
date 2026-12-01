@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverse încărcate din liniile de colete selectate.",
         editLoadedNoPolygon: "Traversul încărcat, dar nu a fost găsit niciun poligon existent. Salvarea va adăuga un nou poligon în loc de actualizare unul.",
         noLayersConfigured: "Configurează cel puțin un strat țintă în setările widget înainte de a salva.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Salvat {lines} linii și {points} puncte.",
         saveFailed: "Salvare eșuată. Verificați consola și permisiuni strat.",
         polygonSaved: "Poligon de parchet creat.",

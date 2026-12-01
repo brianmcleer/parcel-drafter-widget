@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "טרף טעון מקווי חבילה נבחרים.",
         editLoadedNoPolygon: "טרף טעון, אבל לא נמצאו כאן פוליגון. חיסכון יוסיף פוליגון חדש במקום לעדכן אחד.",
         noLayersConfigured: "הגדר לפחות שכבת יעד אחת בהגדרות הווידג'ט לפני החיסכון.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "להציל {lines} קווים ו {points} נקודות.",
         saveFailed: "להציל נכשל. בדוק את אישורי הקונסולה והשכבות.",
         polygonSaved: "פול פוליגון נוצר.",

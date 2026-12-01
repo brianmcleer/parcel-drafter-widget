@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "A kiválasztott csomagvonalakról betölthető traverse.",
         editLoadedNoPolygon: "Traverse betöltve, de nem található meglévő csomag sokszög itt. A megtakarítás egy új sokszöget ad hozzá, ahelyett, hogy frissítené.",
         noLayersConfigured: "A mentés előtt állítsa be legalább egy célréteget a widget beállításaiban.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Mentett {lines} és {points} pont.",
         saveFailed: "A mentés sikertelen. Ellenőrizze a konzol és réteg engedélyek.",
         polygonSaved: "Parcel sokszög létrehozva.",

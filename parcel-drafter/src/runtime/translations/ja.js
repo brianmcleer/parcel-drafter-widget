@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "選択された小包ラインから積み込まれる横断。",
         editLoadedNoPolygon: "トラバースがロードされましたが、現行のパーセルポリゴンが見つかりませんでした。 保存すると、更新する代わりに新しいポリゴンを追加します。",
         noLayersConfigured: "保存する前にウィジェット設定で少なくとも1つのターゲットレイヤーを設定します。",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "保存済み {lines} ラインおよびライン {points} ポイント.",
         saveFailed: "失敗したまま保存します。 コンソールとレイヤー権限を確認します。",
         polygonSaved: "Parcel ポリゴンが作成されました。",

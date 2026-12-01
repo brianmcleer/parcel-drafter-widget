@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverss ielādēts no izvēlētajām paku līnijām.",
         editLoadedNoPolygon: "Traverss ielādēts, bet šeit netika atrasts eksistējošs paku daudzstūris. Saglabāšana pievienos jaunu daudzstūri, nevis atjauninās vienu.",
         noLayersConfigured: "Pirms saglabāšanas konfigurēt vismaz vienu mērķa slāni logdaļu iestatījumos.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Saglabāts {lines} līnijas un {points} punktus.",
         saveFailed: "Neizdevās saglabāt. Pārbaudiet konsoles un slāņa atļaujas.",
         polygonSaved: "Izveidots Parcel poligons.",

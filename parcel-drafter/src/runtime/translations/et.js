@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "valitud pakiliinidelt laaditud rist.",
         editLoadedNoPolygon: "Traverse laaditud, kuid olemasolevat paki hulknurka siin ei leitud. Salvestamine lisab uue hulknurga selle uuendamise asemel.",
         noLayersConfigured: "Seadista enne salvestamist vidina seadistustes vähemalt üks sihtkiht.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Päästsin {lines} jooned {points} punkte.",
         saveFailed: "Salvestamine nurjus. Kontrollige konsooli ja kihi õigusi.",
         polygonSaved: "Paki hulknurk loodud.",

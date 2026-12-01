@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverso cargado de líneas de paquetes seleccionadas.",
         editLoadedNoPolygon: "Traverso cargado, pero no se encontró polígono de paquete existente aquí. Ahorro añadirá un nuevo polígono en lugar de actualizar uno.",
         noLayersConfigured: "Configure al menos una capa de destino en la configuración del widget antes de guardar.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Guardado {lines} líneas y líneas {points} puntos.",
         saveFailed: "Salvar falló. Revise la consola y permisos de capa.",
         polygonSaved: "Parcel poligon creó.",

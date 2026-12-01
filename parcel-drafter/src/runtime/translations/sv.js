@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverse laddad från valda paketlinjer.",
         editLoadedNoPolygon: "Traverse laddades, men ingen befintlig paketpolygon hittades här. Spara kommer att lägga till en ny polygon istället för att uppdatera en.",
         noLayersConfigured: "Konfigurera minst ett målskikt i widgetinställningarna innan du sparar.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Sparad {lines} linjer och {points} poäng.",
         saveFailed: "Spara misslyckades. Kontrollera konsolen och lagerbehörigheterna.",
         polygonSaved: "Parcel polygon skapad.",

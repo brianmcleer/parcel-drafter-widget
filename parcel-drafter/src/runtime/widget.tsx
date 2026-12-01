@@ -1010,15 +1010,70 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
 
     // ------------------------------------------------------------ save
 
+    /** Resolve a configured data source id to a loaded FeatureLayer.
+     *
+     *  Experience Builder creates data sources on demand. A layer picked in the widget
+     *  settings exists only as a useDataSources entry until something asks for it, so
+     *  getDataSource() alone returns nothing unless another widget or the map happened
+     *  to create it first. That made a correctly configured widget report that no
+     *  target layers were configured (seen on Developer Edition 1.17 against an
+     *  enterprise geodatabase feature service). Each step below is a wider net than
+     *  the one before it, and every failure is logged with the reason. */
     async resolveLayer(dsId: string): Promise<__esri.FeatureLayer | null> {
         if (!dsId) return null
-        const ds: any = DataSourceManager.getInstance().getDataSource(dsId)
-        if (!ds) return null
-        if (ds.layer) return ds.layer
-        if (ds.createJSAPILayerByDataSource) {
-            try { return await ds.createJSAPILayerByDataSource() } catch { return null }
+        const dsm: any = DataSourceManager.getInstance()
+        let ds: any = dsm.getDataSource(dsId)
+
+        if (!ds) {
+            // 1) create it from this widget's own useDataSources entry
+            const uds = (this.props.useDataSources as any)?.find?.((u: any) => u?.dataSourceId === dsId)
+            try {
+                if (uds && typeof dsm.createDataSourceByUseDataSource === 'function') {
+                    ds = await dsm.createDataSourceByUseDataSource(uds)
+                }
+            } catch (e) {
+                console.warn('ParcelDrafter: could not create the data source from useDataSources', dsId, e)
+            }
+            // 2) create it by id from the app config
+            if (!ds && typeof dsm.createDataSource === 'function') {
+                try { ds = await dsm.createDataSource(dsId) } catch (e) {
+                    console.warn('ParcelDrafter: could not create the data source by id', dsId, e)
+                }
+            }
         }
-        return null
+        if (!ds) {
+            console.warn('ParcelDrafter: data source not found in this app', dsId)
+            return null
+        }
+
+        let layer: any = ds.layer ?? null
+        if (!layer && typeof ds.createJSAPILayerByDataSource === 'function') {
+            try { layer = await ds.createJSAPILayerByDataSource() } catch (e) {
+                console.warn('ParcelDrafter: createJSAPILayerByDataSource failed', dsId, e)
+            }
+        }
+        // 3) last resort: build the layer straight from the service URL
+        if (!layer) {
+            const url: string = ds.url ?? ds.getDataSourceJson?.()?.url
+            if (url) {
+                try {
+                    const [FeatureLayer] = await loadArcGISJSAPIModules(['esri/layers/FeatureLayer'])
+                    layer = new FeatureLayer({ url })
+                } catch (e) {
+                    console.warn('ParcelDrafter: could not build a layer from the service URL', url, e)
+                }
+            }
+        }
+        if (!layer) {
+            console.warn('ParcelDrafter: no layer could be resolved for data source', dsId)
+            return null
+        }
+        // fields and spatialReference are read right after this, so the layer must be loaded
+        try { await layer.load?.() } catch (e) {
+            console.warn('ParcelDrafter: target layer failed to load', dsId, e)
+            return null
+        }
+        return layer
     }
 
     onSave = async (): Promise<void> => {
@@ -1032,7 +1087,14 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
                 this.resolveLayer(this.props.config.polygonLayerDsId)
             ])
             if (!pointLayer && !lineLayer && !polygonLayer) {
-                this.setState({ saving: false, message: { text: this.nls('noLayersConfigured'), type: 'error' } })
+                // Two different problems that used to share one message: nothing picked
+                // in the settings, or layers picked but not loadable at run time.
+                const cfg = this.props.config
+                const anyConfigured = !!(cfg.pointLayerDsId || cfg.lineLayerDsId || cfg.polygonLayerDsId)
+                this.setState({
+                    saving: false,
+                    message: { text: this.nls(anyConfigured ? 'layersNotLoaded' : 'noLayersConfigured'), type: 'error' }
+                })
                 return
             }
             const m = this.state.misclose

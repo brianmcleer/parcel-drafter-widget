@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Travessia carregada de linhas selecionadas.",
         editLoadedNoPolygon: "Traverse carregada, mas nenhum polígono existente foi encontrado aqui. Salvar vai adicionar um novo polígono em vez de atualizar um.",
         noLayersConfigured: "Configure pelo menos uma camada alvo nas configurações do widget antes de salvar.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Salvo. {lines} Linhas e {points} Pontos.",
         saveFailed: "O salvamento falhou. Verifique as permissões do console e da camada.",
         polygonSaved: "Polígono Parcel criado.",

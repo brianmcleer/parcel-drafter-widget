@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverse geladen von ausgewählten Paketlinien.",
         editLoadedNoPolygon: "Traverse geladen, aber kein vorhandenes Paketpolygon wurde hier gefunden. Durch das Speichern wird ein neues Polygon hinzugefügt, anstatt eines zu aktualisieren.",
         noLayersConfigured: "Konfigurieren Sie vor dem Speichern mindestens eine Zielschicht in den Widget-Einstellungen.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Gerettet {lines} Leitungen und {points} Punkte.",
         saveFailed: "Save failed. Überprüfen Sie die Berechtigungen für Konsole und Layer.",
         polygonSaved: "Paketpolygon erstellt.",

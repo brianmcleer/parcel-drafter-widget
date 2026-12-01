@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Перевантажено з вибраних ліній посилок.",
         editLoadedNoPolygon: "Навантажений лоток, але тут не знайдено існуючої посилки. Збереження додасть новий полігон замість оновлення.",
         noLayersConfigured: "Налаштування принаймні одного цільового шару в налаштуваннях віджету перед збереженням.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Смоктати {lines} лінії і {points} точок.",
         saveFailed: "Збережіть не вдалося. Перевірити консоль і шар дозволів.",
         polygonSaved: "Створено полігон Парсель.",

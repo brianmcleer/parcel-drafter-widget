@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverse dimuat dari baris paket yang dipilih.",
         editLoadedNoPolygon: "Traverse dimuat, tapi tidak ada paket poligon ditemukan di sini. Menyimpan akan menambahkan poligon baru bukannya mengupdate satu.",
         noLayersConfigured: "Atur paling tidak satu lapis target di pengaturan widget sebelum menyimpan.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Tersimpan {lines} garis dan {points} Poin.",
         saveFailed: "Simpan gagal. Periksa perizinan konsol dan lapis.",
         polygonSaved: "Poligon parcel dibuat.",

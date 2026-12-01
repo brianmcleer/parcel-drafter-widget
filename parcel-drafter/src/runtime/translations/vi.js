@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverse đã nạp đạn từ các dòng bưu kiện đã chọn.",
         editLoadedNoPolygon: "Traverse đã nạp đạn, nhưng không tìm thấy đa giác có sẵn ở đây. Tiết kiệm sẽ thêm một đa giác mới thay vì cập nhật một.",
         noLayersConfigured: "Cấu hình ít nhất một lớp mục tiêu trong thiết lập ô điều khiển trước khi lưu.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Đã lưu {lines} dòng và {points} điểm.",
         saveFailed: "Lỗi lưu. Kiểm tra bảng điều khiển và cấp quyền.",
         polygonSaved: "Đa giác Parcel được tạo ra.",

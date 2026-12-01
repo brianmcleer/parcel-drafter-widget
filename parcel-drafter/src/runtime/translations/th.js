@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "เทรเวอร์ถูกโหลดจากบรรทัดของพัสดุที่เลือก",
         editLoadedNoPolygon: "Traver ถูกโหลดแล้ว แต่ไม่พบรูปหลายเหลี่ยมของแพกเกจที่มีอยู่ที่นี่ การบันทึกจะเพิ่มรูปหลายเหลี่ยมใหม่แทนการปรับปรุง",
         noLayersConfigured: "ปรับแต่งเลเยอร์เป้าหมายอย่างน้อยหนึ่งชั้นในการตั้งค่าวิดเจ็ต ก่อนที่จะบันทึก",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "บันทึก {lines} เส้นและ {points} จุด",
         saveFailed: "การบันทึกล้มเหลว โปรดตรวจสอบสิทธิ์ของคอนโซลและชั้นใน",
         polygonSaved: "สี่เหลี่ยมรูปหลายเหลี่ยมที่สร้าง",

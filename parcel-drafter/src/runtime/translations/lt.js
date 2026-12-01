@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Keliauti pakrautas iš pasirinktų siuntinių linijų.",
         editLoadedNoPolygon: "Keliauti pakrautas, bet esamų siuntinių daugiakampis čia nebuvo rasta. Išsaugant bus pridėti naują daugiakampį, o ne atnaujinti vieną.",
         noLayersConfigured: "Konfigūruoti bent vieną tikslinį sluoksnį valdiklio nustatymuose prieš įrašant.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Išsaugota {lines} linijos ir {points} taškai.",
         saveFailed: "Išsaugoti nepavyko. Patikrinkite konsolės ir sluoksnio leidimus.",
         polygonSaved: "Parcel daugiakampis sukurtas.",

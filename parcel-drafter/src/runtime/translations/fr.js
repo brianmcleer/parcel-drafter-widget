@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverse chargée à partir de lignes de colis sélectionnées.",
         editLoadedNoPolygon: "Traverse chargée, mais aucun polygone de colis n'a été trouvé ici. Enregistrer ajoutera un nouveau polygone au lieu de le mettre à jour.",
         noLayersConfigured: "Configurez au moins un calque cible dans les paramètres du widget avant d'enregistrer.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Enregistrer {lines} lignes et {points} et des points.",
         saveFailed: "Sauver a échoué. Vérifiez les permissions de la console et du calque.",
         polygonSaved: "Parcelle polygone créée.",

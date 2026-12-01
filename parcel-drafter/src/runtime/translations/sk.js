@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverse načítaný z vybraných balíkových línií.",
         editLoadedNoPolygon: "Traverse načítaný, ale tu nebol nájdený žiadny existujúci polygón. Ukladanie pridá nový polygón namiesto aktualizácie.",
         noLayersConfigured: "Nastaviť aspoň jednu cieľovú vrstvu v nastaveniach widgetu pred uložením.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Uložené {lines} trate a {points} body.",
         saveFailed: "Uloženie zlyhalo. Skontrolujte povolenie konzoly a vrstvy.",
         polygonSaved: "Vytvorený polygón parcely.",

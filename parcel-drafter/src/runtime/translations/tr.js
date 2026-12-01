@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Seçilmiş parcel hatlarından yüklenmiştir.",
         editLoadedNoPolygon: "Traverse yüklendi, ancak mevcut parsel poligon burada bulunamadı. Tasarruf, birini güncellemek yerine yeni bir poligon ekleyecek.",
         noLayersConfigured: "Tasarruf etmeden önce en az bir hedef katmanı yapılandırın.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Saved Saved {lines} hatları ve hatları {points} puanlar.",
         saveFailed: "Kurtarılmadı. Konsol ve tabaka izinlerini kontrol edin.",
         polygonSaved: "Parcel poligon yarattı.",

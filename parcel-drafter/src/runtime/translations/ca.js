@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Travers carregat des de les línies de paquet seleccionat.",
         editLoadedNoPolygon: "S' ha carregat travers, però no s' ha trobat cap polígon de parcel· la existent aquí. Desar afegirà un nou polígon enlloc d' actualitzar- ne un.",
         noLayersConfigured: "Configura com a mínim una capa de destí a l' arranjament de l' estri abans de desar.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Desat {lines} línies i {points} Punts.",
         saveFailed: "Ha fallat el desat. Comproveu els permisos de la consola i la capa.",
         polygonSaved: "Polígon parel creat.",

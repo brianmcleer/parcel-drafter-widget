@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "محشوة من خطوط حزم مختارة.",
         editLoadedNoPolygon: "محمّلة بالعكس، لكنّه لم يعثر على مُعدّل الطرود الموجود هنا. الإنقاذ سيضيف بوليغون جديد بدلاً من تحديث واحد",
         noLayersConfigured: "نؤمن على الأقل طبقة مستهدفة واحدة في بيئات النوافذ قبل الإنقاذ",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "منقذ {lines} الخطوط والخطوط {points} نقاط",
         saveFailed: "إنقاذ فاشل تحقق من الرخصة والطبقات",
         polygonSaved: "تم صنع بوليغون بارسيل",

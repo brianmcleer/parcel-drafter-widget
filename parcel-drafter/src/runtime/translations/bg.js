@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Зарежда се от избрани колети.",
         editLoadedNoPolygon: "Заредена е, но тук не е открит колетен многоъгълник. Спестяването ще добави нов многоъгълник вместо актуализиране на един.",
         noLayersConfigured: "Настройване на поне един таргетен слой в настройките на джаджата преди запис.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Спасен {lines} линии и {points} точки.",
         saveFailed: "Грешка при запис. Проверете правата на конзолата и слой.",
         polygonSaved: "Създаден е многоъгълник.",

@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "선택된 소포 선에서 적재되는 Traverse.",
         editLoadedNoPolygon: "횡단이로드되었지만 기존 소포 폴리곤이 발견되지 않았습니다. 저축은 대신에 새로운 다각형을 추가할 것입니다.",
         noLayersConfigured: "저장하기 전에 위젯 설정에서 적어도 하나의 대상 레이어를 구성합니다.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "지원하다 {lines} 라인 및 {points} 이름 *",
         saveFailed: "저장 실패. 콘솔 및 레이어 권한 확인.",
         polygonSaved: "Parcel polygon 생성.",

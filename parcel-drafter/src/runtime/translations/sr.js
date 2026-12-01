@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Trasiranje ukrcano sa odabranih linija paketa.",
         editLoadedNoPolygon: "Transverzno učitan, ali nije pronađen postojeći poligon paketa. Ušteda će dodati novi poligon umesto ažuriranja jednog.",
         noLayersConfigured: "Podesite najmanje jedan ciljni sloj u podešavanjima grafičkog elementa pre spremanja.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Sačuvane {lines} linije i {points} tačke.",
         saveFailed: "Neuspjelo spremanje. Provjerite dozvole konzole i sloja.",
         polygonSaved: "Poligon za pakovanje stvoren.",

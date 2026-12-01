@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Travers indlæst fra valgte pakkelinjer.",
         editLoadedNoPolygon: "Travers ladt, men ingen eksisterende pakke polygon blev fundet her. Gemning vil tilføje en ny polygon i stedet for at opdatere en.",
         noLayersConfigured: "Indstil mindst et mållag i kontrolindstillingerne før du gemmer.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Gemt {lines} linjer og {points} Punkt.",
         saveFailed: "Gem mislykkedes. Tjek konsollen og lagrettighederne.",
         polygonSaved: "Parcel polygon skabt.",

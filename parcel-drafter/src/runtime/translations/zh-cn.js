@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "从选中的包裹行中装入 Traverse 。",
         editLoadedNoPolygon: "Traverse 已加载, 但这里没有找到现有的包裹多边形 。 保存会添加一个新的多边形而不是更新一个 。",
         noLayersConfigured: "保存前在部件设置中配置至少一个目标层 。",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "已保存 {lines} 线条和 {points} 点。",
         saveFailed: "保存失败 。 检查控制台和层层权限 。",
         polygonSaved: "创建 Parcel 多边形 。",

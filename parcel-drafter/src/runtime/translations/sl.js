@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Travers, naložen iz izbranih linij paketov.",
         editLoadedNoPolygon: "Traverse naložen, vendar tukaj ni bilo najdenega nobenega obstoječega mnogokotnika parcele. Shranjevanje bo namesto posodobitve dodalo nov poligon.",
         noLayersConfigured: "Nastavite vsaj eno ciljno plast v nastavitvah widget pred shranjevanjem.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Shranjeno {lines} črte in {points} točke.",
         saveFailed: "Shranjevanje ni uspelo. Preverite dovoljenja za konzolo in plast.",
         polygonSaved: "Parcelov poligon ustvarjen.",

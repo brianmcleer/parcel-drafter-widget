@@ -72,6 +72,7 @@ System.register([], function (e) {
         editLoaded: "Traverse ladattu valituista lohkoista.",
         editLoadedNoPolygon: "Traverse ladattu, mutta olemassa olevaa monikulmiota ei löytynyt. Tallennus lisää uuden monikulmion päivittämisen sijaan.",
         noLayersConfigured: "Määrittele vähintään yksi kohdekerros widget-asetuksissa ennen tallentamista.",
+        layersNotLoaded: "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.",
         saveSuccess: "Tallennettu {lines} linjat ja {points} pistettä.",
         saveFailed: "Tallennus epäonnistui. Tarkista konsoli ja kerrosoikeudet.",
         polygonSaved: "Parcel polygon luotu.",
