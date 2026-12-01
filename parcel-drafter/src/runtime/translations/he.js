@@ -190,6 +190,7 @@ System.register([], function (e) {
         helpTroubleSymbols: "קווים שמורים אינם מושכים עם צבעי השכבה: קוד הסוג הקו אינו ברשימת הערכים של השכבה. בקש מבעלי האפליקציה להתאים את סוגי הקו widget לשכבה.",
         helpTroubleSaveFailed: "חסוך נכשל: השכבה לא תאפשר לערוך. בדוק שאתה חתום והשכבות ניתנות לעריכה, ואז נסה שוב.",
         helpTroubleStackedPolygon: "יצירת חבילה משאירה פוליגון שני על גבי הישן: הווידגט לא מצא פוליגון קיים כאשר המעבר היה טעון, אז זה הוסיף אחד. המסר כאשר אתה טוען את המעבר אומר אם נמצא פוליגון. לחץ קרוב יותר לקו גבול של החבילה שוב לטעון אותו.",
+        helpTroubleLayers: "Save says the target layers could not be loaded: the layers are set up, but the app could not open them. Check that you are signed in and allowed to edit them, then try again. If it keeps happening, tell the app owner.",
         helpTroubleFields: "ערכים נשמרים חוזרים ריקים, או עריכה חוצה לא מוצא דבר: שמות השדה בהגדרות הווידג'ט אינם קיימים על השכבה. מכתבי ההון אינם חשובים, אך האיות עושה, ושכבה מתארחתת יכולה להשתמש בשמות שונים מאשר בשירות המפה שממנו הגיעו. פתח את הגדרות הווידג'ט ובחר שוב את השדות.",
         helpTroubleNoClicks: "קליקים מפה לא מוסיפים דבר: Digitize הוא כבוי או אין נקודת התחלה עדיין. הגדר את נקודת ההתחלה תחילה, ולאחר מכן הפעל את Digitize.",
         helpTroubleContact: "עדיין תקוע? צור קשר עם מחלקת GIS ולהזכיר את השם Parcel Dr After ואת היישום הזה.",

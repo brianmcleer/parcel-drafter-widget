@@ -190,6 +190,7 @@ System.register([], function (e) {
         helpTroubleSymbols: "Gemte linjer tegner ikke med lagfarverne: Linjetypekoden er ikke på lagets liste over værdier. Bed app-ejeren om at matche kontrollinjens typer til laget.",
         helpTroubleSaveFailed: "Gem mislykkedes: laget tillader måske ikke redigering. Kontroller, at du er logget ind og lagene er redigerbare, så prøv igen.",
         helpTroubleStackedPolygon: "At redigere en pakke efterlader en anden polygon oven på den gamle: widget ikke finde en eksisterende polygon, når traversen blev indlæst, så det tilføjede en. Beskeden når du indlæser traversen siger om en polygon blev fundet. Klik tættere på en grænse linje af pakken og indlæse det igen.",
+        helpTroubleLayers: "Save says the target layers could not be loaded: the layers are set up, but the app could not open them. Check that you are signed in and allowed to edit them, then try again. If it keeps happening, tell the app owner.",
         helpTroubleFields: "Gemte værdier kommer tom tilbage, eller Redigér traverse finder intet: feltnavnene i kontrolindstillingerne findes ikke på laget. Kapitalbreve betyder ikke noget, men stavning gør, og et hostet lag kan bruge andre navne end den korttjeneste, det kom fra. Åbn kontrolindstillingerne og vælg felterne igen.",
         helpTroubleNoClicks: "Kort klik tilføje intet: Digitize er slukket, eller der er ingen startpunkt endnu. Sæt startpunktet først, og slå Digitize til.",
         helpTroubleContact: "Sidder du stadig fast? Kontakt GIS Division og nævne Parcel Drafter navn og denne app.",

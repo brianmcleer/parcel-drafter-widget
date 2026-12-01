@@ -190,6 +190,7 @@ System.register([], function (e) {
         helpTroubleSymbols: "已保存的行不使用层色绘制:行类型代码不在层的值列表中. 要求应用程序所有者将部件行类型匹配到图层 。",
         helpTroubleSaveFailed: "保存失败: 层可能不允许编辑 。 检查您是否已经签名, 且可编辑图层, 然后再次尝试 。",
         helpTroubleStackedPolygon: "编辑一个包裹会在旧的包上留下第二个多边形:部件在装入横断面时没有找到现有的多边形,所以它添加了一个. 装入横断面时的信息显示是否找到多边形 。 点击靠近包裹的边界线并再次加载.",
+        helpTroubleLayers: "Save says the target layers could not be loaded: the layers are set up, but the app could not open them. Check that you are signed in and allowed to edit them, then try again. If it keeps happening, tell the app owner.",
         helpTroubleFields: "已保存的值是空的, 或者“ Edit traverse” 找不到任何信息 : 部件设置中的字段名称在图层上不存在 。 大写字母无关紧要,但拼写确实如此,一个主机层可以使用与其来自的地图服务不同的名称. 打开部件设置并再次选择字段 。",
         helpTroubleNoClicks: "地图点击没有添加任何内容: 数字化已关闭或还没有起点 。 先设定起始点,然后打开Digitize.",
         helpTroubleContact: "还卡住了? 联系GIS分部,并提及Parcel Draper名称和这个应用程序.",

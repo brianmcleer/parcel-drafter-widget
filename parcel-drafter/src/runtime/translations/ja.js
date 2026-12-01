@@ -190,6 +190,7 @@ System.register([], function (e) {
         helpTroubleSymbols: "保存された行はレイヤーの色で描画しません。 行型コードは、レイヤーの値のリストにはありません。 ウィジェットの行タイプをレイヤーに合わせるためにアプリの所有者に尋ねます。",
         helpTroubleSaveFailed: "保存失敗:レイヤーは編集を許可しないかもしれません。 サインインしてレイヤーが編集可能であることを確認し、もう一度お試しください。",
         helpTroubleStackedPolygon: "小包の編集は、古いものの上に第二のポリゴンを残します: ウィジェットは、トラバースがロードされたとき、既存のポリゴンが見つからなかったので、それは1を追加しました。 トラバースをロードするメッセージは、ポリゴンが見つかったかどうかを言います。 小包の境界線に近づくと、再びそれをロードします。",
+        helpTroubleLayers: "Save says the target layers could not be loaded: the layers are set up, but the app could not open them. Check that you are signed in and allowed to edit them, then try again. If it keeps happening, tell the app owner.",
         helpTroubleFields: "保存された値が空に戻り、 または traverse を編集すると、 ウィジェットの設定のフィールド名がレイヤーに存在しません。 キャピタルレターは問題ありませんが、スペルは行われ、ホストレイターは、マップサービスよりも異なる名前を使うことができます。 ウィジェットの設定を開き、もう一度フィールドを選択します。",
         helpTroubleNoClicks: "地図のクリックは何も追加しません: ディジタイズはオフですか、まだスタートポイントはありません。 スタートポイントを最初に設定し、ディジットをオンにします。",
         helpTroubleContact: "まだ立ち往生? GIS部門に連絡し、Parcel Drafter名とこのアプリに言及してください。",

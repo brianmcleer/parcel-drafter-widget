@@ -190,6 +190,7 @@ System.register([], function (e) {
         helpTroubleSymbols: "Uložené řádky nekreslí s barvou vrstvy: kód typu řádku není v seznamu hodnot vrstvy. Požádejte majitele aplikace, aby odpovídal typům widgetových linek k vrstvě.",
         helpTroubleSaveFailed: "Uložit selhalo: vrstva nesmí povolit úpravy. Zkontrolujte, zda jste přihlášeni a vrstvy jsou upravitelné, pak zkuste znovu.",
         helpTroubleStackedPolygon: "Upravování balíku zanechává druhý polygon na vrcholu starého: widget nenašel existující polygon, když traverse byl naložen, tak to přidal jeden. Zpráva, když načtete traverzu říká, zda byl nalezen polygon. Klikněte blíže k hraničnímu řádku balíku a znovu jej načíst.",
+        helpTroubleLayers: "Save says the target layers could not be loaded: the layers are set up, but the app could not open them. Check that you are signed in and allowed to edit them, then try again. If it keeps happening, tell the app owner.",
         helpTroubleFields: "Uložené hodnoty se vrací prázdné, nebo Upravit traverse nic nenajde: názvy polí v nastavení widget neexistují na vrstvě. Na velkých dopisech nezáleží, ale pravopis ano, a hostitelská vrstva může používat různá jména než mapový servis, ze kterého pochází. Otevřete nastavení widget a vyberte pole znovu.",
         helpTroubleNoClicks: "Mapové kliknutí nepřidává nic: Digitalizace je vypnutá nebo zatím není žádný výchozí bod. Nastavte počáteční bod, pak zapněte Digitizaci.",
         helpTroubleContact: "Pořád se zasekl? Kontaktujte GIS Division a zmiňte jméno Parcel Drafter a tuto aplikaci.",

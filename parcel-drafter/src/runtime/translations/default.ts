@@ -212,6 +212,7 @@ export default {
   helpTroubleSymbols: 'Saved lines do not draw with the layer colors: the line type code is not in the layer\'s list of values. Ask the app owner to match the widget line types to the layer.',
   helpTroubleSaveFailed: 'Save failed: the layer may not allow edits. Check that you are signed in and the layers are editable, then try again.',
   helpTroubleStackedPolygon: 'Editing a parcel leaves a second polygon on top of the old one: the widget did not find an existing polygon when the traverse was loaded, so it added one. The message when you load the traverse says whether a polygon was found. Click closer to a boundary line of the parcel and load it again.',
+  helpTroubleLayers: 'Save says the target layers could not be loaded: the layers are set up, but the app could not open them. Check that you are signed in and allowed to edit them, then try again. If it keeps happening, tell the app owner.',
   helpTroubleFields: 'Saved values come back empty, or Edit traverse finds nothing: the field names in the widget settings do not exist on the layer. Capital letters do not matter, but spelling does, and a hosted layer can use different names than the map service it came from. Open the widget settings and pick the fields again.',
   helpTroubleNoClicks: 'Map clicks add nothing: Digitize is off or there is no start point yet. Set the start point first, then turn on Digitize.',
   helpTroubleContact: 'Still stuck? Contact the GIS Division and mention the Parcel Drafter name and this app.',

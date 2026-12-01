@@ -190,6 +190,7 @@ System.register([], function (e) {
         helpTroubleSymbols: "Đường được lưu không vẽ với màu lớp: mã kiểu đường không nằm trong danh sách các giá trị của lớp. Yêu cầu người sở hữu ứng dụng khớp các kiểu dòng ô điều khiển vào lớp.",
         helpTroubleSaveFailed: "Lỗi lưu: lớp không cho phép sửa đổi. Hãy kiểm tra xem bạn đã ký tên vào và các lớp được chỉnh sửa, rồi thử lại.",
         helpTroubleStackedPolygon: "Sửa đổi một bưu kiện để lại đa giác thứ hai trên đầu trang cũ: thiết bị này không tìm thấy đa giác đã có khi tải, vì vậy nó thêm một đa giác. Thông điệp khi bạn tải đi qua cho biết liệu có tìm thấy đa giác không. Nhấn gần hơn vào một ranh giới của gói và nạp lại nó.",
+        helpTroubleLayers: "Save says the target layers could not be loaded: the layers are set up, but the app could not open them. Check that you are signed in and allowed to edit them, then try again. If it keeps happening, tell the app owner.",
         helpTroubleFields: "Giá trị đã lưu trở về rỗng, hoặc sửa đổi đi qua không tìm thấy gì: tên trường trong thiết lập ô điều khiển không tồn tại trên lớp. Thư vốn không quan trọng, nhưng chính tả thì có, và một lớp chủ có thể dùng tên khác với dịch vụ bản đồ của nó. Mở thiết lập ô điều khiển và chọn lại trường.",
         helpTroubleNoClicks: "Nhấn sơ đồ không thêm gì: chưa giảm độ đếm hoặc chưa có điểm khởi động. Đặt điểm bắt đầu trước, sau đó bật Dimitize.",
         helpTroubleContact: "Vẫn kẹt à? Liên lạc với đơn vị GIS và đề cập đến tên người chọn Parcel và ứng dụng này.",

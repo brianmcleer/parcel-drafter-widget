@@ -80,6 +80,7 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
         ...when(f.polygonLayer, 'helpTroubleNoPolygon'),
         ...when(f.polygonLayer, 'helpTroubleStackedPolygon'),
         ...when(f.lineLayer, 'helpTroubleSymbols'),
+        ...when(anyLayer, 'helpTroubleLayers'),
         ...when(anyLayer, 'helpTroubleFields'),
         ...when(anyLayer, 'helpTroubleSaveFailed'),
         t('helpTroubleNoClicks'),

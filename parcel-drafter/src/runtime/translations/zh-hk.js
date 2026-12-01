@@ -190,6 +190,7 @@ System.register([], function (e) {
         helpTroubleSymbols: "已儲存的行不用層面顏色畫 : 行型碼不在層面數值清單中 。 請應用程式擁有者將元件行類型匹配到層面 。",
         helpTroubleSaveFailed: "儲存失敗: 層面可能不允许編輯 。 請檢查您是否簽署, 且各層可編輯, 然後再試一次 。",
         helpTroubleStackedPolygon: "編輯套件在舊的套件上留下了第二個多边形 : 元件在載入過程時找不到现存的多边形, 所以它增加了一個 。 載入過道時的訊息顯示是否找到多边形 。 點擊靠近包裹的邊界線, 再加載它 。",
+        helpTroubleLayers: "Save says the target layers could not be loaded: the layers are set up, but the app could not open them. Check that you are signed in and allowed to edit them, then try again. If it keeps happening, tell the app owner.",
         helpTroubleFields: "已儲存的數值是空的, 或是 Edit transverse 找不到任何東西 : 元件設定中的字段名稱不存在於層面 。 大寫字母無關緊要, 但拼寫也無關緊要, 開啟元件設定, 再選取字段 。",
         helpTroubleNoClicks: "地圖點擊沒有增加任何: 數位化已關閉或尚未有起始點 。 先設定起始點, 然後啟動 Digitize 。",
         helpTroubleContact: "仍然卡住了? 聯系GIS分部,提到Parcel Draver的名字和這個應用程式。",
