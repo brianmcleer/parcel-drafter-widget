@@ -1155,6 +1155,13 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
             if (missing.length > 0) {
                 messageText += ' ' + this.nls('fieldsSkippedOnSave').replace('{fields}', missing.join(', '))
             }
+            // A layer the server refused gets its own sentence with the server's reason,
+            // instead of one generic "check permissions" for the whole save.
+            const refusedKey = { line: 'linesNotSaved', point: 'pointsNotSaved', polygon: 'polygonNotSaved' }
+            for (const e of result.errors) {
+                messageText += ' ' + this.nls(refusedKey[e.layer]).replace('{reason}', e.message)
+                messageType = 'error'
+            }
             this.setState({
                 saving: false,
                 editSession: null, // a completed edit save ends the session
@@ -1163,7 +1170,8 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
         } catch (err) {
             this.beacon?.error(err, 'save')
             console.error(err)
-            this.setState({ saving: false, message: { text: this.nls('saveFailed'), type: 'error' } })
+            const reason = (err as any)?.details?.messages?.[0] || (err as any)?.message || String(err)
+            this.setState({ saving: false, message: { text: this.nls('saveFailed').replace('{reason}', reason), type: 'error' } })
         }
     }
 

@@ -3,8 +3,8 @@
   "generator": "exb-i18n-kit",
   "parts": {
     "runtime": {
-      "en": "7db49b725fcc",
-      "keys": 197,
+      "en": "786a3f47862b",
+      "keys": 200,
       "hashes": {
         "widgetTitle": "b1baa8e86826",
         "selectMapWidget": "1e6d20c31d62",
@@ -77,7 +77,10 @@
         "noLayersConfigured": "c941a17a711d",
         "layersNotLoaded": "4b3d9bfc6e52",
         "saveSuccess": "aa47053172fb",
-        "saveFailed": "36040bdea9dc",
+        "saveFailed": "d2c03ae384b3",
+        "linesNotSaved": "84e0e769c61b",
+        "pointsNotSaved": "c79c895da395",
+        "polygonNotSaved": "2405735b08de",
         "polygonSaved": "98159c9e9f0e",
         "polygonUpdated": "c86ae223e636",
         "polygonAddedDuringEdit": "e1cc32d956c2",
@@ -191,7 +194,7 @@
         "helpTroubleTitle": "6f7fec3ff1e0",
         "helpTroubleNoPolygon": "bf3e662a0f35",
         "helpTroubleSymbols": "99a249283aaf",
-        "helpTroubleSaveFailed": "ab164afdcd44",
+        "helpTroubleSaveFailed": "8a9c74ae6ad1",
         "helpTroubleStackedPolygon": "092510486d8a",
         "helpTroubleLayers": "69270c8a80aa",
         "helpTroubleFields": "0a7e45095441",
@@ -206,16 +209,16 @@
       },
       "locales": {
         "ar": {
-          "file": "e0181dc9fce2",
+          "file": "b31db27613be",
           "counts": {
             "esri": 36,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -469,9 +472,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "إنقاذ فاشل تحقق من الرخصة والطبقات",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "إنقاذ فاشل تحقق من الرخصة والطبقات"
             },
             "polygonSaved": {
               "t": "تم صنع بوليغون بارسيل",
@@ -969,9 +972,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "إنقاذ فاشل، قد لا تسمح الطبقات تأكّدْ بأنّك موقّعُ في والطبقات قابل للتَقَيُّد، ثمّ حاولْ ثانيةً.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "إنقاذ فاشل، قد لا تسمح الطبقات تأكّدْ بأنّك موقّعُ في والطبقات قابل للتَقَيُّد، ثمّ حاولْ ثانيةً."
             },
             "helpTroubleStackedPolygon": {
               "t": "وتترك عملية تحرير حزمة واحدة أخرى على رأس القديمة: فالنبات لم يجد البوليغون الحالي عندما تم تحميل المقطع، لذلك أضاف واحدة. الرسالة عندما تُحمّلُ المقطعَ تَقُولُ إذا a بوليغون وُجِدَ. إقترب من خط الحدود للقطعة وحمله مرة أخرى",
@@ -1016,16 +1019,16 @@
           }
         },
         "bg": {
-          "file": "387216bcb508",
+          "file": "9bb5dd0e3c9b",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -1279,9 +1282,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Грешка при запис. Проверете правата на конзолата и слой.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Грешка при запис. Проверете правата на конзолата и слой."
             },
             "polygonSaved": {
               "t": "Създаден е многоъгълник.",
@@ -1779,9 +1782,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Грешка при запис: слойът не може да позволява редактиране. Проверете дали сте се подписали и слоевете могат да бъдат редактирани, след което опитайте отново.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Грешка при запис: слойът не може да позволява редактиране. Проверете дали сте се подписали и слоевете могат да бъдат редактирани, след което опитайте отново."
             },
             "helpTroubleStackedPolygon": {
               "t": "Редактиране на колет оставя втори многоъгълник в горната част на стария: джаджата не намери съществуващ многоъгълник, когато траверсът е зареден, така че той добави един. Съобщението, когато заредите кръстовището, показва дали е намерен многоъгълник. Кликнете по-близо до гранична линия на парцела и го заредете отново.",
@@ -1826,16 +1829,16 @@
           }
         },
         "bs": {
-          "file": "aec3539f6d0d",
+          "file": "141c377342c8",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 158,
-            "stale": 0,
-            "missing": 1
+            "machine": 156,
+            "stale": 2,
+            "missing": 4
           },
           "entries": {
             "widgetTitle": {
@@ -2089,9 +2092,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Neuspjelo snimanje. Provjerite dozvole za konzolu i slojeve.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Neuspjelo snimanje. Provjerite dozvole za konzolu i slojeve."
             },
             "polygonSaved": {
               "t": "Napravljen poligon paketa.",
@@ -2584,9 +2587,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Neuspjelo snimanje: sloj ne može dopustiti izmjene. Provjerite da li ste se prijavili i da li se slojevi mogu mijenjati, a zatim pokušajte ponovo.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Neuspjelo snimanje: sloj ne može dopustiti izmjene. Provjerite da li ste se prijavili i da li se slojevi mogu mijenjati, a zatim pokušajte ponovo."
             },
             "helpTroubleStackedPolygon": {
               "t": "Uređivanje paketa ostavlja drugi poligon na vrhu starog: grafički element nije pronašao postojeći poligon pri učitavanju trase, pa je dodao jedan. Poruka prilikom učitavanja trase kaže da li je pronađen poligon. Klikni bliže graničnoj liniji parcele i učitaj ga ponovo.",
@@ -2631,16 +2634,16 @@
           }
         },
         "ca": {
-          "file": "b6c08ad05565",
+          "file": "cf175a91d590",
           "counts": {
             "esri": 37,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 160,
-            "stale": 0,
-            "missing": 0
+            "machine": 158,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -2899,9 +2902,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Ha fallat el desat. Comproveu els permisos de la consola i la capa.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Ha fallat el desat. Comproveu els permisos de la consola i la capa."
             },
             "polygonSaved": {
               "t": "Polígon parel creat.",
@@ -3399,9 +3402,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Ha fallat en desar: la capa no pot permetre l' edició. Comproveu que esteu signat i les capes són editables, i torneu- ho a provar.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Ha fallat en desar: la capa no pot permetre l' edició. Comproveu que esteu signat i les capes són editables, i torneu- ho a provar."
             },
             "helpTroubleStackedPolygon": {
               "t": "Editar un paquet deixa un segon polígon a la part superior de l' antic: l' estri no ha trobat un polígon existent quan s' ha carregat el creuat, de manera que n' ha afegit un. El missatge en carregar l' creuat diu si s' ha trobat un polígon. Cliqueu més a prop d' una línia límit del paquet i torneu a carregar- lo.",
@@ -3446,16 +3449,16 @@
           }
         },
         "cs": {
-          "file": "92e621612522",
+          "file": "0f34d386b847",
           "counts": {
             "esri": 37,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -3709,9 +3712,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Uložit selhalo. Zkontrolujte oprávnění konzoly a vrstvy.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Uložit selhalo. Zkontrolujte oprávnění konzoly a vrstvy."
             },
             "polygonSaved": {
               "t": "Vytvořili jsme polygon.",
@@ -4209,9 +4212,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Uložit selhalo: vrstva nesmí povolit úpravy. Zkontrolujte, zda jste přihlášeni a vrstvy jsou upravitelné, pak zkuste znovu.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Uložit selhalo: vrstva nesmí povolit úpravy. Zkontrolujte, zda jste přihlášeni a vrstvy jsou upravitelné, pak zkuste znovu."
             },
             "helpTroubleStackedPolygon": {
               "t": "Upravování balíku zanechává druhý polygon na vrcholu starého: widget nenašel existující polygon, když traverse byl naložen, tak to přidal jeden. Zpráva, když načtete traverzu říká, zda byl nalezen polygon. Klikněte blíže k hraničnímu řádku balíku a znovu jej načíst.",
@@ -4256,16 +4259,16 @@
           }
         },
         "da": {
-          "file": "d2db5a8af43e",
+          "file": "bebdf46a5f7b",
           "counts": {
             "esri": 36,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 161,
-            "stale": 0,
-            "missing": 0
+            "machine": 159,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -4529,9 +4532,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Gem mislykkedes. Tjek konsollen og lagrettighederne.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Gem mislykkedes. Tjek konsollen og lagrettighederne."
             },
             "polygonSaved": {
               "t": "Parcel polygon skabt.",
@@ -5029,9 +5032,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Gem mislykkedes: laget tillader måske ikke redigering. Kontroller, at du er logget ind og lagene er redigerbare, så prøv igen.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Gem mislykkedes: laget tillader måske ikke redigering. Kontroller, at du er logget ind og lagene er redigerbare, så prøv igen."
             },
             "helpTroubleStackedPolygon": {
               "t": "At redigere en pakke efterlader en anden polygon oven på den gamle: widget ikke finde en eksisterende polygon, når traversen blev indlæst, så det tilføjede en. Beskeden når du indlæser traversen siger om en polygon blev fundet. Klik tættere på en grænse linje af pakken og indlæse det igen.",
@@ -5076,16 +5079,16 @@
           }
         },
         "de": {
-          "file": "32af0dac9f25",
+          "file": "aad8776c9cc3",
           "counts": {
             "esri": 35,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 162,
-            "stale": 0,
-            "missing": 0
+            "machine": 160,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -5354,9 +5357,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Save failed. Überprüfen Sie die Berechtigungen für Konsole und Layer.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Save failed. Überprüfen Sie die Berechtigungen für Konsole und Layer."
             },
             "polygonSaved": {
               "t": "Paketpolygon erstellt.",
@@ -5854,9 +5857,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Save failed: Der Layer erlaubt möglicherweise keine Bearbeitungen. Überprüfen Sie, ob Sie angemeldet sind und die Ebenen editierbar sind, und versuchen Sie es erneut.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Save failed: Der Layer erlaubt möglicherweise keine Bearbeitungen. Überprüfen Sie, ob Sie angemeldet sind und die Ebenen editierbar sind, und versuchen Sie es erneut."
             },
             "helpTroubleStackedPolygon": {
               "t": "Beim Bearbeiten eines Pakets bleibt ein zweites Polygon über dem alten: Das Widget hat beim Laden der Traverse kein vorhandenes Polygon gefunden, also hat es eines hinzugefügt. Die Nachricht beim Laden der Traverse sagt an, ob ein Polygon gefunden wurde. Klicken Sie näher an eine Begrenzungslinie des Pakets und laden Sie es erneut.",
@@ -5901,16 +5904,16 @@
           }
         },
         "el": {
-          "file": "aec23d4a4b90",
+          "file": "8b5ae6266ffc",
           "counts": {
             "esri": 37,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -6164,9 +6167,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Αποτυχία αποθήκευσης. Ελέγξτε τις άδειες κονσόλας και στρώματος.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Αποτυχία αποθήκευσης. Ελέγξτε τις άδειες κονσόλας και στρώματος."
             },
             "polygonSaved": {
               "t": "Το πολύγωνο Parcel δημιουργήθηκε.",
@@ -6664,9 +6667,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Αποτυχία αποθήκευσης: το στρώμα μπορεί να μην επιτρέπει επεξεργασίες. Ελέγξτε ότι είστε συνδεδεμένοι και τα στρώματα είναι επεξεργάσιμα, στη συνέχεια, προσπαθήστε ξανά.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Αποτυχία αποθήκευσης: το στρώμα μπορεί να μην επιτρέπει επεξεργασίες. Ελέγξτε ότι είστε συνδεδεμένοι και τα στρώματα είναι επεξεργάσιμα, στη συνέχεια, προσπαθήστε ξανά."
             },
             "helpTroubleStackedPolygon": {
               "t": "Η επεξεργασία ενός δέματος αφήνει ένα δεύτερο πολύγωνο πάνω από το παλιό: το γραφικό συστατικό δεν βρήκε ένα υπάρχον πολύγωνο όταν φορτώθηκε το τραβέρσα, οπότε πρόσθεσε ένα. Το μήνυμα όταν φορτώνεις το τραβέρσα λέει αν βρέθηκε ένα πολύγωνο. Κάντε κλικ πιο κοντά σε μια γραμμή ορίου του δέματος και φορτώστε το ξανά.",
@@ -6711,16 +6714,16 @@
           }
         },
         "es": {
-          "file": "aa64bf30a2dd",
+          "file": "1492ab576792",
           "counts": {
             "esri": 37,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 160,
-            "stale": 0,
-            "missing": 0
+            "machine": 158,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -6979,9 +6982,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Salvar falló. Revise la consola y permisos de capa.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Salvar falló. Revise la consola y permisos de capa."
             },
             "polygonSaved": {
               "t": "Parcel poligon creó.",
@@ -7479,9 +7482,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Guardar fallido: la capa puede no permitir ediciones. Comprueba que estás firmado y las capas son editables, luego prueba de nuevo.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Guardar fallido: la capa puede no permitir ediciones. Comprueba que estás firmado y las capas son editables, luego prueba de nuevo."
             },
             "helpTroubleStackedPolygon": {
               "t": "Editar un paquete deja un segundo polígono en la parte superior del viejo: el widget no encontró un polígono existente cuando el travesaño estaba cargado, por lo que añadió uno. El mensaje cuando cargas el travesaño dice si se encontró un polígono. Haga clic más cerca de una línea de límite del paquete y cargarlo de nuevo.",
@@ -7526,16 +7529,16 @@
           }
         },
         "et": {
-          "file": "33a371097928",
+          "file": "cf68f9f0fcbd",
           "counts": {
             "esri": 36,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -7789,9 +7792,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Salvestamine nurjus. Kontrollige konsooli ja kihi õigusi.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Salvestamine nurjus. Kontrollige konsooli ja kihi õigusi."
             },
             "polygonSaved": {
               "t": "Paki hulknurk loodud.",
@@ -8289,9 +8292,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Salvestamine nurjus: kiht ei pruugi lubada redigeerimist. Kontrollige, kas olete sisse logitud ja kihid on redigeeritavad, seejärel proovige uuesti.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Salvestamine nurjus: kiht ei pruugi lubada redigeerimist. Kontrollige, kas olete sisse logitud ja kihid on redigeeritavad, seejärel proovige uuesti."
             },
             "helpTroubleStackedPolygon": {
               "t": "Paki redigeerimine jätab vana peale teise hulknurga: vidin ei leidnud tee laadimisel olemasolevat hulknurka, nii et see lisas ühe. Sõnum, kui laadite ristmiku, ütleb, kas leiti hulknurk. Klõpsake paki piirijoonele lähemale ja laadige see uuesti.",
@@ -8336,16 +8339,16 @@
           }
         },
         "fi": {
-          "file": "0fbc4fe1717f",
+          "file": "3bb5c6bb83cf",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -8599,9 +8602,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Tallennus epäonnistui. Tarkista konsoli ja kerrosoikeudet.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Tallennus epäonnistui. Tarkista konsoli ja kerrosoikeudet."
             },
             "polygonSaved": {
               "t": "Parcel polygon luotu.",
@@ -9099,9 +9102,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Tallennus epäonnistui: kerros ei ehkä salli muokkauksia. Tarkista, että olet kirjautunut sisään ja kerrokset ovat muokattavissa, sitten yritä uudelleen.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Tallennus epäonnistui: kerros ei ehkä salli muokkauksia. Tarkista, että olet kirjautunut sisään ja kerrokset ovat muokattavissa, sitten yritä uudelleen."
             },
             "helpTroubleStackedPolygon": {
               "t": "Paketin muokkaaminen jättää toisen polygonin vanhan päälle: widget ei löytänyt olemassa olevaa polygonia, kun traverse oli ladattu, joten se lisäsi yhden. Viestin mukaan monikulmio löytyi. Klikkaa lähempänä paketin rajaviivaa ja lataa se uudelleen.",
@@ -9146,16 +9149,16 @@
           }
         },
         "fr": {
-          "file": "3ba4828482f5",
+          "file": "6107d36dced3",
           "counts": {
             "esri": 32,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 163,
-            "stale": 0,
-            "missing": 0
+            "machine": 161,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -9429,9 +9432,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Sauver a échoué. Vérifiez les permissions de la console et du calque.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Sauver a échoué. Vérifiez les permissions de la console et du calque."
             },
             "polygonSaved": {
               "t": "Parcelle polygone créée.",
@@ -9929,9 +9932,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Enregistrer a échoué : le calque peut ne pas permettre les modifications. Vérifiez que vous êtes connecté et que les calques sont modifiables, puis essayez à nouveau.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Enregistrer a échoué : le calque peut ne pas permettre les modifications. Vérifiez que vous êtes connecté et que les calques sont modifiables, puis essayez à nouveau."
             },
             "helpTroubleStackedPolygon": {
               "t": "L'édition d'un colis laisse un second polygone au-dessus de l'ancien : le widget n'a pas trouvé de polygone existant lorsque la traversée a été chargée, donc il en a ajouté un. Le message quand vous chargez la traversée indique si un polygone a été trouvé. Cliquez plus près d'une ligne limite du colis et chargez-le à nouveau.",
@@ -9976,16 +9979,16 @@
           }
         },
         "he": {
-          "file": "4dee8b87ffb7",
+          "file": "e19db6d0e49c",
           "counts": {
             "esri": 37,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -10239,9 +10242,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "להציל נכשל. בדוק את אישורי הקונסולה והשכבות.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "להציל נכשל. בדוק את אישורי הקונסולה והשכבות."
             },
             "polygonSaved": {
               "t": "פול פוליגון נוצר.",
@@ -10739,9 +10742,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "חסוך נכשל: השכבה לא תאפשר לערוך. בדוק שאתה חתום והשכבות ניתנות לעריכה, ואז נסה שוב.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "חסוך נכשל: השכבה לא תאפשר לערוך. בדוק שאתה חתום והשכבות ניתנות לעריכה, ואז נסה שוב."
             },
             "helpTroubleStackedPolygon": {
               "t": "יצירת חבילה משאירה פוליגון שני על גבי הישן: הווידגט לא מצא פוליגון קיים כאשר המעבר היה טעון, אז זה הוסיף אחד. המסר כאשר אתה טוען את המעבר אומר אם נמצא פוליגון. לחץ קרוב יותר לקו גבול של החבילה שוב לטעון אותו.",
@@ -10786,16 +10789,16 @@
           }
         },
         "hr": {
-          "file": "f404bab2201d",
+          "file": "0c06dfb7e3f8",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -11049,9 +11052,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Neuspjelo spremanje. Provjerite dozvole konzole i sloja.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Neuspjelo spremanje. Provjerite dozvole konzole i sloja."
             },
             "polygonSaved": {
               "t": "Poligon za pakiranje je stvoren.",
@@ -11549,9 +11552,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Neuspjelo spremanje: sloj ne može dopustiti uređivanje. Provjerite da li ste se prijavili i slojevi su uređivati, a zatim pokušajte ponovno.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Neuspjelo spremanje: sloj ne može dopustiti uređivanje. Provjerite da li ste se prijavili i slojevi su uređivati, a zatim pokušajte ponovno."
             },
             "helpTroubleStackedPolygon": {
               "t": "Uređivanje paketa ostavlja drugi poligon na vrhu starog: widget nije pronašao postojeći poligon kada je prelazak učitan, tako da je dodao jedan. Poruka kada učitate traverse kaže da li je poligon pronađen. Kliknite bliže graničnoj liniji parcele i učitajte ga opet.",
@@ -11596,16 +11599,16 @@
           }
         },
         "hu": {
-          "file": "6701cbe20732",
+          "file": "6ab2350d0c81",
           "counts": {
             "esri": 37,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -11859,9 +11862,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "A mentés sikertelen. Ellenőrizze a konzol és réteg engedélyek.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "A mentés sikertelen. Ellenőrizze a konzol és réteg engedélyek."
             },
             "polygonSaved": {
               "t": "Parcel sokszög létrehozva.",
@@ -12359,9 +12362,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "A mentés nem sikerült: a réteg nem engedélyezhet szerkesztéseket. Ellenőrizze, hogy Ön van bejelentkezve, és a rétegek szerkeszthetők, majd próbálja újra.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "A mentés nem sikerült: a réteg nem engedélyezhet szerkesztéseket. Ellenőrizze, hogy Ön van bejelentkezve, és a rétegek szerkeszthetők, majd próbálja újra."
             },
             "helpTroubleStackedPolygon": {
               "t": "A csomag szerkesztése egy második sokszöget hagy a régi tetején: a widget nem talált egy meglévő sokszöget, amikor a kereszteződés be volt töltve, így hozzáadva egyet. Az üzenet, amikor betölti a traverse azt mondja, hogy találtak-e egy sokszög. Kattintson közelebb a csomag határvonalához, és töltse be újra.",
@@ -12406,16 +12409,16 @@
           }
         },
         "id": {
-          "file": "b8d842db11f3",
+          "file": "9dd3bef09b8f",
           "counts": {
             "esri": 36,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 160,
-            "stale": 0,
-            "missing": 0
+            "machine": 158,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -12674,9 +12677,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Simpan gagal. Periksa perizinan konsol dan lapis.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Simpan gagal. Periksa perizinan konsol dan lapis."
             },
             "polygonSaved": {
               "t": "Poligon parcel dibuat.",
@@ -13174,9 +13177,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Simpan gagal: lapis tidak boleh mengijinkan edits. Periksa bahwa Anda ditandatangani dan lapisan yang diedit, kemudian coba lagi.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Simpan gagal: lapis tidak boleh mengijinkan edits. Periksa bahwa Anda ditandatangani dan lapisan yang diedit, kemudian coba lagi."
             },
             "helpTroubleStackedPolygon": {
               "t": "Menyunting paket meninggalkan poligon kedua di atas yang lama: widget tidak menemukan poligon yang ada ketika traverse dimuat, sehingga ditambahkan satu. Pesan ketika Anda memuat traverse mengatakan apakah poligon ditemukan. Klik lebih dekat ke garis batas paket dan muat lagi.",
@@ -13221,16 +13224,16 @@
           }
         },
         "it": {
-          "file": "efebc4dcc928",
+          "file": "73bd5ccd56b5",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -13484,9 +13487,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Salva fallita. Controllare le autorizzazioni della console e dello strato.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Salva fallita. Controllare le autorizzazioni della console e dello strato."
             },
             "polygonSaved": {
               "t": "Poligono di Parcel creato.",
@@ -13984,9 +13987,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Salva fallito: lo strato potrebbe non consentire modifiche. Controllare che si sono firmati e gli strati sono modificabili, quindi riprovare.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Salva fallito: lo strato potrebbe non consentire modifiche. Controllare che si sono firmati e gli strati sono modificabili, quindi riprovare."
             },
             "helpTroubleStackedPolygon": {
               "t": "Modificare un pacco lascia un secondo poligono sulla parte superiore del vecchio: il widget non ha trovato un poligono esistente quando il traverso è stato caricato, quindi ha aggiunto uno. Il messaggio quando carichi il traverso dice se è stato trovato un poligono. Fare clic più vicino a una linea di confine del pacco e caricare di nuovo.",
@@ -14031,16 +14034,16 @@
           }
         },
         "ja": {
-          "file": "3b1a9392057e",
+          "file": "4a88557ef326",
           "counts": {
             "esri": 36,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -14294,9 +14297,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "失敗したまま保存します。 コンソールとレイヤー権限を確認します。",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "失敗したまま保存します。 コンソールとレイヤー権限を確認します。"
             },
             "polygonSaved": {
               "t": "Parcel ポリゴンが作成されました。",
@@ -14794,9 +14797,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "保存失敗:レイヤーは編集を許可しないかもしれません。 サインインしてレイヤーが編集可能であることを確認し、もう一度お試しください。",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "保存失敗:レイヤーは編集を許可しないかもしれません。 サインインしてレイヤーが編集可能であることを確認し、もう一度お試しください。"
             },
             "helpTroubleStackedPolygon": {
               "t": "小包の編集は、古いものの上に第二のポリゴンを残します: ウィジェットは、トラバースがロードされたとき、既存のポリゴンが見つからなかったので、それは1を追加しました。 トラバースをロードするメッセージは、ポリゴンが見つかったかどうかを言います。 小包の境界線に近づくと、再びそれをロードします。",
@@ -14841,16 +14844,16 @@
           }
         },
         "ko": {
-          "file": "bf067260c6f0",
+          "file": "3116ce8e46b5",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -15104,9 +15107,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "저장 실패. 콘솔 및 레이어 권한 확인.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "저장 실패. 콘솔 및 레이어 권한 확인."
             },
             "polygonSaved": {
               "t": "Parcel polygon 생성.",
@@ -15604,9 +15607,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "저장 실패: 층은 편집할 수 없습니다. 당신이 서명하고 레이어가 편집 할 수 있도록, 다음 다시 시도.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "저장 실패: 층은 편집할 수 없습니다. 당신이 서명하고 레이어가 편집 할 수 있도록, 다음 다시 시도."
             },
             "helpTroubleStackedPolygon": {
               "t": "소포를 편집하는 것은 오래된 것의 정상에 두 번째 다각형을 나타낸다: 위젯은 traverse가 로드되었을 때 기존의 다각형을 찾을 수 없었다, 그래서 그것을 추가했다. traverse를로드 할 때 메시지는 다각형이 발견되었는지 말한다. 소포의 경계선에 더 가까이 클릭하고 다시로드하십시오.",
@@ -15651,16 +15654,16 @@
           }
         },
         "lt": {
-          "file": "01a2278aa6ca",
+          "file": "170bec56da3e",
           "counts": {
             "esri": 37,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -15914,9 +15917,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Išsaugoti nepavyko. Patikrinkite konsolės ir sluoksnio leidimus.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Išsaugoti nepavyko. Patikrinkite konsolės ir sluoksnio leidimus."
             },
             "polygonSaved": {
               "t": "Parcel daugiakampis sukurtas.",
@@ -16414,9 +16417,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Išsaugoti nepavyko: sluoksnis negali leisti redaguoti. Patikrinkite, kad esate prisijungę ir sluoksniai yra redaguoti, tada bandykite dar kartą.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Išsaugoti nepavyko: sluoksnis negali leisti redaguoti. Patikrinkite, kad esate prisijungę ir sluoksniai yra redaguoti, tada bandykite dar kartą."
             },
             "helpTroubleStackedPolygon": {
               "t": "Redaguoti sklypo palieka antrą daugiakampį ant senojo: valdiklis nerado esamą daugiakampį, kai keliautojas buvo pakrautas, todėl jis pridėjo vieną. Pranešimas, kai įkraunate traversą, rodo, ar buvo rastas daugiakampis. Spustelėkite arčiau ribos linijos siuntinio ir įkelti jį vėl.",
@@ -16461,16 +16464,16 @@
           }
         },
         "lv": {
-          "file": "d2c87aa6cc5b",
+          "file": "d2b52b6b2ed2",
           "counts": {
             "esri": 37,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -16724,9 +16727,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Neizdevās saglabāt. Pārbaudiet konsoles un slāņa atļaujas.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Neizdevās saglabāt. Pārbaudiet konsoles un slāņa atļaujas."
             },
             "polygonSaved": {
               "t": "Izveidots Parcel poligons.",
@@ -17224,9 +17227,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Neizdevās saglabāt: slānis var neatļaut rediģēšanu. Pārbaudiet, vai esat pierakstījies un slāņi ir rediģējami, tad mēģiniet vēlreiz.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Neizdevās saglabāt: slānis var neatļaut rediģēšanu. Pārbaudiet, vai esat pierakstījies un slāņi ir rediģējami, tad mēģiniet vēlreiz."
             },
             "helpTroubleStackedPolygon": {
               "t": "Rediģējot paku atstāj otru daudzstūri virs vecā: widget neatrada esošu daudzstūri, kad tika ielādēta traverse, tāpēc tas pievienoja vienu. Ziņojums, kad jūs ielādēt traverss saka, vai daudzstūris tika atrasts. Noklikšķiniet tuvāk robežlīnijai zemes gabala un ielādēt to vēlreiz.",
@@ -17271,16 +17274,16 @@
           }
         },
         "no": {
-          "file": "95146e53b703",
+          "file": "89d8653945aa",
           "counts": {
             "esri": 37,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 160,
-            "stale": 0,
-            "missing": 0
+            "machine": 158,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -17539,9 +17542,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Lagring mislyktes. Sjekk konsol- og lagrettighetene.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Lagring mislyktes. Sjekk konsol- og lagrettighetene."
             },
             "polygonSaved": {
               "t": "Parcel polygon opprettet.",
@@ -18039,9 +18042,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Lagring mislyktes: laget kan ikke tillate redigeringer. Kontroller at du er logget på og lagene kan redigeres, og prøv deretter igjen.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Lagring mislyktes: laget kan ikke tillate redigeringer. Kontroller at du er logget på og lagene kan redigeres, og prøv deretter igjen."
             },
             "helpTroubleStackedPolygon": {
               "t": "Redigering av en pakke etterlater en andre polygon på toppen av den gamle: widgeten fant ikke en eksisterende polygon når traversen ble lastet, så den la til en. Meldingen når du laster traversen sier om en polygon ble funnet. Klikk nærmere en grenselinje av pakken og last den igjen.",
@@ -18086,16 +18089,16 @@
           }
         },
         "nl": {
-          "file": "0c33fb9a1e5d",
+          "file": "ec351bd91ace",
           "counts": {
             "esri": 37,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 160,
-            "stale": 0,
-            "missing": 0
+            "machine": 158,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -18349,9 +18352,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Opslaan is mislukt. Controleer de console en laagrechten.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Opslaan is mislukt. Controleer de console en laagrechten."
             },
             "polygonSaved": {
               "t": "Parcel veelhoek gecreëerd.",
@@ -18854,9 +18857,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Opslaan is mislukt: de laag kan geen bewerkingen toestaan. Controleer of je bent aangemeld en de lagen zijn bewerkbaar, probeer het dan opnieuw.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Opslaan is mislukt: de laag kan geen bewerkingen toestaan. Controleer of je bent aangemeld en de lagen zijn bewerkbaar, probeer het dan opnieuw."
             },
             "helpTroubleStackedPolygon": {
               "t": "Het bewerken van een pakket laat een tweede veelhoek over op de oude: het widget vond geen bestaande veelhoek toen de traverse werd geladen, dus voegde het er een toe. De boodschap als je de traverse laadt zegt of er een veelhoek is gevonden. Klik dichter bij een grenslijn van het pakket en laad het opnieuw.",
@@ -18901,16 +18904,16 @@
           }
         },
         "pl": {
-          "file": "70875ee7967c",
+          "file": "9f23cd202221",
           "counts": {
             "esri": 36,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -19164,9 +19167,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Zapisz nieudany. Sprawdź ustawienia konsoli i warstw.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Zapisz nieudany. Sprawdź ustawienia konsoli i warstw."
             },
             "polygonSaved": {
               "t": "Powstał wielokąt Parcel.",
@@ -19664,9 +19667,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Zapisz nieudany: warstwa może nie zezwolić na edytowanie. Sprawdź, czy jesteś zalogowany i warstwy są edytowalne, a następnie spróbuj ponownie.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Zapisz nieudany: warstwa może nie zezwolić na edytowanie. Sprawdź, czy jesteś zalogowany i warstwy są edytowalne, a następnie spróbuj ponownie."
             },
             "helpTroubleStackedPolygon": {
               "t": "Edytowanie paczki pozostawia drugi wielokąt na wierzchu starego: widget nie znalazł istniejącego wielokąta, gdy trawers został załadowany, więc dodał jeden. Wiadomość po załadowaniu trawersu mówi, czy znaleziono wielokąt. Kliknij bliżej linii granicznej działki i załaduj ją ponownie.",
@@ -19711,16 +19714,16 @@
           }
         },
         "pt-br": {
-          "file": "c53f876882cf",
+          "file": "17f0fe6a6113",
           "counts": {
             "esri": 35,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 162,
-            "stale": 0,
-            "missing": 0
+            "machine": 160,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -19989,9 +19992,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "O salvamento falhou. Verifique as permissões do console e da camada.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "O salvamento falhou. Verifique as permissões do console e da camada."
             },
             "polygonSaved": {
               "t": "Polígono Parcel criado.",
@@ -20489,9 +20492,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Salvar falhou: a camada pode não permitir edições. Verifique se você está conectado e as camadas são editáveis e tente novamente.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Salvar falhou: a camada pode não permitir edições. Verifique se você está conectado e as camadas são editáveis e tente novamente."
             },
             "helpTroubleStackedPolygon": {
               "t": "Editando um pacote deixa um segundo polígono em cima do antigo: o widget não encontrou um polígono existente quando a travessia foi carregada, então acrescentou um. A mensagem quando você carrega a passagem diz se um polígono foi encontrado. Clique mais perto da linha limite do pacote e carregue novamente.",
@@ -20536,16 +20539,16 @@
           }
         },
         "pt-pt": {
-          "file": "e6af32baa174",
+          "file": "166917e76dc2",
           "counts": {
             "esri": 35,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 162,
-            "stale": 0,
-            "missing": 0
+            "machine": 160,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -20814,9 +20817,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "O salvamento falhou. Verifique as permissões de console e camada.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "O salvamento falhou. Verifique as permissões de console e camada."
             },
             "polygonSaved": {
               "t": "Polígono Parcel criado.",
@@ -21314,9 +21317,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "O salvamento falhou: a camada pode não permitir edições. Verifique se você está conectado e as camadas são editáveis e tente novamente.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "O salvamento falhou: a camada pode não permitir edições. Verifique se você está conectado e as camadas são editáveis e tente novamente."
             },
             "helpTroubleStackedPolygon": {
               "t": "A edição de um pacote deixa um segundo polígono em cima do antigo: o elemento não encontrou um polígono existente quando a travessia foi carregada, por isso acrescentou um. A mensagem quando você carrega a passagem diz se um polígono foi encontrado. Clique mais perto de uma linha limite do pacote e carregá-lo novamente.",
@@ -21361,16 +21364,16 @@
           }
         },
         "ro": {
-          "file": "5d7f3b6d8a96",
+          "file": "cf3110ad15db",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -21624,9 +21627,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Salvare eșuată. Verificați consola și permisiuni strat.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Salvare eșuată. Verificați consola și permisiuni strat."
             },
             "polygonSaved": {
               "t": "Poligon de parchet creat.",
@@ -22124,9 +22127,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Salvare eșuată: stratul nu poate permite editarea. Verificați că sunteți semnat în și straturile sunt editabile, apoi încercați din nou.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Salvare eșuată: stratul nu poate permite editarea. Verificați că sunteți semnat în și straturile sunt editabile, apoi încercați din nou."
             },
             "helpTroubleStackedPolygon": {
               "t": "Editarea unui pachet lasă un al doilea poligon pe partea de sus a celui vechi: widget-ul nu a găsit un poligon existent atunci când traversa a fost încărcat, așa că a adăugat unul. Mesajul când încarci traversa spune dacă a fost găsit un poligon. Faceţi clic mai aproape de o linie de graniţă a parcelei şi încărcaţi-l din nou.",
@@ -22171,16 +22174,16 @@
           }
         },
         "ru": {
-          "file": "05dae2ad36ff",
+          "file": "3551211d6e92",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -22434,9 +22437,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Спасти не удалось. Проверьте разрешения консоли и уровня.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Спасти не удалось. Проверьте разрешения консоли и уровня."
             },
             "polygonSaved": {
               "t": "Создан участок полигона.",
@@ -22934,9 +22937,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Сохранить не удалось: слой может не допускать правок. Проверьте, что вы подписаны, и слои редактируются, а затем попробуйте еще раз.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Сохранить не удалось: слой может не допускать правок. Проверьте, что вы подписаны, и слои редактируются, а затем попробуйте еще раз."
             },
             "helpTroubleStackedPolygon": {
               "t": "Редактирование посылки оставляет второй полигон поверх старого: виджет не нашел существующий полигон при загрузке траверса, поэтому он добавил один. Сообщение при загрузке траверса говорит, был ли найден полигон. Нажмите ближе к пограничной линии посылки и загрузите ее снова.",
@@ -22981,16 +22984,16 @@
           }
         },
         "sk": {
-          "file": "1e9de0c02a6c",
+          "file": "a3367ec8ba71",
           "counts": {
             "esri": 36,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -23244,9 +23247,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Uloženie zlyhalo. Skontrolujte povolenie konzoly a vrstvy.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Uloženie zlyhalo. Skontrolujte povolenie konzoly a vrstvy."
             },
             "polygonSaved": {
               "t": "Vytvorený polygón parcely.",
@@ -23744,9 +23747,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Uložiť zlyhalo: vrstva nesmie povoliť úpravy. Skontrolujte, či ste prihlásený a vrstvy sú editovateľné, potom skúste znova.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Uložiť zlyhalo: vrstva nesmie povoliť úpravy. Skontrolujte, či ste prihlásený a vrstvy sú editovateľné, potom skúste znova."
             },
             "helpTroubleStackedPolygon": {
               "t": "Úprava parcely zanecháva druhý polygón na vrchu starého: widget nenašiel existujúci polygón pri načítaní traverse, takže pridal jeden. Správa pri načítaní traverzu hovorí, či polygón bol nájdený. Kliknutím bližšie k pohraničnej čiare parcely a načítajte ju znova.",
@@ -23791,16 +23794,16 @@
           }
         },
         "sl": {
-          "file": "8eb09069eccf",
+          "file": "fc82bbb4a4cb",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -24054,9 +24057,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Shranjevanje ni uspelo. Preverite dovoljenja za konzolo in plast.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Shranjevanje ni uspelo. Preverite dovoljenja za konzolo in plast."
             },
             "polygonSaved": {
               "t": "Parcelov poligon ustvarjen.",
@@ -24554,9 +24557,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Shrani ni uspelo: plast morda ne omogoča urejanja. Preverite, da ste prijavljeni in da so plasti nastavljive, nato poskusite znova.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Shrani ni uspelo: plast morda ne omogoča urejanja. Preverite, da ste prijavljeni in da so plasti nastavljive, nato poskusite znova."
             },
             "helpTroubleStackedPolygon": {
               "t": "Urejanje paketa zapusti drugi poligon na vrhu starega: gradnik ni našel obstoječega mnogokotnika, ko je bil naložen traverz, zato je dodal enega. Sporočilo, ko naložite prehod, pravi, ali je bil najden poligon. Klikni bližje mejni črti paketa in jo naloži znova.",
@@ -24601,16 +24604,16 @@
           }
         },
         "sr": {
-          "file": "8bc45fcef944",
+          "file": "3b46a0cedb56",
           "counts": {
             "esri": 37,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -24864,9 +24867,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Neuspjelo spremanje. Provjerite dozvole konzole i sloja.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Neuspjelo spremanje. Provjerite dozvole konzole i sloja."
             },
             "polygonSaved": {
               "t": "Poligon za pakovanje stvoren.",
@@ -25364,9 +25367,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Neuspjelo spremanje: sloj ne dozvoljava uređivanje. Provjerite da li ste se prijavili i slojevi se mogu uređivati, a zatim pokušajte ponovo.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Neuspjelo spremanje: sloj ne dozvoljava uređivanje. Provjerite da li ste se prijavili i slojevi se mogu uređivati, a zatim pokušajte ponovo."
             },
             "helpTroubleStackedPolygon": {
               "t": "Uređivanje paketa ostavlja drugi poligon na vrhu starog: grafički element nije našao postojeći poligon kada je prelazak učitan, pa je dodao jedan. Poruka kada učitate tras govori da li je pronađen poligon. Klikni bliže graničnoj liniji parcele i učitaj ga ponovo.",
@@ -25411,16 +25414,16 @@
           }
         },
         "sv": {
-          "file": "5ea677307747",
+          "file": "ed8153cd0645",
           "counts": {
             "esri": 37,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 160,
-            "stale": 0,
-            "missing": 0
+            "machine": 158,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -25679,9 +25682,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Spara misslyckades. Kontrollera konsolen och lagerbehörigheterna.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Spara misslyckades. Kontrollera konsolen och lagerbehörigheterna."
             },
             "polygonSaved": {
               "t": "Parcel polygon skapad.",
@@ -26179,9 +26182,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Spara misslyckades: lagret kanske inte tillåter redigeringar. Kontrollera att du är inloggad och lagren är redigerbara, försök sedan igen.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Spara misslyckades: lagret kanske inte tillåter redigeringar. Kontrollera att du är inloggad och lagren är redigerbara, försök sedan igen."
             },
             "helpTroubleStackedPolygon": {
               "t": "Redigera ett paket lämnar en andra polygon ovanpå den gamla: widgeten hittade inte en befintlig polygon när korset laddades, så det lade till en. Budskapet när du laddar korset säger om en polygon hittades. Klicka närmare en gränslinje av paketet och ladda den igen.",
@@ -26226,16 +26229,16 @@
           }
         },
         "th": {
-          "file": "feb764c3655d",
+          "file": "ed671fb57c52",
           "counts": {
             "esri": 37,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -26489,9 +26492,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "การบันทึกล้มเหลว โปรดตรวจสอบสิทธิ์ของคอนโซลและชั้นใน",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "การบันทึกล้มเหลว โปรดตรวจสอบสิทธิ์ของคอนโซลและชั้นใน"
             },
             "polygonSaved": {
               "t": "สี่เหลี่ยมรูปหลายเหลี่ยมที่สร้าง",
@@ -26989,9 +26992,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "การบันทึกล้มเหลว: เลเยอร์อาจจะไม่อนุญาตให้ทําการแก้ไข ตรวจสอบว่า คุณมีการเซ็นและแก้ไขเลเยอร์ได้ จากนั้นลองใหม่อีกครั้ง",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "การบันทึกล้มเหลว: เลเยอร์อาจจะไม่อนุญาตให้ทําการแก้ไข ตรวจสอบว่า คุณมีการเซ็นและแก้ไขเลเยอร์ได้ จากนั้นลองใหม่อีกครั้ง"
             },
             "helpTroubleStackedPolygon": {
               "t": "การแก้ไขซองใบรูปหลายเหลี่ยมที่สองบนรูปเดิม: วิดเจ็ตนี้ ไม่พบรูปหลายเหลี่ยมที่มีอยู่แล้วเมื่อโหลดและเพิ่ม ข้อความเมื่อคุณโหลดทางรถไฟบอกว่าพบรูปหลายเหลี่ยม คลิกใกล้เส้นขอบเขตของพัสดุและโหลดอีกครั้ง",
@@ -27036,16 +27039,16 @@
           }
         },
         "tr": {
-          "file": "f07f7c371cd5",
+          "file": "84c1e64dda66",
           "counts": {
             "esri": 36,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -27299,9 +27302,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Kurtarılmadı. Konsol ve tabaka izinlerini kontrol edin.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Kurtarılmadı. Konsol ve tabaka izinlerini kontrol edin."
             },
             "polygonSaved": {
               "t": "Parcel poligon yarattı.",
@@ -27799,9 +27802,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Kurtarılmadı: katman düzenlemelere izin veremez. İçinde imzaladığınızı kontrol edin ve tabakalar düzenlenebilir, sonra tekrar deneyin.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Kurtarılmadı: katman düzenlemelere izin veremez. İçinde imzaladığınızı kontrol edin ve tabakalar düzenlenebilir, sonra tekrar deneyin."
             },
             "helpTroubleStackedPolygon": {
               "t": "Bir parcel eskinin üstünde ikinci bir poligon bırakır: widget, traverse'in yüklendiği zaman mevcut bir poligon bulamadı, bu yüzden bir tane ekledi. Bağlantıyı yüklediğiniz mesaj, bir poligon'un olup olmadığını söylüyor. Parcel'in bir sınır çizgisine daha yakın ve tekrar yük.",
@@ -27846,16 +27849,16 @@
           }
         },
         "zh-cn": {
-          "file": "e2942f286d09",
+          "file": "0cd06b121f15",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -28109,9 +28112,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "保存失败 。 检查控制台和层层权限 。",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "保存失败 。 检查控制台和层层权限 。"
             },
             "polygonSaved": {
               "t": "创建 Parcel 多边形 。",
@@ -28609,9 +28612,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "保存失败: 层可能不允许编辑 。 检查您是否已经签名, 且可编辑图层, 然后再次尝试 。",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "保存失败: 层可能不允许编辑 。 检查您是否已经签名, 且可编辑图层, 然后再次尝试 。"
             },
             "helpTroubleStackedPolygon": {
               "t": "编辑一个包裹会在旧的包上留下第二个多边形:部件在装入横断面时没有找到现有的多边形,所以它添加了一个. 装入横断面时的信息显示是否找到多边形 。 点击靠近包裹的边界线并再次加载.",
@@ -28656,16 +28659,16 @@
           }
         },
         "uk": {
-          "file": "3016637a0422",
+          "file": "270cadd76b0b",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -28919,9 +28922,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Збережіть не вдалося. Перевірити консоль і шар дозволів.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Збережіть не вдалося. Перевірити консоль і шар дозволів."
             },
             "polygonSaved": {
               "t": "Створено полігон Парсель.",
@@ -29419,9 +29422,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Заощаджувати не вдалося: шар не дозволяє редагувати. Перевірте, що ви підписані і шари редагуються, потім спробуйте знову.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Заощаджувати не вдалося: шар не дозволяє редагувати. Перевірте, що ви підписані і шари редагуються, потім спробуйте знову."
             },
             "helpTroubleStackedPolygon": {
               "t": "Редагування посилки залишає другий полігон на вершині старого: віджет не знайшов існуючого полігону при завантаженні сміття, тому він доданий. Повідомлення про те, чи знайдено полігон. Натисніть ближче до граничної лінії посилки і знову завантажте.",
@@ -29466,16 +29469,16 @@
           }
         },
         "vi": {
-          "file": "e37f293df11e",
+          "file": "547de19e1d74",
           "counts": {
             "esri": 37,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 160,
-            "stale": 0,
-            "missing": 0
+            "machine": 158,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -29734,9 +29737,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "Lỗi lưu. Kiểm tra bảng điều khiển và cấp quyền.",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "Lỗi lưu. Kiểm tra bảng điều khiển và cấp quyền."
             },
             "polygonSaved": {
               "t": "Đa giác Parcel được tạo ra.",
@@ -30234,9 +30237,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "Lỗi lưu: lớp không cho phép sửa đổi. Hãy kiểm tra xem bạn đã ký tên vào và các lớp được chỉnh sửa, rồi thử lại.",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "Lỗi lưu: lớp không cho phép sửa đổi. Hãy kiểm tra xem bạn đã ký tên vào và các lớp được chỉnh sửa, rồi thử lại."
             },
             "helpTroubleStackedPolygon": {
               "t": "Sửa đổi một bưu kiện để lại đa giác thứ hai trên đầu trang cũ: thiết bị này không tìm thấy đa giác đã có khi tải, vì vậy nó thêm một đa giác. Thông điệp khi bạn tải đi qua cho biết liệu có tìm thấy đa giác không. Nhấn gần hơn vào một ranh giới của gói và nạp lại nó.",
@@ -30281,16 +30284,16 @@
           }
         },
         "zh-hk": {
-          "file": "38140b163238",
+          "file": "a84c2313fc4e",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -30544,9 +30547,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "儲存失敗 。 檢查控制台和層面權限 。",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "儲存失敗 。 檢查控制台和層面權限 。"
             },
             "polygonSaved": {
               "t": "建立 Parcel 多邊形 。",
@@ -31044,9 +31047,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "儲存失敗: 層面可能不允许編輯 。 請檢查您是否簽署, 且各層可編輯, 然後再試一次 。",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "儲存失敗: 層面可能不允许編輯 。 請檢查您是否簽署, 且各層可編輯, 然後再試一次 。"
             },
             "helpTroubleStackedPolygon": {
               "t": "編輯套件在舊的套件上留下了第二個多边形 : 元件在載入過程時找不到现存的多边形, 所以它增加了一個 。 載入過道時的訊息顯示是否找到多边形 。 點擊靠近包裹的邊界線, 再加載它 。",
@@ -31091,16 +31094,16 @@
           }
         },
         "zh-tw": {
-          "file": "38140b163238",
+          "file": "a84c2313fc4e",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
-            "stale": 0,
-            "missing": 0
+            "machine": 157,
+            "stale": 2,
+            "missing": 3
           },
           "entries": {
             "widgetTitle": {
@@ -31354,9 +31357,9 @@
               "h": "aa47053172fb"
             },
             "saveFailed": {
-              "t": "儲存失敗 。 檢查控制台和層面權限 。",
-              "src": "machine",
-              "h": "36040bdea9dc"
+              "src": "stale",
+              "h": "d2c03ae384b3",
+              "old": "儲存失敗 。 檢查控制台和層面權限 。"
             },
             "polygonSaved": {
               "t": "建立 Parcel 多邊形 。",
@@ -31854,9 +31857,9 @@
               "h": "99a249283aaf"
             },
             "helpTroubleSaveFailed": {
-              "t": "儲存失敗: 層面可能不允许編輯 。 請檢查您是否簽署, 且各層可編輯, 然後再試一次 。",
-              "src": "machine",
-              "h": "ab164afdcd44"
+              "src": "stale",
+              "h": "8a9c74ae6ad1",
+              "old": "儲存失敗: 層面可能不允许編輯 。 請檢查您是否簽署, 且各層可編輯, 然後再試一次 。"
             },
             "helpTroubleStackedPolygon": {
               "t": "編輯套件在舊的套件上留下了第二個多边形 : 元件在載入過程時找不到现存的多边形, 所以它增加了一個 。 載入過道時的訊息顯示是否找到多边形 。 點擊靠近包裹的邊界線, 再加載它 。",

@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 1.8.6 (2026-12-03)
+
+- Fixed: the parcel polygon could fail to save while the lines saved, with a message blaming layer permissions. Values are now fitted to each field's type before saving (an empty or non-numeric value going into a number field is sent as empty, decimals into integer fields are rounded, text longer than the field is cut to fit), since an enterprise geodatabase refuses the whole edit when one value does not fit. Reported on Developer Edition 1.17 against an enterprise geodatabase feature dataset.
+- Fixed: layers created with Z values enabled now get Z = 0 on every vertex, so their edits are not refused.
+- Changed: each layer is saved and reported on its own. A refused layer gets a sentence with the server's own reason, and a failed save shows the error instead of "Check the console and layer permissions."
+
 ## 1.8.5 (2026-12-01)
 
 - Fixed: Save no longer reports that no target layers are configured when they are. The widget relied on another widget or the map to have loaded the layer data sources first; it now creates them itself (from its own data source settings, then by id, then from the service URL) and loads the layer before saving. Reported on Developer Edition 1.17 against an enterprise geodatabase feature service.
