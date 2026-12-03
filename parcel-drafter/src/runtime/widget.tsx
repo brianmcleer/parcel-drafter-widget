@@ -31,7 +31,7 @@ import { PlanSettingsPanel } from './components/plan-settings'
 import { MiscloseDetailsPanel } from './components/misclose-details'
 import { ParcelTools } from './components/parcel-tools'
 import { saveTraverse, type EditSession } from './lib/save-utils'
-import { selectParcelAtPoint } from './lib/edit-utils'
+import { selectParcelAtPoint, boxAround } from './lib/edit-utils'
 import { readAttribute, getMissingFields } from './lib/field-utils'
 import { CalciteIcon } from 'calcite-components'
 import HelpPopup from './components/HelpPopup'
@@ -506,9 +506,8 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
             if (!layer) return
             try {
                 const q = layer.createQuery()
-                q.geometry = clickedMapPoint
-                q.distance = tolerance
-                q.units = 'meters'
+                // a box, not point-plus-distance: some services ignore a query distance
+                q.geometry = boxAround(clickedMapPoint, tolerance)
                 q.spatialRelationship = 'intersects'
                 q.returnGeometry = true
                 q.outSpatialReference = view.spatialReference
@@ -885,7 +884,7 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
         // walk for unclosed boundaries; lines come back chained end-to-start
         const selection = await selectParcelAtPoint(clickedMapPoint, tolerance, lineLayer, polygonLayer)
         if (!selection.lineFeatures.length) {
-            this.setState({ message: { text: this.nls('noFeaturesFound'), type: 'error' } })
+            this.setState({ message: { text: this.nls('noLinesAtClick'), type: 'error' } })
             return
         }
 
@@ -921,9 +920,12 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
             const missing = getMissingFields(lineLayer, [fm.bearing, fm.distance, fm.radius, fm.lineType])
             this.setState({
                 message: {
+                    // fields exist but are empty: lines not drawn with this widget
                     text: missing.length > 0
                         ? this.nls('fieldsNotOnLayer').replace('{fields}', missing.join(', '))
-                        : this.nls('noFeaturesFound'),
+                        : this.nls('linesWithoutValues')
+                            .replace('{count}', String(selection.lineFeatures.length))
+                            .replace('{bearing}', fm.bearing).replace('{distance}', fm.distance),
                     type: 'error'
                 }
             })

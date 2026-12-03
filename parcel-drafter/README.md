@@ -226,6 +226,7 @@ points are not tracked by object id), so points are only created on first save.
 
 ## Changelog
 
+- **2026-12-03, 1.8.7**: Edit traverse finds saved lines on enterprise geodatabase services that ignore a search distance, and says plainly whether no lines were found or the lines hold no bearing and distance values.
 - **2026-12-03, 1.8.6**: The parcel polygon no longer fails to save when a value does not fit its field or the layer has Z values enabled, and a refused layer now shows the server's reason instead of a message about permissions.
 - **2026-12-01, 1.8.5**: Save no longer reports that no target layers are configured when they are. The widget now creates the layer data sources itself instead of relying on another widget or the map to have loaded them, and a separate message covers layers that are configured but cannot be loaded.
 - **2026-09-17, 1.8.1**: Packaging: the Visual Studio editor shims are no longer in the release zip.

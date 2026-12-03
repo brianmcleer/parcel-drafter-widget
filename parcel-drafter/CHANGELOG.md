@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 1.8.7 (2026-12-03)
+
+- Fixed: Edit traverse could report "No parcel lines with the configured fields were found" when clicking a saved line. The widget sent the click with a search distance and relied on the server to widen it; some enterprise geodatabase feature services ignore that distance, so a click slightly off the line found nothing. It now searches with a small box around the click, which every service handles. The same change applies to snapping the start point to the configured layers.
+- Fixed: line and polygon lookups are requested in the map's coordinate system, so the click tolerance means the same thing when the layers are stored in a different one.
+- Changed: that one message is now two. "No parcel lines were found where you clicked" when nothing is there, and a message naming the bearing and distance fields when lines are there but hold no values (lines not drawn with this widget).
+
 ## 1.8.6 (2026-12-03)
 
 - Fixed: the parcel polygon could fail to save while the lines saved, with a message blaming layer permissions. Values are now fitted to each field's type before saving (an empty or non-numeric value going into a number field is sent as empty, decimals into integer fields are rounded, text longer than the field is cut to fit), since an enterprise geodatabase refuses the whole edit when one value does not fit. Reported on Developer Edition 1.17 against an enterprise geodatabase feature dataset.

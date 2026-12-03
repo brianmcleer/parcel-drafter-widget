@@ -5,6 +5,24 @@
  * Replaces the WAB initEditing connectivity behavior on JS API 4.x.
  */
 import Point from 'esri/geometry/Point'
+import Polygon from 'esri/geometry/Polygon'
+
+/** A small square around a point, used as the query shape for "what is near this
+ *  click". The widget used to send the point plus a distance and let the server
+ *  buffer it, but not every service honors a query distance: feature services on
+ *  some enterprise geodatabases ignore it, the query becomes "what touches this
+ *  exact point", and a click a hair off the line finds nothing. A box is plain
+ *  geometry that every service understands. `tolerance` is in the units of the
+ *  point's spatial reference. */
+export function boxAround (point: any, tolerance: number): Polygon {
+  const t = Math.max(tolerance, 0)
+  const x: number = point.x
+  const y: number = point.y
+  return new Polygon({
+    rings: [[[x - t, y - t], [x - t, y + t], [x + t, y + t], [x + t, y - t], [x - t, y - t]]],
+    spatialReference: point.spatialReference
+  })
+}
 
 export interface ChainedFeature {
   feature: __esri.Graphic
@@ -83,6 +101,9 @@ export async function selectParcelAtPoint (
   polygonLayer: __esri.FeatureLayer | null
 ): Promise<ParcelSelection> {
   const result: ParcelSelection = { lineFeatures: [], polygonFeature: null }
+  // Everything is asked for in the map's spatial reference, so the tolerance (map
+  // units) means the same thing for the click, the line ends and the chaining.
+  const mapSR = clickedMapPoint.spatialReference
 
   // 1) closed parcel via polygon layer
   if (polygonLayer) {
@@ -96,9 +117,10 @@ export async function selectParcelAtPoint (
       // line queries use makes the hit consistent across both. Without it the
       // polygon is not found, the edit session has no polygon to update, and saving
       // stacks a second polygon on top of the original.
-      pq.distance = toleranceMapUnits
+      pq.geometry = boxAround(clickedMapPoint, toleranceMapUnits)
       pq.spatialRelationship = 'intersects'
       pq.returnGeometry = true
+      pq.outSpatialReference = mapSR
       pq.outFields = ['*']
       const pfs = await polygonLayer.queryFeatures(pq)
       if (pfs.features.length > 0) {
@@ -107,6 +129,7 @@ export async function selectParcelAtPoint (
         lq.geometry = result.polygonFeature.geometry
         lq.spatialRelationship = 'intersects'
         lq.returnGeometry = true
+        lq.outSpatialReference = mapSR
         lq.outFields = ['*']
         const lfs = await lineLayer.queryFeatures(lq)
         result.lineFeatures = chainLineFeatures(lfs.features, toleranceMapUnits)
@@ -119,10 +142,10 @@ export async function selectParcelAtPoint (
 
   // 2) unclosed parcel: seed from the clicked line, walk connectivity
   const seedQuery = lineLayer.createQuery()
-  seedQuery.geometry = clickedMapPoint
-  seedQuery.distance = toleranceMapUnits
+  seedQuery.geometry = boxAround(clickedMapPoint, toleranceMapUnits)
   seedQuery.spatialRelationship = 'intersects'
   seedQuery.returnGeometry = true
+  seedQuery.outSpatialReference = mapSR
   seedQuery.outFields = ['*']
   const seed = await lineLayer.queryFeatures(seedQuery)
   if (seed.features.length === 0) return result
@@ -141,10 +164,10 @@ export async function selectParcelAtPoint (
     let grew = false
     for (const ep of endpoints) {
       const q = lineLayer.createQuery()
-      q.geometry = ep
-      q.distance = toleranceMapUnits
+      q.geometry = boxAround(ep, toleranceMapUnits)
       q.spatialRelationship = 'intersects'
       q.returnGeometry = true
+      q.outSpatialReference = mapSR
       q.outFields = ['*']
       const fs = await lineLayer.queryFeatures(q)
       for (const f of fs.features) {

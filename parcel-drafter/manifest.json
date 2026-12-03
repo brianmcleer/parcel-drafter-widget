@@ -1,7 +1,7 @@
 {
   "name": "parcel-drafter",
   "type": "widget",
-  "version": "1.8.6",
+  "version": "1.8.7",
   "exbVersion": "1.22.0",
   "author": "Brian McLeer, Nicholas Cramer, and Eric McAvoy",
   "label": "Parcel Drafter",
