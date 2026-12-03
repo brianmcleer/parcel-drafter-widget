@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Kļūdaina attiecība (1:n)",
         settingSnappingTolerance: "Pielipšanas pielaide (pikseļi)",
         settingLabels: "Kāju etiķetes",
-        settingLabelPlacement: "Marķējuma novietojums",
+        settingLabelPlacement: "Kartes teksta pozīcija",
         settingLabelPlacementBeside: "Blakus līnijai",
         settingLabelPlacementOn: "Uz līnijas",
         settingLabelOffset: "Marķējuma attālums no līnijas (punkti)",

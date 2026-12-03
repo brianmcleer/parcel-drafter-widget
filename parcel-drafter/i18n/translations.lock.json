@@ -206,16 +206,16 @@
       },
       "locales": {
         "ar": {
-          "file": "37156d54699c",
+          "file": "e0181dc9fce2",
           "counts": {
-            "esri": 37,
-            "esri-check": 1,
+            "esri": 36,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -457,6 +457,11 @@
               "t": "نؤمن على الأقل طبقة مستهدفة واحدة في بيئات النوافذ قبل الإنقاذ",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "الطبقات المستهدفة مصممة في مواضع النظارات ولكن لا يمكن تحميلها. تحقق من أن الطبقات لا تزال في التطبيق، أنّك موقّعة في الوصول إلى التحرير لهم، وكونول بروزر للسبب.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "منقذ {lines} الخطوط والخطوط {points} نقاط",
@@ -973,6 +978,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "إنقاذ يقول أن الطبقات المستهدفة لا يمكن تحميلها: الطبقات مجهزة، ولكن التطبيق لا يمكن فتحها. تأكّدْ بأنّك موقّعُ في ويُسْمحُ لتحريرهم، ثمّ يُحاولُ ثانيةً. إذا استمر الأمر في الحدوث، أخبر صاحب التطبيق.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "فالقيم المنقذة تعود فارغة، أو أن مسار (إديت) لا يجد شيئاً: فالأسماء الميدانية في أماكن النظارات لا توجد على الطبقة. والرسائل الرأسمالية لا تهم، ولكن التهجئة تفعل، وطبقة مستضافة يمكن أن تستخدم أسماء مختلفة من خدمة الخرائط التي جاءت منها. أفتحوا المواهب و أختاروا الحقول مجدداً",
               "src": "machine",
@@ -1006,16 +1016,16 @@
           }
         },
         "bg": {
-          "file": "93b55fd49fa2",
+          "file": "387216bcb508",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -1257,6 +1267,11 @@
               "t": "Настройване на поне един таргетен слой в настройките на джаджата преди запис.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Обектните слоеве са поставени в настройките на джаджата, но не могат да бъдат заредени. Проверете дали слоевете са все още в приложението, че сте влезли с достъп до тях и конзолата на браузъра поради тази причина.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Спасен {lines} линии и {points} точки.",
@@ -1773,6 +1788,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Запис казва, че целевите слоеве не могат да бъдат заредени: слоевете са създадени, но приложението не може да ги отвори. Проверете дали сте влезли и ви е позволено да ги редактирате, след което опитайте отново. Ако продължава да се случва, кажи на собственика на приложението.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Запазените стойности се връщат празни, или Редактиране на кръстовището не намира нищо: имената на полетата в настройките на джаджата не съществуват на слоя. Главните букви не са от значение, но правописът има, а хостваният слой може да използва различни имена от услугата карта, от която идва. Отворете настройките на джаджата и изберете полетата отново.",
               "src": "machine",
@@ -1806,16 +1826,16 @@
           }
         },
         "bs": {
-          "file": "a8ed876cfa79",
+          "file": "aec3539f6d0d",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 156,
+            "machine": 158,
             "stale": 0,
-            "missing": 3
+            "missing": 1
           },
           "entries": {
             "widgetTitle": {
@@ -2057,6 +2077,11 @@
               "t": "Podesite najmanje jedan ciljni sloj u postavkama grafičkog elementa prije snimanja.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Ciljni slojevi su postavljeni u postavkama grafičkog elementa, ali nisu mogli biti učitani. Provjerite da li su slojevi još uvijek u aplikaciji, da ste upisani sa pristupom za njihovo mijenjanje i konzolom preglednika iz razloga.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Snimljene {lines} linije i {points} tačke.",
@@ -2568,6 +2593,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Snimi kaže da se ciljni slojevi nisu mogli učitati: slojevi su postavljeni, ali aplikacija ih nije mogla otvoriti. Provjerite da li ste se prijavili i da li vam je dozvoljeno da ih uređujete, onda pokušajte ponovo. Ako se nastavi dešavati, recite vlasniku aplikacije.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Snimljene vrijednosti se vraćaju prazne ili Izmjene traverse ne nalaze ništa: imena polja u postavkama grafičkog elementa ne postoje na sloju. Kapitalna slova nisu bitna, ali pravopis da, i sloj domaćina može koristiti različita imena od servisa mape iz kojeg je došao. Otvorite postavke grafičkog elementa i izaberite polja ponovo.",
               "src": "machine",
@@ -2601,16 +2631,16 @@
           }
         },
         "ca": {
-          "file": "0e28347915ae",
+          "file": "b6c08ad05565",
           "counts": {
             "esri": 37,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 158,
+            "machine": 160,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -2857,6 +2887,11 @@
               "t": "Configura com a mínim una capa de destí a l' arranjament de l' estri abans de desar.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Les capes de destí estan configurades a l' arranjament de l' estri però no s' ha pogut carregar. Comproveu que les capes encara estan a l'app, que esteu signades amb accés per editar-les, i la consola del navegador per la raó.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Desat {lines} línies i {points} Punts.",
@@ -3373,6 +3408,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Desa diu que les capes de destí no es poden carregar: les capes estan aixecades, però l' aplicació no les pot obrir. Comproveu que esteu signat i permès editar-los, i tornar- ho a provar. Si continua dient-li al propietari de l'aplicació.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Els valors desats tornen buits, o Edita l' creuat no troba res: els noms dels camps de l' estri no existeixen a la capa. Les lletres majúscules no importen, però l' ortografia ho fa, i una capa allotjada pot usar noms diferents del servei del mapa que prové. Obre l' arranjament de l' estri i torna a seleccionar els camps.",
               "src": "machine",
@@ -3406,16 +3446,16 @@
           }
         },
         "cs": {
-          "file": "6441d3c8c8ce",
+          "file": "92e621612522",
           "counts": {
-            "esri": 38,
-            "esri-check": 0,
+            "esri": 37,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -3657,6 +3697,11 @@
               "t": "Nastavit alespoň jednu cílovou vrstvu v nastavení widget před uložením.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Cílové vrstvy jsou nastaveny v nastavení widget, ale nelze je načíst. Zkontrolujte, zda vrstvy jsou stále v aplikaci, že jste přihlášeni s přístupem k jejich editaci, a konzole prohlížeče z tohoto důvodu.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Uložené {lines} čáry a {points} body.",
@@ -4173,6 +4218,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Uložit říká, že cílové vrstvy nelze načíst: vrstvy jsou nastaveny, ale aplikace nemohla otevřít. Zkontrolujte, zda jste přihlášeni a dovoleno je editovat, pak zkuste znovu. Jestli se to bude dít dál, řekni to majiteli aplikace.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Uložené hodnoty se vrací prázdné, nebo Upravit traverse nic nenajde: názvy polí v nastavení widget neexistují na vrstvě. Na velkých dopisech nezáleží, ale pravopis ano, a hostitelská vrstva může používat různá jména než mapový servis, ze kterého pochází. Otevřete nastavení widget a vyberte pole znovu.",
               "src": "machine",
@@ -4206,16 +4256,16 @@
           }
         },
         "da": {
-          "file": "0a3faaf14c66",
+          "file": "d2db5a8af43e",
           "counts": {
             "esri": 36,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 159,
+            "machine": 161,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -4467,6 +4517,11 @@
               "t": "Indstil mindst et mållag i kontrolindstillingerne før du gemmer.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Mållagene er sat i kontrolindstillingerne, men kunne ikke indlæses. Kontroller, at lagene stadig er i den app, som du er logget ind med adgang til at redigere dem, og browseren konsol af den grund.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Gemt {lines} linjer og {points} Punkt.",
@@ -4983,6 +5038,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Gem siger, at mållagene ikke kunne indlæses: lagene er sat op, men appen kunne ikke åbne dem. Kontroller, at du er logget ind og lov til at redigere dem, så prøv igen. Hvis det bliver ved med at ske, så fortæl det til ejeren af appen.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Gemte værdier kommer tom tilbage, eller Redigér traverse finder intet: feltnavnene i kontrolindstillingerne findes ikke på laget. Kapitalbreve betyder ikke noget, men stavning gør, og et hostet lag kan bruge andre navne end den korttjeneste, det kom fra. Åbn kontrolindstillingerne og vælg felterne igen.",
               "src": "machine",
@@ -5016,16 +5076,16 @@
           }
         },
         "de": {
-          "file": "066754905ea2",
+          "file": "32af0dac9f25",
           "counts": {
             "esri": 35,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 160,
+            "machine": 162,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -5282,6 +5342,11 @@
               "t": "Konfigurieren Sie vor dem Speichern mindestens eine Zielschicht in den Widget-Einstellungen.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Die Zielschichten werden in den Widget-Einstellungen eingestellt, konnten aber nicht geladen werden. Überprüfen Sie, ob sich die Ebenen noch in der App befinden, ob Sie mit Zugriff auf die Bearbeitung angemeldet sind, und die Browserkonsole aus dem Grund.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Gerettet {lines} Leitungen und {points} Punkte.",
@@ -5798,6 +5863,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Save sagt, dass die Zielebenen nicht geladen werden konnten: Die Ebenen sind eingerichtet, aber die App konnte sie nicht öffnen. Überprüfen Sie, ob Sie angemeldet sind und sie bearbeiten dürfen, und versuchen Sie es erneut. Wenn es immer wieder passiert, informieren sie den app-besitzer.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Gespeicherte Werte kommen leer zurück oder Edit traverse findet nichts: Die Feldnamen in den Widget-Einstellungen existieren nicht auf der Ebene. Großbuchstaben spielen keine Rolle, aber die Rechtschreibung ist wichtig, und eine gehostete Schicht kann andere Namen verwenden als der Kartendienst, von dem sie stammt. Öffnen Sie die Widget-Einstellungen und wählen Sie die Felder erneut aus.",
               "src": "machine",
@@ -5831,16 +5901,16 @@
           }
         },
         "el": {
-          "file": "c2e426c0bee4",
+          "file": "aec23d4a4b90",
           "counts": {
-            "esri": 36,
-            "esri-check": 2,
+            "esri": 37,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -6082,6 +6152,11 @@
               "t": "Configure τουλάχιστον ενός στρώματος στόχου στις ρυθμίσεις γραφικού συστατικού πριν από την αποθήκευση.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Τα στρώματα προορισμού είναι ρυθμισμένα στις ρυθμίσεις γραφικού συστατικού αλλά δεν μπορούν να φορτωθούν. Ελέγξτε ότι τα στρώματα είναι ακόμα στην εφαρμογή, ότι είστε συνδεδεμένοι με την πρόσβαση για την επεξεργασία τους, και την κονσόλα του προγράμματος περιήγησης για το λόγο αυτό.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Αποθήκευση {lines} γραμμές και {points} Σημεία.",
@@ -6598,6 +6673,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Αποθήκευση λέει ότι τα στρώματα στόχο δεν μπορούσε να φορτωθεί: τα στρώματα είναι στημένα, αλλά η εφαρμογή δεν μπορούσε να τα ανοίξει. Ελέγξτε ότι είστε συνδεδεμένοι και επιτρέπεται να τα επεξεργαστείτε, στη συνέχεια, προσπαθήστε ξανά. Αν συνεχίσει να συμβαίνει, πες το στον ιδιοκτήτη της εφαρμογής.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Οι αποθηκευμένες τιμές επιστρέφουν κενές, ή Επεξεργασία τραβέρσα δεν βρίσκει τίποτα: τα ονόματα πεδίου στις ρυθμίσεις γραφικού συστατικού δεν υπάρχουν στο στρώμα. Τα κεφαλαία γράμματα δεν έχουν σημασία, αλλά η ορθογραφία έχει, και ένα φιλοξενούμενο στρώμα μπορεί να χρησιμοποιήσει διαφορετικά ονόματα από την υπηρεσία χάρτη από την οποία προήλθε. Ανοίξτε τις ρυθμίσεις widget και επιλέξτε ξανά τα πεδία.",
               "src": "machine",
@@ -6631,16 +6711,16 @@
           }
         },
         "es": {
-          "file": "ac008605eca5",
+          "file": "aa64bf30a2dd",
           "counts": {
             "esri": 37,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 158,
+            "machine": 160,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -6887,6 +6967,11 @@
               "t": "Configure al menos una capa de destino en la configuración del widget antes de guardar.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Las capas de destino se establecen en la configuración del widget, pero no se pueden cargar. Compruebe que las capas todavía están en la aplicación, que se ha firmado con el acceso para editarlas, y la consola del navegador por la razón.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Guardado {lines} líneas y líneas {points} puntos.",
@@ -7403,6 +7488,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Guardar dice que las capas de destino no se pueden cargar: las capas están establecidas, pero la aplicación no pudo abrirlas. Comprueba que estás firmado y te permite editarlos, y luego intentarlo de nuevo. Si sigue sucediendo, dígale al dueño de la aplicación.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Los valores guardados vuelven vacíos, o Editar transversal no encuentra nada: los nombres de campo en la configuración del widget no existen en la capa. Las letras mayúsculas no importan, pero la ortografía lo hace, y una capa anfitriona puede usar diferentes nombres que el servicio del mapa de que vino. Abra la configuración del widget y elija los campos de nuevo.",
               "src": "machine",
@@ -7436,16 +7526,16 @@
           }
         },
         "et": {
-          "file": "32b153e223de",
+          "file": "33a371097928",
           "counts": {
             "esri": 36,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -7687,6 +7777,11 @@
               "t": "Seadista enne salvestamist vidina seadistustes vähemalt üks sihtkiht.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Sihtkihid on määratud vidina seadistustes, kuid neid ei saa laadida. Kontrollige, et kihid on endiselt rakenduses, et olete sisse logitud, et neid redigeerida, ja brauseri konsool põhjusel.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Päästsin {lines} jooned {points} punkte.",
@@ -8203,6 +8298,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Salvesta ütleb, et sihtkihte ei saa laadida: kihid on seadistatud, kuid rakendus ei suutnud neid avada. Kontrollige, kas olete sisse logitud ja lubate neid redigeerida, seejärel proovige uuesti. Kui see juhtub, öelge rakenduse omanikule.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Salvestatud väärtused tulevad tagasi tühjalt või Redigeerimine traverse ei leia midagi: kihil ei ole vidina seadistustes väljanimesid. Suurtähed ei ole olulised, kuid õigekiri teeb, ja hostitud kiht võib kasutada erinevaid nimesid kui kaarditeenus, millest see tuli. Avage vidina seadistused ja valige uuesti väljad.",
               "src": "machine",
@@ -8236,16 +8336,16 @@
           }
         },
         "fi": {
-          "file": "5d664b0bc909",
+          "file": "0fbc4fe1717f",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -8487,6 +8587,11 @@
               "t": "Määrittele vähintään yksi kohdekerros widget-asetuksissa ennen tallentamista.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Kohdetasot on asetettu widget-asetuksissa, mutta niitä ei voitu ladata. Tarkista, että kerrokset ovat edelleen sovelluksessa, että olet kirjautunut sisään pääsy muokata niitä, ja selain konsoli syystä.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Tallennettu {lines} linjat ja {points} pistettä.",
@@ -9003,6 +9108,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Tallenna sanoo kohde kerroksia ei voitu ladata: kerrokset on asetettu, mutta sovellus ei voinut avata niitä. Tarkista, että olet kirjautunut sisään ja saa muokata niitä, sitten yrittää uudelleen. Jos se jatkuu, kerro sovelluksen omistajalle.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Tallennetut arvot palaavat tyhjinä tai Edit traverse ei löydä mitään: kentän nimiä widget-asetuksissa ei ole olemassa kerroksen. Isoilla kirjaimilla ei ole väliä, mutta oikeinkirjoitus tekee, ja isännöidyllä kerroksella voi käyttää eri nimiä kuin karttapalvelulla. Avaa widget asetukset ja valitse kentät uudelleen.",
               "src": "machine",
@@ -9036,16 +9146,16 @@
           }
         },
         "fr": {
-          "file": "95ba0cc6137a",
+          "file": "3ba4828482f5",
           "counts": {
-            "esri": 34,
-            "esri-check": 0,
+            "esri": 32,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 161,
+            "machine": 163,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -9307,6 +9417,11 @@
               "t": "Configurez au moins un calque cible dans les paramètres du widget avant d'enregistrer.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Les calques cibles sont définis dans les paramètres du widget mais ne peuvent pas être chargés. Vérifiez que les calques sont toujours dans l'application, que vous êtes connecté avec l'accès pour les modifier, et la console du navigateur pour la raison.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Enregistrer {lines} lignes et {points} et des points.",
@@ -9823,6 +9938,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Save dit que les calques cibles ne peuvent pas être chargés : les calques sont configurés, mais l'application ne peut pas les ouvrir. Vérifiez que vous êtes connecté et autorisé à les modifier, puis essayez à nouveau. Si ça continue, informez le propriétaire de l'application.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Les valeurs enregistrées reviennent vides, ou Édition traversée ne trouve rien : les noms de champ dans les paramètres du widget n'existent pas sur le calque. Les lettres majuscules n'ont pas d'importance, mais l'orthographe le fait, et une couche hébergée peut utiliser différents noms que le service de carte dont elle est issue. Ouvrez les paramètres du widget et choisissez à nouveau les champs.",
               "src": "machine",
@@ -9856,16 +9976,16 @@
           }
         },
         "he": {
-          "file": "307783379b59",
+          "file": "4dee8b87ffb7",
           "counts": {
-            "esri": 38,
-            "esri-check": 0,
+            "esri": 37,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -10107,6 +10227,11 @@
               "t": "הגדר לפחות שכבת יעד אחת בהגדרות הווידג'ט לפני החיסכון.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "שכבות היעד מוגדרות בהגדרות הווידג'ט, אך לא ניתן לטעון אותן. בדוק כי השכבות עדיין ביישום, כי אתה חתום עם גישה לערוך אותם, ואת קונסולת הדפדפן מסיבה.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "להציל {lines} קווים ו {points} נקודות.",
@@ -10623,6 +10748,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "שמור אומר ששכבות היעד לא ניתן לטעון: השכבות נקבעות, אבל האפליקציה לא יכלה לפתוח אותן. בדוק שאתה חתום וניתן לערוך אותם, נסה שוב. אם זה ממשיך לקרות, אמור לבעל האפליקציה.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "ערכים נשמרים חוזרים ריקים, או עריכה חוצה לא מוצא דבר: שמות השדה בהגדרות הווידג'ט אינם קיימים על השכבה. מכתבי ההון אינם חשובים, אך האיות עושה, ושכבה מתארחתת יכולה להשתמש בשמות שונים מאשר בשירות המפה שממנו הגיעו. פתח את הגדרות הווידג'ט ובחר שוב את השדות.",
               "src": "machine",
@@ -10656,16 +10786,16 @@
           }
         },
         "hr": {
-          "file": "23772d4e52a3",
+          "file": "f404bab2201d",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -10907,6 +11037,11 @@
               "t": "Podesite barem jedan ciljni sloj u postavkama widgeta prije spremanja.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Ciljni slojevi su postavljeni u postavkama widgeta, ali se nisu mogli učitati. Provjerite da li su slojevi još uvijek u aplikaciji, da ste upisani s pristupom za njihovo uređivanje, i konzola preglednika s razlogom.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Snimljeno {lines} linije i {points} točke.",
@@ -11423,6 +11558,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Spremi kaže da ciljni slojevi nisu mogli biti učitani: slojevi su postavljeni, ali aplikacija ih nije mogla otvoriti. Provjerite da li ste se prijavili i da li vam je dozvoljeno da ih uređujete, onda pokušajte ponovo. Ako se nastavi događati, recite vlasniku aplikacije.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Ušteđene vrijednosti se vraćaju prazne, ili Uredi traverse ne nalazi ništa: imena polja u postavkama widgeta ne postoje na sloju. Kapitalna slova nisu bitna, ali pravopis da, i hostes sloj može koristiti različita imena od servisa mape iz kojeg je došao. Otvorite postavke widgeta i ponovno odaberite polja.",
               "src": "machine",
@@ -11456,16 +11596,16 @@
           }
         },
         "hu": {
-          "file": "65015883793d",
+          "file": "6701cbe20732",
           "counts": {
             "esri": 37,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -11707,6 +11847,11 @@
               "t": "A mentés előtt állítsa be legalább egy célréteget a widget beállításaiban.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "A célrétegek a widget beállításokban vannak beállítva, de nem voltak betöltve. Ellenőrizze, hogy a rétegek még mindig az alkalmazásban vannak-e, hogy be van-e jelentkezve a szerkesztéshez való hozzáféréssel, és hogy a böngésző konzol miért.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Mentett {lines} és {points} pont.",
@@ -12223,6 +12368,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Mentés azt mondja, a célrétegeket nem lehetett betölteni: a rétegeket beállították, de az alkalmazás nem tudta megnyitni őket. Ellenőrizze, hogy bejelentkezett-e, és lehetővé tette-e a szerkesztést, majd próbálja újra. Ha tovább történik, szólj az alkalmazás tulajdonosának.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "A megtakarított értékek üresen jönnek vissza, vagy a Traverse szerkesztése nem talál semmit: a widget beállításokban a mezőnevek nem léteznek a rétegen. A nagybetűk nem számítanak, de a helyesírás igen, és a házigazda réteg más neveket is használhat, mint a térképek szolgáltatása. Nyissa meg a widget beállításokat és válassza ki újra a mezőket.",
               "src": "machine",
@@ -12256,16 +12406,16 @@
           }
         },
         "id": {
-          "file": "aab60cb75d64",
+          "file": "b8d842db11f3",
           "counts": {
             "esri": 36,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 158,
+            "machine": 160,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -12512,6 +12662,11 @@
               "t": "Atur paling tidak satu lapis target di pengaturan widget sebelum menyimpan.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Lapisan target ditata pada pengaturan widget tapi tak dapat dimuat. Periksa bahwa lapisan-lapisan masih dalam aplikasi, bahwa Anda ditandatangani dengan akses untuk mengedit mereka, dan konsol peramban karena alasan.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Tersimpan {lines} garis dan {points} Poin.",
@@ -13028,6 +13183,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Simpan mengatakan lapisan target tidak dapat dimuat: lapisan-lapisan diatur, tetapi app tidak bisa membukanya. Periksa apakah Anda sudah masuk dan diizinkan untuk mengeditnya, lalu coba lagi. Jika itu terus terjadi, beritahu pemilik aplikasi.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Nilai tersimpan kembali kosong, atau Sunting traverse tak menemukan apa-apa: nama di pengaturan widget tak ada di lapis. Huruf kapital tidak penting, tapi ejaan berarti, dan lapisan yang diselenggarakan dapat menggunakan nama yang berbeda dari layanan peta tempat asalnya. Buka pengaturan widget dan pilih ruas lagi.",
               "src": "machine",
@@ -13061,16 +13221,16 @@
           }
         },
         "it": {
-          "file": "77d565d40ed6",
+          "file": "efebc4dcc928",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -13312,6 +13472,11 @@
               "t": "Configurare almeno uno strato di destinazione nelle impostazioni del widget prima di salvare.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Gli strati di destinazione sono impostati nelle impostazioni del widget, ma non potrebbero essere caricati. Controllare che gli strati sono ancora nell'app, che si è firmato con l'accesso per modificarli, e la console del browser per il motivo.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Salvataggio {lines} linee e {points} punti.",
@@ -13828,6 +13993,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Save dice che gli strati target non potrebbero essere caricati: gli strati sono impostati, ma l'applicazione non potrebbe aprirli. Controllare che si sono firmati e permesso di modificarli, quindi riprovare. Se continua a succedere, di' al proprietario dell'app.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "I valori salvati ritornano vuoti, o Modifica traverso non trova nulla: i nomi dei campi nelle impostazioni del widget non esistono sullo strato. Le lettere di capitale non hanno importanza, ma l'ortografia, e uno strato ospitato può usare nomi diversi rispetto al servizio di mappa da cui proviene. Aprire le impostazioni del widget e selezionare nuovamente i campi.",
               "src": "machine",
@@ -13861,16 +14031,16 @@
           }
         },
         "ja": {
-          "file": "3bddbb298df3",
+          "file": "3b1a9392057e",
           "counts": {
             "esri": 36,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -14112,6 +14282,11 @@
               "t": "保存する前にウィジェット設定で少なくとも1つのターゲットレイヤーを設定します。",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "対象レイヤーはウィジェットの設定で設定されますが、ロードできません。 レイヤーがまだアプリ内にあることを確認し、それらを編集するためのアクセスと、理由のブラウザコンソールで署名されていることを確認してください。",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "保存済み {lines} ラインおよびライン {points} ポイント.",
@@ -14628,6 +14803,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "保存すると、対象レイヤーが読み込まれることができません。レイヤーは設定されますが、アプリはそれらを開くことができません。 署名されていることを確認し、それらを編集することを許可して、もう一度試してください。 それが起こっているなら、アプリの所有者に指示して下さい。",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "保存された値が空に戻り、 または traverse を編集すると、 ウィジェットの設定のフィールド名がレイヤーに存在しません。 キャピタルレターは問題ありませんが、スペルは行われ、ホストレイターは、マップサービスよりも異なる名前を使うことができます。 ウィジェットの設定を開き、もう一度フィールドを選択します。",
               "src": "machine",
@@ -14661,16 +14841,16 @@
           }
         },
         "ko": {
-          "file": "25e92d512767",
+          "file": "bf067260c6f0",
           "counts": {
-            "esri": 37,
-            "esri-check": 1,
+            "esri": 38,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -14912,6 +15092,11 @@
               "t": "저장하기 전에 위젯 설정에서 적어도 하나의 대상 레이어를 구성합니다.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "대상 레이어는 위젯 설정에서 설정하지만로드 할 수 없습니다. 레이어가 여전히 앱에 있는지 확인, 당신이 편집 할 수있는 액세스와 서명하고, 이유에 대한 브라우저 콘솔.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "지원하다 {lines} 라인 및 {points} 이름 *",
@@ -15428,6 +15613,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Save는 대상 레이어가로드되지 않을 수 있다고 말합니다. 레이어가 설정되지만 앱은 열 수 없습니다. 당신이 서명하고 편집 할 수 있도록, 다음 다시 시도. 일이 계속되면 앱 소유자에게 알려줍니다.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Saved 값은 빈으로 돌아 오거나, traverse는 아무것도 찾을 수 없습니다. 위젯 설정의 필드 이름은 레이어에 존재하지 않습니다. 캐피탈 문자는 중요하지 않지만 맞춤법은 아니지만 호스팅 레이어는 맵 서비스보다 다른 이름을 사용할 수 있습니다. 위젯 설정을 열고 필드를 다시 선택합니다.",
               "src": "machine",
@@ -15461,16 +15651,16 @@
           }
         },
         "lt": {
-          "file": "9e2e6f8463d0",
+          "file": "01a2278aa6ca",
           "counts": {
             "esri": 37,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -15712,6 +15902,11 @@
               "t": "Konfigūruoti bent vieną tikslinį sluoksnį valdiklio nustatymuose prieš įrašant.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Tiksliniai sluoksniai nustatyti valdiklio nustatymuose, bet jų negalima įkelti. Patikrinkite, ar sluoksniai vis dar programėlė, kad esate prisijungę su prieiga redaguoti juos, ir naršyklės konsolės dėl priežasties.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Išsaugota {lines} linijos ir {points} taškai.",
@@ -16228,6 +16423,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Išsaugoti sako tikslinės sluoksniai negalėjo būti įkeltas: sluoksniai yra nustatyti, bet programa negalėjo atidaryti juos. Patikrinkite, ar esate prisijungę ir ar galite juos redaguoti, tada bandykite dar kartą. Jei tai nuolat vyksta, pasakykite programos savininkui.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Išsaugotos reikšmės grįžta tuščios arba Redaguoti traverse nieko neranda: laukelio pavadinimai valdiklio nustatymuose neegzistuoja sluoksnyje. Kapitaliniai laiškai neturi reikšmės, bet rašyba, ir patalpintas sluoksnis gali naudoti skirtingus pavadinimus nei žemėlapio paslauga, iš kurios jis atsirado. Atidarykite valdiklio nustatymus ir vėl pasirinkite laukelius.",
               "src": "machine",
@@ -16261,16 +16461,16 @@
           }
         },
         "lv": {
-          "file": "4adbbb89bb64",
+          "file": "d2c87aa6cc5b",
           "counts": {
-            "esri": 36,
-            "esri-check": 2,
+            "esri": 37,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -16512,6 +16712,11 @@
               "t": "Pirms saglabāšanas konfigurēt vismaz vienu mērķa slāni logdaļu iestatījumos.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Mērķa slāņi ir iestatīti logdaļu uzstādījumos, bet nevar ielādēt. Pārbaudiet, vai slāņi joprojām ir programmā, ka jums ir pierakstījies ar piekļuvi, lai rediģētu tos, un pārlūka konsole iemesla dēļ.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Saglabāts {lines} līnijas un {points} punktus.",
@@ -17028,6 +17233,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Saglabāt saka, ka mērķa slāņus neizdevās ielādēt: slāņi ir iestatīti, bet lietotne tos nevarēja atvērt. Pārbaudiet, vai esat pierakstījies un ļauj tos rediģēt, tad mēģiniet vēlreiz. Ja tas turpinās, pasakiet lietotnes īpašniekam.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Saglabātās vērtības nāk atpakaļ tukšs, vai Rediģēt traverss neatrod neko: lauku nosaukumi widget iestatījumi neeksistē uz slāņa. Galvaņiem nav nozīmes, bet pareizrakstība ir, un uzņemts slānis var izmantot dažādus nosaukumus nekā kartes pakalpojums tā nāca no. Atveriet logdaļu iestatījumus un izvēlieties laukus vēlreiz.",
               "src": "machine",
@@ -17061,16 +17271,16 @@
           }
         },
         "no": {
-          "file": "e4da938c4238",
+          "file": "95146e53b703",
           "counts": {
             "esri": 37,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 158,
+            "machine": 160,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -17317,6 +17527,11 @@
               "t": "Konfigurer minst ett mållag i elementinnstillingene før du lagrer.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Mållagene er satt i widgetinnstillingene, men kunne ikke lastes. Kontroller at lagene fortsatt er i appen, at du er logget på med tilgang til å redigere dem, og nettleserkonsollen av grunn.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Lagret {lines} linjer og {points} poeng.",
@@ -17833,6 +18048,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Lagre sier at mållagene ikke kunne lastes: lagene er satt opp, men appen kunne ikke åpne dem. Sjekk at du er logget på og tillatt å redigere dem, og prøv deretter igjen. Hvis det fortsetter å skje, fortell app-eieren.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Lagra verdier kommer tilbake tom, eller Rediger kryss finner ingenting: feltnavnene i widgetinnstillingene eksisterer ikke på laget. Store bokstaver spiller ingen rolle, men staving gjør det, og et hostet lag kan bruke forskjellige navn enn karttjenesten det kom fra. Åpne elementinnstillingene og velg feltene igjen.",
               "src": "machine",
@@ -17866,16 +18086,16 @@
           }
         },
         "nl": {
-          "file": "a5c5973884a5",
+          "file": "0c33fb9a1e5d",
           "counts": {
             "esri": 37,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 158,
+            "machine": 160,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -18117,6 +18337,11 @@
               "t": "Configureer ten minste één doellaag in de widget-instellingen voordat u opslaat.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "De doellagen zijn ingesteld in de widget-instellingen maar konden niet geladen worden. Controleer of de lagen nog steeds in de app zitten, dat u bent aangemeld met toegang om ze te bewerken, en de browserconsole om de reden.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Opgeslagen {lines} lijnen en {points} punten.",
@@ -18638,6 +18863,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Opslaan zegt dat de doellagen niet geladen konden worden: de lagen zijn ingesteld, maar de app kon ze niet openen. Controleer of u bent aangemeld en toegestaan om ze te bewerken, probeer het dan opnieuw. Als het blijft gebeuren, vertel het de app eigenaar.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Opgeslagen waarden komen leeg terug, of Bewerk traverse vindt niets: de veldnamen in de widget-instellingen bestaan niet op de laag. Hoofdletters maken niet uit, maar spelling wel, en een gehoste laag kan andere namen gebruiken dan de kaartservice waar het vandaan kwam. Open de widget-instellingen en kies de velden opnieuw.",
               "src": "machine",
@@ -18671,16 +18901,16 @@
           }
         },
         "pl": {
-          "file": "dc5388ed3434",
+          "file": "70875ee7967c",
           "counts": {
-            "esri": 37,
-            "esri-check": 1,
+            "esri": 36,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -18922,6 +19152,11 @@
               "t": "Konfiguracja co najmniej jednej warstwy docelowej w ustawieniach widżetu przed zapisaniem.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Warstwy docelowe są ustawione w ustawieniach widżetu, ale nie mogą być wczytane. Sprawdź, czy warstwy są nadal w aplikacji, że jesteś zalogowany z dostępem do ich edycji, i konsoli przeglądarki z tego powodu.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Uratowana {lines} linie oraz {points} punkty.",
@@ -19438,6 +19673,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Zapisz mówi, że warstwy docelowe nie mogły być załadowane: warstwy są ustawione, ale aplikacja nie mogła ich otworzyć. Sprawdź, czy jesteś zalogowany i możesz je edytować, a następnie spróbuj ponownie. Jeśli tak dalej będzie, powiedz właścicielowi aplikacji.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Zapisane wartości wracają puste, lub Edycja traverse nic nie znajduje: nazwy pola w ustawieniach widget nie istnieją na warstwie. Duże litery nie mają znaczenia, ale pisownia ma znaczenie, a hostowana warstwa może używać różnych nazw niż usługa mapy, z której pochodzi. Otwórz ustawienia widgetu i wybierz ponownie pola.",
               "src": "machine",
@@ -19471,16 +19711,16 @@
           }
         },
         "pt-br": {
-          "file": "bf498a43ab87",
+          "file": "c53f876882cf",
           "counts": {
             "esri": 35,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 160,
+            "machine": 162,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -19737,6 +19977,11 @@
               "t": "Configure pelo menos uma camada alvo nas configurações do widget antes de salvar.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "As camadas de alvo estão definidas nas configurações do widget mas não puderam ser carregadas. Verifique se as camadas ainda estão no aplicativo, que você está conectado com acesso para editá-las, e o console do navegador pela razão.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Salvo. {lines} Linhas e {points} Pontos.",
@@ -20253,6 +20498,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Save diz que as camadas do alvo não puderam ser carregadas: as camadas estão configuradas, mas o aplicativo não pôde abri-las. Verifique se tem permissão para editá-los, e tente de novo. Se continuar acontecendo, diga ao dono do aplicativo.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Valores salvos voltam vazios, ou o Edit transversal não encontra nada: os nomes dos campos nas configurações do widget não existem na camada. As letras maiúsculas não importam, mas a ortografia importa, e uma camada hospedada pode usar nomes diferentes do serviço de mapas de onde veio. Abra as configurações do widget e escolha os campos novamente.",
               "src": "machine",
@@ -20286,16 +20536,16 @@
           }
         },
         "pt-pt": {
-          "file": "8fbe1ecc7bf8",
+          "file": "e6af32baa174",
           "counts": {
             "esri": 35,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 160,
+            "machine": 162,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -20552,6 +20802,11 @@
               "t": "Configure pelo menos uma camada de destino nas configurações do widget antes de salvar.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "As camadas de destino estão definidas nas configurações do widget, mas não foi possível carregar. Verifique se as camadas ainda estão no aplicativo, que você está conectado com o acesso para editá-las, e o console do navegador para o motivo.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Gravado {lines} linhas e {points} pontos.",
@@ -21068,6 +21323,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Save diz que as camadas de destino não puderam ser carregadas: as camadas estão configuradas, mas o aplicativo não pôde abri-las. Verifique se você está conectado e permite editá-los e tente novamente. Se continuar a acontecer, diga ao proprietário do aplicativo.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Os valores salvos voltam vazios, ou o Edit transversal não encontra nada: os nomes dos campos nas configurações do widget não existem na camada. Letras maiúsculas não importam, mas a ortografia importa, e uma camada hospedada pode usar nomes diferentes do serviço de mapa de onde veio. Abra as configurações do widget e escolha os campos novamente.",
               "src": "machine",
@@ -21101,16 +21361,16 @@
           }
         },
         "ro": {
-          "file": "efecf3bf8788",
+          "file": "5d7f3b6d8a96",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -21352,6 +21612,11 @@
               "t": "Configurează cel puțin un strat țintă în setările widget înainte de a salva.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Straturile țintă sunt stabilite în setările widget, dar nu au putut fi încărcate. Verificați dacă straturile sunt încă în aplicație, că sunteți semnat cu acces pentru a le edita, și consola browser-ului pentru motivul.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Salvat {lines} linii și {points} puncte.",
@@ -21868,6 +22133,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Salvați spune straturile țintă nu a putut fi încărcate: straturile sunt stabilite, dar aplicația nu le-a putut deschide. Verificați dacă ați semnat și ați permis să le editați, apoi încercați din nou. Dacă se mai întâmplă, spune-i proprietarului aplicaţiei.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Valorile salvate revin goale, sau Edit Crosse nu găsește nimic: numele câmpului din setările widget nu există pe strat. Scrisorile de capital nu contează, dar ortografia face, și un strat găzduit poate folosi nume diferite decât serviciul hartă a venit de la. Deschide setările widget și alege câmpurile din nou.",
               "src": "machine",
@@ -21901,16 +22171,16 @@
           }
         },
         "ru": {
-          "file": "7e970f74be42",
+          "file": "05dae2ad36ff",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -22152,6 +22422,11 @@
               "t": "Настройка по меньшей мере одного целевого слоя в настройках виджета перед сохранением.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Целевые слои устанавливаются в настройках виджета, но не могут быть загружены. Убедитесь, что слои все еще находятся в приложении, что вы вошли с доступом к их редактированию и консоли браузера по этой причине.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Спасенный {lines} линии и {points} очки.",
@@ -22668,6 +22943,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Save говорит, что целевые слои не могут быть загружены: слои настроены, но приложение не может их открыть. Проверьте, что вы вошли и разрешили редактировать их, а затем попробуйте еще раз. Если это произойдет, сообщите владельцу приложения.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Сохраненные значения возвращаются пустыми, или Edit traverse ничего не находит: имена полей в настройках виджета не существуют на слое. Заглавные буквы не имеют значения, но правописание имеет значение, и размещенный слой может использовать другие имена, чем картографический сервис, из которого он пришел. Откройте настройки виджета и снова выберите поля.",
               "src": "machine",
@@ -22701,16 +22981,16 @@
           }
         },
         "sk": {
-          "file": "c7901dbb2189",
+          "file": "1e9de0c02a6c",
           "counts": {
-            "esri": 38,
-            "esri-check": 0,
+            "esri": 36,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -22952,6 +23232,11 @@
               "t": "Nastaviť aspoň jednu cieľovú vrstvu v nastaveniach widgetu pred uložením.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Cieľové vrstvy sú nastavené v nastaveniach widgetu, ale nemohli byť načítané. Skontrolujte, či vrstvy sú stále v aplikácii, že ste prihlásení s prístupom k ich úprave a konzola prehliadača z dôvodu.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Uložené {lines} trate a {points} body.",
@@ -23468,6 +23753,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Uložiť hovorí, že cieľové vrstvy nemohli byť načítané: vrstvy sú nastavené, ale aplikácia ich nemohla otvoriť. Skontrolujte, či ste prihlásený a môžete ich upraviť, potom skúste znova. Ak sa to stále deje, povedzte to majiteľovi aplikácie.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Uložené hodnoty sa vrátia prázdne, alebo Upraviť traverse nenájde nič: názvy polí v nastavení widgetu neexistujú na vrstve. Na hlavných listoch nezáleží, ale hláskovanie áno, a hosťovaná vrstva môže používať iné mená ako mapová služba, z ktorej pochádza. Otvorte nastavenia widgetu a znovu si vyberte polia.",
               "src": "machine",
@@ -23501,16 +23791,16 @@
           }
         },
         "sl": {
-          "file": "0f290d206739",
+          "file": "8eb09069eccf",
           "counts": {
-            "esri": 37,
-            "esri-check": 1,
+            "esri": 38,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -23752,6 +24042,11 @@
               "t": "Nastavite vsaj eno ciljno plast v nastavitvah widget pred shranjevanjem.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Ciljne plasti so nastavljene v nastavitvah gradnikov, vendar jih ni bilo moč naložiti. Preverite, da so plasti še vedno v aplikaciji, da ste prijavljeni z dostopom za njihovo urejanje, in brskalnik konzolo iz razloga.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Shranjeno {lines} črte in {points} točke.",
@@ -24268,6 +24563,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Save pravi, da ciljnih plasti ni bilo mogoče naložiti: plasti so nastavljene, vendar jih aplikacija ni mogla odpreti. Preverite, ali ste prijavljeni in jih lahko urejate, nato pa poskusite znova. Če se to nadaljuje, povejte lastniku aplikacije.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Shranjene vrednosti se vrnejo prazne, ali pa Edit traverse ne najde ničesar: imena polj v nastavitvah widget ne obstajajo na plasteh. Velike črke niso pomembne, črkovanje pa, in gostujoči sloj lahko uporablja različna imena kot storitev zemljevida, iz katere je prišel. Odprite nastavitve gradnika in ponovno izberite polja.",
               "src": "machine",
@@ -24301,16 +24601,16 @@
           }
         },
         "sr": {
-          "file": "477ad60b75d5",
+          "file": "8bc45fcef944",
           "counts": {
             "esri": 37,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -24552,6 +24852,11 @@
               "t": "Podesite najmanje jedan ciljni sloj u podešavanjima grafičkog elementa pre spremanja.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Ciljni slojevi su postavljeni u postavkama grafičkog elementa, ali se ne mogu učitati. Provjerite da li su slojevi još uvek u aplikaciji, da ste se prijavili sa pristupom za njihovo uređivanje, i konzolom pretraživača iz razloga.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Sačuvane {lines} linije i {points} tačke.",
@@ -25068,6 +25373,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Save kaže da ciljni slojevi nisu mogli biti učitani: slojevi su postavljeni, ali aplikacija nije mogla da ih otvori. Provjerite da li ste se prijavili i da li vam je dozvoljeno da ih uređujete, onda pokušajte ponovo. Ako se nastavi dešavati, recite vlasniku aplikacije.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Ušteđene vrednosti se vraćaju prazne, ili Edit traverse ne nalazi ništa: imena polja u postavkama grafičkog elementa ne postoje na sloju. Kapitalna slova nisu bitna, ali pravopis da, i hosting sloj može da koristi različita imena od servisa mape iz kojeg je došao. Otvorite postavke vidžeta i izaberite polja ponovo.",
               "src": "machine",
@@ -25101,16 +25411,16 @@
           }
         },
         "sv": {
-          "file": "408ad6ea22c3",
+          "file": "5ea677307747",
           "counts": {
             "esri": 37,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 158,
+            "machine": 160,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -25357,6 +25667,11 @@
               "t": "Konfigurera minst ett målskikt i widgetinställningarna innan du sparar.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Målet lager är inställda i widget inställningar men kunde inte laddas. Kontrollera att lagren fortfarande finns i appen, att du är inloggad med tillgång till redigera dem, och webbläsarkonsolen av anledningen.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Sparad {lines} linjer och {points} poäng.",
@@ -25873,6 +26188,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Spara säger att målskikten inte kan laddas: lagren är inställda, men appen kan inte öppna dem. Kontrollera att du är inloggad och tillåten att redigera dem, försök sedan igen. Om det fortsätter att hända, berätta appägaren.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Sparade värden kommer tillbaka tomma, eller redigera traverse finner ingenting: fältnamnen i widgetinställningarna finns inte på lagret. Kapitalbrev spelar ingen roll, men stavning gör, och ett värdlager kan använda olika namn än den karttjänst som den kom från. Öppna widgetinställningarna och välj fälten igen.",
               "src": "machine",
@@ -25906,16 +26226,16 @@
           }
         },
         "th": {
-          "file": "7b5f8f735639",
+          "file": "feb764c3655d",
           "counts": {
-            "esri": 36,
-            "esri-check": 2,
+            "esri": 37,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -26157,6 +26477,11 @@
               "t": "ปรับแต่งเลเยอร์เป้าหมายอย่างน้อยหนึ่งชั้นในการตั้งค่าวิดเจ็ต ก่อนที่จะบันทึก",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "ชั้นของเป้าหมายตั้งอยู่ในการตั้งค่าของวิดเจ็ต แต่ไม่สามารถเรียกใช้ได้ ตรวจสอบว่าเลเยอร์ยังอยู่ในโปรแกรมอยู่ ซึ่งคุณได้ถูกเซ็นกํากับด้วยสิทธิ์ในการแก้ไขแฟ้ม และคอนโซลของเบราว์เซอร์ด้วยเหตุผลนั้น",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "บันทึก {lines} เส้นและ {points} จุด",
@@ -26673,6 +26998,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "บันทึกกล่าวว่า ไม่สามารถเรียกใช้เลเยอร์เป้าหมายได้: ชั้นต่าง ๆ ถูกตั้งไว้ แต่โปรแกรมไม่สามารถเปิดมันได้ โปรดตรวจสอบว่า คุณได้ลงทะเบียนและอนุญาตให้แก้ไขมัน แล้วลองใหม่อีกครั้ง ถ้ามันเกิดขึ้นต่อไป บอกเจ้าของแอพด้วย",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "ค่าที่บันทึกกลับมาว่าง หรือแก้ไขทางผ่าน ไม่พบสิ่งใด: ชื่อสนามในการตั้งค่าวิดเจ็ตยังไม่มีอยู่บนเลเยอร์ อักษรตัวใหญ่ไม่สําคัญ แต่คําสะกดมี และชั้นที่เป็นเจ้าภาพสามารถใช้ชื่อที่แตกต่าง เปิดการตั้งค่าวิดเจ็ตแล้วเลือกช่องข้อมูลอีกครั้ง",
               "src": "machine",
@@ -26706,16 +27036,16 @@
           }
         },
         "tr": {
-          "file": "072ec1a844cd",
+          "file": "f07f7c371cd5",
           "counts": {
-            "esri": 37,
-            "esri-check": 1,
+            "esri": 36,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -26957,6 +27287,11 @@
               "t": "Tasarruf etmeden önce en az bir hedef katmanı yapılandırın.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Hedef tabakalar widget ayarlarında ayarlanır ancak yüklenemez. Katmanların hala uygulamada olduğunu kontrol edin, bunları düzenlemek için erişimle imzalandığınız ve tarayıcı konsolu nedeni için.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Saved Saved {lines} hatları ve hatları {points} puanlar.",
@@ -27473,6 +27808,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Kaydet, hedef tabakaların yüklenmediğini söylüyor: katmanlar kuruldu, ancak uygulama onları açamadı. Kayıt ettiğinizi kontrol edin ve onları düzenlemenize izin verilir, sonra tekrar deneyin. Eğer devam ederse, uygulama sahibine söyleyin.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Kaydetilen değerler boş geri gelir veya Edit traverse hiçbir şey bulamaz: widget ayarlarındaki alan isimleri katmanda mevcut değildir. Sermaye mektupları önemli değil, ama büyü yapıyor ve ev sahibi bir tabaka, gelen harita hizmetinden farklı isimler kullanabilir. Widget ayarlarını açın ve alanları tekrar seçin.",
               "src": "machine",
@@ -27506,16 +27846,16 @@
           }
         },
         "zh-cn": {
-          "file": "d3b5dcc00388",
+          "file": "e2942f286d09",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -27757,6 +28097,11 @@
               "t": "保存前在部件设置中配置至少一个目标层 。",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "目标层设置在部件设置中, 但无法装入 。 请检查date=中的日期值 (帮助) 各层仍在应用程序中, 您被签名可以编辑它们, 以及浏览器控制台。",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "已保存 {lines} 线条和 {points} 点。",
@@ -28273,6 +28618,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "保存声明目标层无法加载: 层已设置, 但应用程序无法打开 。 请检查date=中的日期值 (帮助) 。 如果它继续发生, 告诉应用程序所有者。",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "已保存的值是空的, 或者“ Edit traverse” 找不到任何信息 : 部件设置中的字段名称在图层上不存在 。 大写字母无关紧要,但拼写确实如此,一个主机层可以使用与其来自的地图服务不同的名称. 打开部件设置并再次选择字段 。",
               "src": "machine",
@@ -28306,16 +28656,16 @@
           }
         },
         "uk": {
-          "file": "50bb7ba31dd4",
+          "file": "3016637a0422",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -28557,6 +28907,11 @@
               "t": "Налаштування принаймні одного цільового шару в налаштуваннях віджету перед збереженням.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Цільові шари встановлюються в налаштуваннях віджету, але не можна завантажити. Перевірте, що шари все ще в додатку, що ви підписані з доступом до їх редагування, і консолі браузера з причини.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Смоктати {lines} лінії і {points} точок.",
@@ -29073,6 +29428,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Заощаджувати ці шари не можна завантажувати: шари встановлюються, але додаток не може відкрити їх. Перевірити, що ви підписані і дозволити їх редагувати, потім спробувати знову. Якщо вона тримається, розкажіть власника додатку.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Збережені значення поставляються порожніми, або Редагувати зворотний зв'язок знаходить нічого: назви поля в налаштуваннях віджету не існують на шарі. Капіталові листи не мають значення, але засвідчення робить, і розміщений шар може використовувати різні імена, ніж картове обслуговування. Відкрийте налаштування віджету та оберіть поля знову.",
               "src": "machine",
@@ -29106,16 +29466,16 @@
           }
         },
         "vi": {
-          "file": "5da027caf577",
+          "file": "e37f293df11e",
           "counts": {
-            "esri": 38,
+            "esri": 37,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 160,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -29212,6 +29572,11 @@
               "t": "Khoảng cách và chiều dài đơn vị",
               "src": "machine",
               "h": "2eb63f08470d"
+            },
+            "feet": {
+              "t": "Chân",
+              "src": "machine",
+              "h": "7037c84e3199"
             },
             "uSSurveyFeet": {
               "t": "Bàn chân khảo sát Mỹ",
@@ -29357,6 +29722,11 @@
               "t": "Cấu hình ít nhất một lớp mục tiêu trong thiết lập ô điều khiển trước khi lưu.",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "Những lớp mục tiêu được đặt trong thiết lập ô điều khiển nhưng không thể tải. Hãy kiểm tra xem các lớp vẫn còn trong ứng dụng này, bạn sẽ được ký vào đó để sửa đổi chúng, và các giao diện trình duyệt vì lý do đó.",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "Đã lưu {lines} dòng và {points} điểm.",
@@ -29873,6 +30243,11 @@
               "src": "machine",
               "h": "092510486d8a"
             },
+            "helpTroubleLayers": {
+              "t": "Lưu nói rằng không thể tải các lớp mục tiêu: các lớp được thiết lập, nhưng ứng dụng không thể mở chúng. Hãy kiểm tra xem bạn đã ký tên và được phép chỉnh sửa chúng, rồi thử lại. Nếu nó cứ tiếp tục xảy ra, nói với chủ sở hữu ứng dụng.",
+              "src": "machine",
+              "h": "69270c8a80aa"
+            },
             "helpTroubleFields": {
               "t": "Giá trị đã lưu trở về rỗng, hoặc sửa đổi đi qua không tìm thấy gì: tên trường trong thiết lập ô điều khiển không tồn tại trên lớp. Thư vốn không quan trọng, nhưng chính tả thì có, và một lớp chủ có thể dùng tên khác với dịch vụ bản đồ của nó. Mở thiết lập ô điều khiển và chọn lại trường.",
               "src": "machine",
@@ -29906,16 +30281,16 @@
           }
         },
         "zh-hk": {
-          "file": "1d95045606fe",
+          "file": "38140b163238",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -30157,6 +30532,11 @@
               "t": "在儲存前在元件設定至少一個目標層 。",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "目標層設定在元件設定中, 但無法載入 。 請檢查圖層是否還在應用程式中, 您簽署了編輯權, 以及瀏覽器控制台。 原因如下 。",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "已儲存 {lines} 行 {points} 分。",
@@ -30672,6 +31052,11 @@
               "t": "編輯套件在舊的套件上留下了第二個多边形 : 元件在載入過程時找不到现存的多边形, 所以它增加了一個 。 載入過道時的訊息顯示是否找到多边形 。 點擊靠近包裹的邊界線, 再加載它 。",
               "src": "machine",
               "h": "092510486d8a"
+            },
+            "helpTroubleLayers": {
+              "t": "儲存說目標層無法載入: 圖層已設定, 但應用程式無法開啟 。 檢查您是否簽署並允許編輯, 然後再試一次 。 如果它一直發生, 告訴應用程式所有者。",
+              "src": "machine",
+              "h": "69270c8a80aa"
             },
             "helpTroubleFields": {
               "t": "已儲存的數值是空的, 或是 Edit transverse 找不到任何東西 : 元件設定中的字段名稱不存在於層面 。 大寫字母無關緊要, 但拼寫也無關緊要, 開啟元件設定, 再選取字段 。",
@@ -30706,16 +31091,16 @@
           }
         },
         "zh-tw": {
-          "file": "1d95045606fe",
+          "file": "38140b163238",
           "counts": {
             "esri": 38,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 157,
+            "machine": 159,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "widgetTitle": {
@@ -30957,6 +31342,11 @@
               "t": "在儲存前在元件設定至少一個目標層 。",
               "src": "machine",
               "h": "c941a17a711d"
+            },
+            "layersNotLoaded": {
+              "t": "目標層設定在元件設定中, 但無法載入 。 請檢查圖層是否還在應用程式中, 您簽署了編輯權, 以及瀏覽器控制台。 原因如下 。",
+              "src": "machine",
+              "h": "4b3d9bfc6e52"
             },
             "saveSuccess": {
               "t": "已儲存 {lines} 行 {points} 分。",
@@ -31472,6 +31862,11 @@
               "t": "編輯套件在舊的套件上留下了第二個多边形 : 元件在載入過程時找不到现存的多边形, 所以它增加了一個 。 載入過道時的訊息顯示是否找到多边形 。 點擊靠近包裹的邊界線, 再加載它 。",
               "src": "machine",
               "h": "092510486d8a"
+            },
+            "helpTroubleLayers": {
+              "t": "儲存說目標層無法載入: 圖層已設定, 但應用程式無法開啟 。 檢查您是否簽署並允許編輯, 然後再試一次 。 如果它一直發生, 告訴應用程式所有者。",
+              "src": "machine",
+              "h": "69270c8a80aa"
             },
             "helpTroubleFields": {
               "t": "已儲存的數值是空的, 或是 Edit transverse 找不到任何東西 : 元件設定中的字段名稱不存在於層面 。 大寫字母無關緊要, 但拼寫也無關緊要, 開啟元件設定, 再選取字段 。",
@@ -31586,14 +31981,14 @@
       },
       "locales": {
         "ar": {
-          "file": "4e0e7e005577",
+          "file": "befba7996405",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -31717,11 +32112,6 @@
               "t": "العلامات التجارية",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "موقع لابل",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "بجانب الخط",
@@ -31931,14 +32321,14 @@
           }
         },
         "bg": {
-          "file": "52ddee201a3d",
+          "file": "90f2c3e85522",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -32062,11 +32452,6 @@
               "t": "Етикети на краката",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Местоположение на етикета",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "До линията.",
@@ -32276,14 +32661,14 @@
           }
         },
         "bs": {
-          "file": "da3d01373eb8",
+          "file": "abc05c3871da",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -32407,11 +32792,6 @@
               "t": "Oznake nogu",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Pozicija oznake",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Pored linije",
@@ -32621,14 +33001,14 @@
           }
         },
         "ca": {
-          "file": "5aec1c435447",
+          "file": "5a7822007f1c",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -32752,11 +33132,6 @@
               "t": "Etiquetes de la cames",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Posició de l' etiqueta",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Al costat de la línia",
@@ -32966,14 +33341,14 @@
           }
         },
         "cs": {
-          "file": "91edfc26efc3",
+          "file": "ed378bed614b",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -33097,11 +33472,6 @@
               "t": "Štítky nohou",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Poloha štítku",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Vedle čáry",
@@ -33311,14 +33681,14 @@
           }
         },
         "da": {
-          "file": "a520cbc27108",
+          "file": "91fe8d866704",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -33442,11 +33812,6 @@
               "t": "Benetiketter",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Mærkets placering",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Ved siden af linjen",
@@ -33656,14 +34021,14 @@
           }
         },
         "de": {
-          "file": "a48dbf56f81d",
+          "file": "d61ff144b707",
           "counts": {
-            "esri": 5,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -33787,11 +34152,6 @@
               "t": "Beinschilder",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Position des Etiketts",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Neben der Linie",
@@ -33997,23 +34357,18 @@
               "t": "Ladeschichtfelder...",
               "src": "machine",
               "h": "e5f6873c0942"
-            },
-            "showHelpGuide": {
-              "t": "Show Help Guide",
-              "src": "machine",
-              "h": "03e9f0b81336"
             }
           }
         },
         "el": {
-          "file": "ea18bb0b3db5",
+          "file": "2ddd42168c00",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -34137,11 +34492,6 @@
               "t": "Ετικέτα ποδιών",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Θέση επισήμανσης",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Δίπλα στη γραμμή",
@@ -34353,12 +34703,12 @@
         "es": {
           "file": "2cd5ce36db41",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -34482,11 +34832,6 @@
               "t": "Etiquetas de la pierna",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Posición de etiqueta",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Al lado de la línea",
@@ -34696,14 +35041,14 @@
           }
         },
         "et": {
-          "file": "76c748efe4ea",
+          "file": "c53a73d630d5",
           "counts": {
-            "esri": 4,
+            "esri": 5,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -34827,11 +35172,6 @@
               "t": "Jalamärgid",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Sildi asukoht",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Liini kõrval",
@@ -35041,14 +35381,14 @@
           }
         },
         "fi": {
-          "file": "98b7b66c8c01",
+          "file": "0332d1791fd9",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -35172,11 +35512,6 @@
               "t": "Jalkamerkinnät",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Merkin sijainti",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Linjan vieressä",
@@ -35386,14 +35721,14 @@
           }
         },
         "fr": {
-          "file": "51eace3855d2",
+          "file": "173a8fa4c5fa",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -35517,11 +35852,6 @@
               "t": "Étiquettes pour jambes",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Position de l'étiquette",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "À côté de la ligne",
@@ -35731,14 +36061,14 @@
           }
         },
         "he": {
-          "file": "de0aca24aa17",
+          "file": "27197ec647c2",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -35862,11 +36192,6 @@
               "t": "תוויות",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "מיקום",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "עקבו אחרי the line",
@@ -36078,12 +36403,12 @@
         "hr": {
           "file": "4365af33c313",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -36207,11 +36532,6 @@
               "t": "Naljepnice za noge",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Položaj oznake",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Pored linije",
@@ -36421,14 +36741,14 @@
           }
         },
         "hu": {
-          "file": "a3d44744e77f",
+          "file": "14205ffa2c16",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -36552,11 +36872,6 @@
               "t": "Lábbeli címke",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Címke helyzete",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "A vonal mellett",
@@ -36768,12 +37083,12 @@
         "id": {
           "file": "8826e053b516",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -36897,11 +37212,6 @@
               "t": "Label kaki",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Posisi label",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Di samping garis",
@@ -37111,14 +37421,14 @@
           }
         },
         "it": {
-          "file": "dcbad03fdc78",
+          "file": "3b983deb015e",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -37242,11 +37552,6 @@
               "t": "Etichette di gambe",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Posizione dell'etichetta",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Accanto alla linea",
@@ -37456,14 +37761,14 @@
           }
         },
         "ja": {
-          "file": "13c280a5995b",
+          "file": "2261e3145c15",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -37587,11 +37892,6 @@
               "t": "脚ラベル",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "ラベルの位置",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "ラインの横",
@@ -37801,14 +38101,14 @@
           }
         },
         "ko": {
-          "file": "7b610b3395d3",
+          "file": "fc68d1316813",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -37932,11 +38232,6 @@
               "t": "다리 상표",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "상표 위치",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "선에",
@@ -38146,14 +38441,14 @@
           }
         },
         "lt": {
-          "file": "67c807ab0122",
+          "file": "cf2b4201450c",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -38277,11 +38572,6 @@
               "t": "Kojų etiketės",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Etiketės padėtis",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Šalia linijos",
@@ -38491,14 +38781,14 @@
           }
         },
         "lv": {
-          "file": "e9e7e813343c",
+          "file": "b00a98f1c0a3",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -38622,11 +38912,6 @@
               "t": "Kāju etiķetes",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Marķējuma novietojums",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Blakus līnijai",
@@ -38836,14 +39121,14 @@
           }
         },
         "no": {
-          "file": "d339ebddaf4c",
+          "file": "6523712eaecb",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -38967,11 +39252,6 @@
               "t": "Benetiketter",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Merkeposisjon",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Ved siden av linjen",
@@ -39181,14 +39461,14 @@
           }
         },
         "nl": {
-          "file": "012127318545",
+          "file": "a0157c033cff",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -39312,11 +39592,6 @@
               "t": "Beenlabels",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Labelpositie",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Naast de lijn",
@@ -39528,12 +39803,12 @@
         "pl": {
           "file": "cf9f08f28933",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -39657,11 +39932,6 @@
               "t": "Etykiety nóg",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Pozycja etykiety",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Obok linii",
@@ -39871,14 +40141,14 @@
           }
         },
         "pt-br": {
-          "file": "b2d7b1c7fc1a",
+          "file": "0c4f39008080",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -40002,11 +40272,6 @@
               "t": "Rótulos das pernas",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Posição da etiqueta",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Ao lado da linha",
@@ -40218,12 +40483,12 @@
         "pt-pt": {
           "file": "2a9803e5eb00",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -40347,11 +40612,6 @@
               "t": "Rótulos das pernas",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Posição da etiqueta",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Ao lado da linha",
@@ -40561,14 +40821,14 @@
           }
         },
         "ro": {
-          "file": "268ef21ecda6",
+          "file": "d49091181159",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -40692,11 +40952,6 @@
               "t": "Etichete pentru picioare",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Poziția etichetei",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Lângă linie.",
@@ -40906,14 +41161,14 @@
           }
         },
         "ru": {
-          "file": "3a8ac7071d2e",
+          "file": "3d4bc35d9337",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -41037,11 +41292,6 @@
               "t": "Ярлыки для ног",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Положение этикетки",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Рядом линия",
@@ -41251,14 +41501,14 @@
           }
         },
         "sk": {
-          "file": "06c770f378a7",
+          "file": "6c6492af7c03",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -41382,11 +41632,6 @@
               "t": "Štítky nôh",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Poloha označenia",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Vedľa čiary",
@@ -41596,14 +41841,14 @@
           }
         },
         "sl": {
-          "file": "c1d3c12d226b",
+          "file": "269f22a98472",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -41727,11 +41972,6 @@
               "t": "Nalepke na nogah",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Položaj oznake",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Poleg črte",
@@ -41941,14 +42181,14 @@
           }
         },
         "sr": {
-          "file": "11169e6afc88",
+          "file": "cad2441ab250",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -42072,11 +42312,6 @@
               "t": "Oznake nogu",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Pozicija oznake",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Pored linije",
@@ -42286,14 +42521,14 @@
           }
         },
         "sv": {
-          "file": "83b1073fe7ba",
+          "file": "ce4221974fc4",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -42417,11 +42652,6 @@
               "t": "Leg etiketter",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Label position",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "bredvid linjen",
@@ -42631,14 +42861,14 @@
           }
         },
         "th": {
-          "file": "385c41c6f8dc",
+          "file": "ba5af381817f",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -42762,11 +42992,6 @@
               "t": "แถบป้ายขา",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "ตําแหน่งของป้าย",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "ข้างๆเส้น",
@@ -42976,14 +43201,14 @@
           }
         },
         "tr": {
-          "file": "0bb600cca9e6",
+          "file": "9d0ea51a2c13",
           "counts": {
-            "esri": 5,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -43107,11 +43332,6 @@
               "t": "Bazı etiketler",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Etiket pozisyonu",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "çizginin yanında ol",
@@ -43317,23 +43537,18 @@
               "t": "Yükleme tabaka alanları...",
               "src": "machine",
               "h": "e5f6873c0942"
-            },
-            "showHelpGuide": {
-              "t": "Show help guide",
-              "src": "machine",
-              "h": "03e9f0b81336"
             }
           }
         },
         "zh-cn": {
-          "file": "1039aed8b9fa",
+          "file": "300023505e14",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -43457,11 +43672,6 @@
               "t": "脚标签",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "标签位置",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "在线边",
@@ -43671,14 +43881,14 @@
           }
         },
         "uk": {
-          "file": "dd06a05e4362",
+          "file": "5080146abd10",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -43802,11 +44012,6 @@
               "t": "Ноги етикетки",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "Позиція етикетки",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "Повернути лінію",
@@ -44016,7 +44221,7 @@
           }
         },
         "vi": {
-          "file": "7096ea8483c2",
+          "file": "6bf30ebced08",
           "counts": {
             "esri": 6,
             "esri-check": 0,
@@ -44148,11 +44353,6 @@
               "src": "machine",
               "h": "3380487ab88b"
             },
-            "settingLabelPlacement": {
-              "t": "Vị trí nhãn",
-              "src": "machine",
-              "h": "738531ae5b1b"
-            },
             "settingLabelPlacementBeside": {
               "t": "♪ Bên kia vạch ♪",
               "src": "machine",
@@ -44167,6 +44367,11 @@
               "t": "Khoảng cách nhãn từ dòng (điểm)",
               "src": "machine",
               "h": "85b505f69e79"
+            },
+            "feet": {
+              "t": "Chân",
+              "src": "machine",
+              "h": "7037c84e3199"
             },
             "uSSurveyFeet": {
               "t": "Bàn chân khảo sát Mỹ",
@@ -44363,12 +44568,12 @@
         "zh-hk": {
           "file": "8290e32ab9a4",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -44492,11 +44697,6 @@
               "t": "腿標籤",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "標籤位置",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "在線上",
@@ -44708,12 +44908,12 @@
         "zh-tw": {
           "file": "8290e32ab9a4",
           "counts": {
-            "esri": 6,
+            "esri": 7,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 65,
             "stale": 0,
             "missing": 0
           },
@@ -44837,11 +45037,6 @@
               "t": "腿標籤",
               "src": "machine",
               "h": "3380487ab88b"
-            },
-            "settingLabelPlacement": {
-              "t": "標籤位置",
-              "src": "machine",
-              "h": "738531ae5b1b"
             },
             "settingLabelPlacementBeside": {
               "t": "在線上",

@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Mislose ratio snap (1:n)",
         settingSnappingTolerance: "Tolerancia pri ukladaní (pixely)",
         settingLabels: "Štítky nôh",
-        settingLabelPlacement: "Poloha označenia",
+        settingLabelPlacement: "Pozícia označenia",
         settingLabelPlacementBeside: "Vedľa čiary",
         settingLabelPlacementOn: "Na linke",
         settingLabelOffset: "Vzdialenosť od čiary (body)",

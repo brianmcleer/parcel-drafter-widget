@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Ошибочное соотношение (1:n)",
         settingSnappingTolerance: "Поглощающая толерантность (пиксели)",
         settingLabels: "Ярлыки для ног",
-        settingLabelPlacement: "Положение этикетки",
+        settingLabelPlacement: "Положение надписи",
         settingLabelPlacementBeside: "Рядом линия",
         settingLabelPlacementOn: "На линии",
         settingLabelOffset: "Расстояние от линии (точки)",

@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "误差比速率(1:n)",
         settingSnappingTolerance: "抓取容忍度( 像素)",
         settingLabels: "脚标签",
-        settingLabelPlacement: "标签位置",
+        settingLabelPlacement: "标注位置",
         settingLabelPlacementBeside: "在线边",
         settingLabelPlacementOn: "上线",
         settingLabelOffset: "标签距离线( 点)",

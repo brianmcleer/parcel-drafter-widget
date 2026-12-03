@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Misclose Ratio Snap (1:n)",
         settingSnappingTolerance: "Rasttoleranz (Pixel)",
         settingLabels: "Beinschilder",
-        settingLabelPlacement: "Position des Etiketts",
+        settingLabelPlacement: "Beschriftungsposition",
         settingLabelPlacementBeside: "Neben der Linie",
         settingLabelPlacementOn: "Auf der Linie",
         settingLabelOffset: "Etikettenabstand von der Linie (Punkte)",
@@ -73,7 +73,7 @@ System.register([], function (e) {
         fieldPickerFreeText: "Geben Sie einen Feldnamen ein",
         loadingFields: "Ladeschichtfelder...",
         help: "Hilfe",
-        showHelpGuide: "Show Help Guide",
+        showHelpGuide: "Hilfeanweisungen anzeigen",
         showTheQuestionMarkButtonThat: "Zeigen Sie die Fragezeichentaste an, die das Widget-Hilfehandbuch öffnet"
       })
     }

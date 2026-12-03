@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Prelom razmerja napak (1:n)",
         settingSnappingTolerance: "Toleranca pripenjanja (pikslov)",
         settingLabels: "Nalepke na nogah",
-        settingLabelPlacement: "Položaj oznake",
+        settingLabelPlacement: "Položaj napisa",
         settingLabelPlacementBeside: "Poleg črte",
         settingLabelPlacementOn: "Na liniji",
         settingLabelOffset: "Razdalja oznake od črte (točke)",

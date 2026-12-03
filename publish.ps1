@@ -39,7 +39,7 @@ $ErrorActionPreference = "Stop"
 # ----- EDIT THESE PER WIDGET -----------------------------------------------
 $WidgetName     = "parcel-drafter"   # widget folder name (must match EB folder + repo subfolder)
 $RepoName       = "parcel-drafter-widget"
-$ExbWidgetPath  = "C:\arcgis-experience-builder-1.21\client\your-extensions\widgets\$WidgetName"
+$ExbWidgetPath  = "C:\arcgis-experience-builder-1.22\client\your-extensions\widgets\$WidgetName"
 $RepoVisibility = "public"      # "public" or "private"; only used by gh repo create on the first run
 # ----------------------------------------------------------------------------
 

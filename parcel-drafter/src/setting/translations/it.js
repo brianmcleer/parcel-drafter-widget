@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Misclose rapporto snap (1:n)",
         settingSnappingTolerance: "Tolleranza di scatto (pixel)",
         settingLabels: "Etichette di gambe",
-        settingLabelPlacement: "Posizione dell'etichetta",
+        settingLabelPlacement: "Posizione etichetta",
         settingLabelPlacementBeside: "Accanto alla linea",
         settingLabelPlacementOn: "Sulla linea",
         settingLabelOffset: "Distanza dell'etichetta dalla linea (punti)",

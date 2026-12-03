@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "יחס לא סגור (1:n)",
         settingSnappingTolerance: "Snappingסובלנות (pixels)",
         settingLabels: "תוויות",
-        settingLabelPlacement: "מיקום",
+        settingLabelPlacement: "מיקום תווית",
         settingLabelPlacementBeside: "עקבו אחרי the line",
         settingLabelPlacementOn: "על הקו",
         settingLabelOffset: "מרחק התווית מהשורה (נקודות)",

@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Грешка при затваряне на съотношението при щракване (1:n)",
         settingSnappingTolerance: "Допуск за откъсване (пиксели)",
         settingLabels: "Етикети на краката",
-        settingLabelPlacement: "Местоположение на етикета",
+        settingLabelPlacement: "Позиция на надпис",
         settingLabelPlacementBeside: "До линията.",
         settingLabelPlacementOn: "На линията.",
         settingLabelOffset: "Разстояние на етикета от линията (точки)",

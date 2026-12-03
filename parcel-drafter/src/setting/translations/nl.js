@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Verkeerde verhouding snap (1:n)",
         settingSnappingTolerance: "Snaptolerantie (pixels)",
         settingLabels: "Beenlabels",
-        settingLabelPlacement: "Labelpositie",
+        settingLabelPlacement: "Positie label",
         settingLabelPlacementBeside: "Naast de lijn",
         settingLabelPlacementOn: "Op de lijn",
         settingLabelOffset: "Labelafstand tot de regel (punten)",

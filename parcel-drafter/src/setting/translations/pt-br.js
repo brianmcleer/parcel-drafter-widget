@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Deslize a relação (1:n)",
         settingSnappingTolerance: "Tolerância de quebra (pixels)",
         settingLabels: "Rótulos das pernas",
-        settingLabelPlacement: "Posição da etiqueta",
+        settingLabelPlacement: "Posição do rótulo",
         settingLabelPlacementBeside: "Ao lado da linha",
         settingLabelPlacementOn: "Na linha.",
         settingLabelOffset: "Distância da etiqueta da linha (pontos)",

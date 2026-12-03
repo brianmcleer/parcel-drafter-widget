@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Misclose oranı çırp (1:n)",
         settingSnappingTolerance: "Snapping toleransı (crypts)",
         settingLabels: "Bazı etiketler",
-        settingLabelPlacement: "Etiket pozisyonu",
+        settingLabelPlacement: "Etiket konumu",
         settingLabelPlacementBeside: "çizginin yanında ol",
         settingLabelPlacementOn: "Çizgide",
         settingLabelOffset: "Çizgiden Etiket mesafe (kahkahalar)",
@@ -73,7 +73,7 @@ System.register([], function (e) {
         fieldPickerFreeText: "Bir alan adı",
         loadingFields: "Yükleme tabaka alanları...",
         help: "Yardım",
-        showHelpGuide: "Show help guide",
+        showHelpGuide: "Yardım kılavuzunu göster",
         showTheQuestionMarkButtonThat: "Widget'ı açan soru işaret düğmesine göster"
       })
     }

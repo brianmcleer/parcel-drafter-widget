@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Посереднє співвідношення оснащення (1:n)",
         settingSnappingTolerance: "Snapping толерантність (пікселі)",
         settingLabels: "Ноги етикетки",
-        settingLabelPlacement: "Позиція етикетки",
+        settingLabelPlacement: "Положення напису",
         settingLabelPlacementBeside: "Повернути лінію",
         settingLabelPlacementOn: "На лінії",
         settingLabelOffset: "Відстань етикетки від лінії (точки)",

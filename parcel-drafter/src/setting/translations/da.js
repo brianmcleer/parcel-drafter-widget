@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Forstyrrelsesforhold snap (1: n)",
         settingSnappingTolerance: "Snappetolerance (pixels)",
         settingLabels: "Benetiketter",
-        settingLabelPlacement: "Mærkets placering",
+        settingLabelPlacement: "Etiket-position",
         settingLabelPlacementBeside: "Ved siden af linjen",
         settingLabelPlacementOn: "På linjen",
         settingLabelOffset: "Mærkets afstand fra linjen (point)",

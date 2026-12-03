@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Miscloseの比率のスナップ(1:n)",
         settingSnappingTolerance: "スナップ許容(ピクセル)",
         settingLabels: "脚ラベル",
-        settingLabelPlacement: "ラベルの位置",
+        settingLabelPlacement: "ラベル位置",
         settingLabelPlacementBeside: "ラインの横",
         settingLabelPlacementOn: "ライン上",
         settingLabelOffset: "線(点)からのラベルの間隔",

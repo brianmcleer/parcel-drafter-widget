@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Misclose ratio snap (1:n)",
         settingSnappingTolerance: "Snapping tolerance (pixels)",
         settingLabels: "العلامات التجارية",
-        settingLabelPlacement: "موقع لابل",
+        settingLabelPlacement: "موضع التسمية",
         settingLabelPlacementBeside: "بجانب الخط",
         settingLabelPlacementOn: "على الخط",
         settingLabelOffset: "مسافة لابل من الخط (نقاط)",

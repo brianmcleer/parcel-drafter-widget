@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Déclenchement du rapport d'erreur (1:n)",
         settingSnappingTolerance: "Tolérance au prélèvement (pixels)",
         settingLabels: "Étiquettes pour jambes",
-        settingLabelPlacement: "Position de l'étiquette",
+        settingLabelPlacement: "Position de l’étiquette",
         settingLabelPlacementBeside: "À côté de la ligne",
         settingLabelPlacementOn: "Sur la ligne",
         settingLabelOffset: "Distance de l'étiquette par rapport à la ligne (points)",

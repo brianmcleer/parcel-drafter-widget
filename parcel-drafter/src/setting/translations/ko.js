@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Misclose 비율 스냅 (1:n)",
         settingSnappingTolerance: "황급한 포용력 (pixels)",
         settingLabels: "다리 상표",
-        settingLabelPlacement: "상표 위치",
+        settingLabelPlacement: "레이블 위치",
         settingLabelPlacementBeside: "선에",
         settingLabelPlacementOn: "선에",
         settingLabelOffset: "라인의 라벨 거리 (점)",

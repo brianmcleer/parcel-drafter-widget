@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Kõrvalekalde suhe (1:n)",
         settingSnappingTolerance: "Haardumishälve (pikslid)",
         settingLabels: "Jalamärgid",
-        settingLabelPlacement: "Sildi asukoht",
+        settingLabelPlacement: "Märgise asukoht",
         settingLabelPlacementBeside: "Liini kõrval",
         settingLabelPlacementOn: "Liinil",
         settingLabelOffset: "Märgise kaugus joonest (punktid)",

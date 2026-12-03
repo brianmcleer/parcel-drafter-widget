@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Otkrivanje omjera pogrešnog (1:n)",
         settingSnappingTolerance: "Tolerancija snappinga (piksela)",
         settingLabels: "Oznake nogu",
-        settingLabelPlacement: "Pozicija oznake",
+        settingLabelPlacement: "Položaj oznake",
         settingLabelPlacementBeside: "Pored linije",
         settingLabelPlacementOn: "Na liniju.",
         settingLabelOffset: "Označi udaljenost od linije (točke)",

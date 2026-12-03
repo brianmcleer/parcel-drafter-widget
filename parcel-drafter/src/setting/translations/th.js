@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "การจับสัดส่วนแบบปิดผิดพลาด (1: n)",
         settingSnappingTolerance: "การจับยึด (พิกเซล)",
         settingLabels: "แถบป้ายขา",
-        settingLabelPlacement: "ตําแหน่งของป้าย",
+        settingLabelPlacement: "ตำแหน่งป้ายกำกับ",
         settingLabelPlacementBeside: "ข้างๆเส้น",
         settingLabelPlacementOn: "บนเส้น",
         settingLabelOffset: "ระยะห่างจากเส้น",

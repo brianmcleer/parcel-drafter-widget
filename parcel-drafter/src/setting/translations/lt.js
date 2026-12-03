@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Stūmoklis (1: n)",
         settingSnappingTolerance: "Leistini nuokrypiai (pikseliai)",
         settingLabels: "Kojų etiketės",
-        settingLabelPlacement: "Etiketės padėtis",
+        settingLabelPlacement: "Žymės vieta",
         settingLabelPlacementBeside: "Šalia linijos",
         settingLabelPlacementOn: "Linijoje",
         settingLabelOffset: "Etiketės atstumas nuo linijos (taškai)",

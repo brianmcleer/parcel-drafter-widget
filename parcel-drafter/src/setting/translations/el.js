@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Λάθος λόγος snap (1:n)",
         settingSnappingTolerance: "Ανοχή ολίσθησης (pixels)",
         settingLabels: "Ετικέτα ποδιών",
-        settingLabelPlacement: "Θέση επισήμανσης",
+        settingLabelPlacement: "Θέση ετικέτας",
         settingLabelPlacementBeside: "Δίπλα στη γραμμή",
         settingLabelPlacementOn: "Στη γραμμή",
         settingLabelOffset: "Απόσταση ετικέτας από τη γραμμή (σημεία)",

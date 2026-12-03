@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Virheellinen suhde snap (1:n)",
         settingSnappingTolerance: "Pikselien sietokyky",
         settingLabels: "Jalkamerkinnät",
-        settingLabelPlacement: "Merkin sijainti",
+        settingLabelPlacement: "Tunnustekstin sijainti",
         settingLabelPlacementBeside: "Linjan vieressä",
         settingLabelPlacementOn: "Linjalla.",
         settingLabelOffset: "Merkin etäisyys viivasta (pisteet)",

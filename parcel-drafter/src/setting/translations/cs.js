@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Překročení poměru (1: n)",
         settingSnappingTolerance: "Tolerance házení (pixely)",
         settingLabels: "Štítky nohou",
-        settingLabelPlacement: "Poloha štítku",
+        settingLabelPlacement: "Pozice popisku",
         settingLabelPlacementBeside: "Vedle čáry",
         settingLabelPlacementOn: "On the line",
         settingLabelOffset: "Vzdálenost štítku od čáry (body)",

@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Raport de închidere greșit (1:n)",
         settingSnappingTolerance: "Toleranță la frecare (pixeli)",
         settingLabels: "Etichete pentru picioare",
-        settingLabelPlacement: "Poziția etichetei",
+        settingLabelPlacement: "Poziție etichetă",
         settingLabelPlacementBeside: "Lângă linie.",
         settingLabelPlacementOn: "Pe linie",
         settingLabelOffset: "Distanţa etichetei faţă de linie (puncte)",

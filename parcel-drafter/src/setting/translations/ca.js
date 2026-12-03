@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Tanca la relació d' aspecte (1: n)",
         settingSnappingTolerance: "Arrossegant tolerància (píxels)",
         settingLabels: "Etiquetes de la cames",
-        settingLabelPlacement: "Posició de l' etiqueta",
+        settingLabelPlacement: "Posició de l'etiqueta",
         settingLabelPlacementBeside: "Al costat de la línia",
         settingLabelPlacementOn: "En la línia",
         settingLabelOffset: "Distància de l' etiqueta des de la línia (punts)",

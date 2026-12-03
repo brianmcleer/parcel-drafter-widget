@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Misclose ratio snap (1:n)",
         settingSnappingTolerance: "Snapping tolerans (pixlar)",
         settingLabels: "Leg etiketter",
-        settingLabelPlacement: "Label position",
+        settingLabelPlacement: "Etikettsplacering",
         settingLabelPlacementBeside: "bredvid linjen",
         settingLabelPlacementOn: "På linjen",
         settingLabelOffset: "Label distans från linjen (punkter)",

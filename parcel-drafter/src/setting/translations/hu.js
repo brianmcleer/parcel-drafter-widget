@@ -28,7 +28,7 @@ System.register([], function (e) {
         settingRatioSnap: "Hibás arány pillanatfelvétel (1: n)",
         settingSnappingTolerance: "Töréstűrés (pixel)",
         settingLabels: "Lábbeli címke",
-        settingLabelPlacement: "Címke helyzete",
+        settingLabelPlacement: "Felirat pozíciója",
         settingLabelPlacementBeside: "A vonal mellett",
         settingLabelPlacementOn: "Vonalban",
         settingLabelOffset: "Címke távolság a vonaltól (pontok)",
