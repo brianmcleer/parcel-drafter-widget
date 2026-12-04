@@ -6,6 +6,7 @@
  */
 import Point from 'esri/geometry/Point'
 import Polygon from 'esri/geometry/Polygon'
+import { isAbortError } from './map-utils'
 
 /** A small square around a point, used as the query shape for "what is near this
  *  click". The widget used to send the point plus a distance and let the server
@@ -93,13 +94,19 @@ export interface ParcelSelection {
  * intersecting it are selected. Unclosed parcel: starting from the clicked
  * line(s), repeatedly query for lines touching the current set's endpoints
  * (the doc's "click any of its lines to select the unclosed boundaries").
+ *
+ * `signal` cancels the requests: the walk can run many queries, and a new click,
+ * Clear or closing the widget should stop it. A cancelled call rejects with an
+ * AbortError, which the caller ignores rather than reporting as a failure.
  */
 export async function selectParcelAtPoint (
   clickedMapPoint: __esri.Point,
   toleranceMapUnits: number,
   lineLayer: __esri.FeatureLayer,
-  polygonLayer: __esri.FeatureLayer | null
+  polygonLayer: __esri.FeatureLayer | null,
+  signal?: AbortSignal
 ): Promise<ParcelSelection> {
+  const options: any = signal ? { signal } : undefined
   const result: ParcelSelection = { lineFeatures: [], polygonFeature: null }
   // Everything is asked for in the map's spatial reference, so the tolerance (map
   // units) means the same thing for the click, the line ends and the chaining.
@@ -122,7 +129,7 @@ export async function selectParcelAtPoint (
       pq.returnGeometry = true
       pq.outSpatialReference = mapSR
       pq.outFields = ['*']
-      const pfs = await polygonLayer.queryFeatures(pq)
+      const pfs = await polygonLayer.queryFeatures(pq, options)
       if (pfs.features.length > 0) {
         result.polygonFeature = pickNearestFeature(pfs.features, clickedMapPoint)
         const lq = lineLayer.createQuery()
@@ -131,11 +138,12 @@ export async function selectParcelAtPoint (
         lq.returnGeometry = true
         lq.outSpatialReference = mapSR
         lq.outFields = ['*']
-        const lfs = await lineLayer.queryFeatures(lq)
+        const lfs = await lineLayer.queryFeatures(lq, options)
         result.lineFeatures = chainLineFeatures(lfs.features, toleranceMapUnits)
         if (result.lineFeatures.length > 0) return result
       }
     } catch (e) {
+      if (isAbortError(e)) throw e // cancelled, not failed: do not fall back
       console.warn('ParcelDrafter: polygon selection failed, falling back to line walk', e)
     }
   }
@@ -147,7 +155,7 @@ export async function selectParcelAtPoint (
   seedQuery.returnGeometry = true
   seedQuery.outSpatialReference = mapSR
   seedQuery.outFields = ['*']
-  const seed = await lineLayer.queryFeatures(seedQuery)
+  const seed = await lineLayer.queryFeatures(seedQuery, options)
   if (seed.features.length === 0) return result
 
   const oidField = lineLayer.objectIdField
@@ -169,7 +177,7 @@ export async function selectParcelAtPoint (
       q.returnGeometry = true
       q.outSpatialReference = mapSR
       q.outFields = ['*']
-      const fs = await lineLayer.queryFeatures(q)
+      const fs = await lineLayer.queryFeatures(q, options)
       for (const f of fs.features) {
         const oid = f.attributes[oidField]
         if (!collected.has(oid)) {
@@ -187,7 +195,7 @@ export async function selectParcelAtPoint (
   //    polygon up again from inside the boundary they form, so an edit session
   //    still updates the existing parcel instead of adding a second one over it.
   if (!result.polygonFeature && polygonLayer && result.lineFeatures.length > 0) {
-    result.polygonFeature = await findPolygonInsideLines(result.lineFeatures, polygonLayer)
+    result.polygonFeature = await findPolygonInsideLines(result.lineFeatures, polygonLayer, signal)
   }
 
   return result
@@ -216,7 +224,8 @@ function pickNearestFeature (features: __esri.Graphic[], point: __esri.Point): _
  *  the boundary-intersection disagreement between hosted layers and map services. */
 async function findPolygonInsideLines (
   lineFeatures: __esri.Graphic[],
-  polygonLayer: __esri.FeatureLayer
+  polygonLayer: __esri.FeatureLayer,
+  signal?: AbortSignal
 ): Promise<__esri.Graphic | null> {
   let xmin = Infinity
   let ymin = Infinity
@@ -245,10 +254,11 @@ async function findPolygonInsideLines (
     q.spatialRelationship = 'intersects'
     q.returnGeometry = true
     q.outFields = ['*']
-    const fs = await polygonLayer.queryFeatures(q)
+    const fs = await polygonLayer.queryFeatures(q, signal ? { signal } as any : undefined)
     if (fs.features.length === 0) return null
     return pickNearestFeature(fs.features, center)
   } catch (e) {
+    if (isAbortError(e)) throw e
     console.warn('ParcelDrafter: polygon lookup from the selected lines failed', e)
     return null
   }

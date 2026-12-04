@@ -32,6 +32,7 @@ import { MiscloseDetailsPanel } from './components/misclose-details'
 import { ParcelTools } from './components/parcel-tools'
 import { saveTraverse, type EditSession } from './lib/save-utils'
 import { selectParcelAtPoint, boxAround } from './lib/edit-utils'
+import { PopupGuard, isAbortError, prefersReducedMotion } from './lib/map-utils'
 import { readAttribute, getMissingFields } from './lib/field-utils'
 import { CalciteIcon } from 'calcite-components'
 import HelpPopup from './components/HelpPopup'
@@ -142,6 +143,14 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
     private beacon: BeaconHandle | null = null
 
     jimuMapView: JimuMapView = null
+    /** Holds popups off while a map tool is active; restores what it found. */
+    popupGuard = new PopupGuard()
+    /** Cancels snapping queries and zooms when the map changes or the widget closes. */
+    mapAbort = new AbortController()
+    /** Cancels the Edit traverse lookup when a newer one starts, on Clear, and on close. */
+    editAbort: AbortController | null = null
+    /** Cancels the previous zoom when a newer one starts. */
+    zoomAbort: AbortController | null = null
     clickHandle: __esri.Handle = null
     linesLayer: GraphicsLayer = null
     pointsLayer: GraphicsLayer = null
@@ -315,19 +324,12 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
         }
     }
 
-    /** Popup suppression while a map tool is active (ExB 1.21 click-open API;
-     *  view.popupEnabled no longer exists). Restored when the tool deactivates. */
+    /** Popup suppression while a map tool is active. The prior popup state is
+     *  saved and put back when the tool deactivates: popups are only turned back
+     *  on if they were on before, never forced on (see lib/map-utils). */
     syncPopup(suppress: boolean): void {
-        const jmv = this.jimuMapView
-        if (!jmv) return
-        try {
-            if (suppress) {
-                ; (jmv as any).disableClickOpenPopup?.()
-                    ; (jmv as any).closePopup?.()
-            } else {
-                ; (jmv as any).enableClickOpenPopup?.()
-            }
-        } catch (e) { /* older ExB versions lack these methods */ }
+        if (suppress) this.popupGuard.suppress(this.jimuMapView)
+        else this.popupGuard.restore()
     }
 
     /** Central sync for map interaction state: SVM arming, cursor, popup suppression. */
@@ -437,6 +439,14 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
     }
 
     removeMapArtifacts(): void {
+        // stop anything still running against the old map: snapping queries,
+        // the Edit traverse lookup and a zoom in progress
+        this.mapAbort.abort()
+        this.mapAbort = new AbortController()
+        this.editAbort?.abort()
+        this.editAbort = null
+        this.zoomAbort?.abort()
+        this.zoomAbort = null
         this.clickHandle?.remove()
         this.clickHandle = null
         this.dragHandle?.remove()
@@ -445,7 +455,7 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
             try { this.snapSVM.destroy() } catch (e) { /* ignore */ }
             this.snapSVM = null
         }
-        this.syncPopup(false) // never leave popups suppressed
+        this.syncPopup(false) // never leave popups suppressed; restores the prior state
         if (this.jimuMapView?.view) {
             if (this.linesLayer) this.jimuMapView.view.map.remove(this.linesLayer)
             if (this.pointsLayer) this.jimuMapView.view.map.remove(this.pointsLayer)
@@ -468,13 +478,16 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
         // startPoint/digitize/rotationPoint are handled by the snapping SketchViewModel
         // when available; this click path is the fallback for environments without it.
         if (this.snapSVM && mode !== 'editSelect') return
+        const signal = this.mapAbort.signal // aborted if the map changes or the widget closes
         const clicked4326 = await geo.getProjectedGeometry(evt.mapPoint, WGS84) as Point
         if (mode === 'startPoint') {
             const snapped = await this.snapToConfiguredLayers(evt.mapPoint)
+            if (signal.aborted) return
             this.startPoint4326 = snapped ?? clicked4326
             this.setState({ startPointSet: true, mapClickMode: 'digitize' }, () => { void this.redraw(true) })
         } else if (mode === 'digitize') {
             const snapped = await this.snapToConfiguredLayers(evt.mapPoint)
+            if (signal.aborted) return
             this.addDigitizedLine(snapped ?? clicked4326)
         } else if (mode === 'rotationPoint') {
             this.setRotationPointFromClick(clicked4326)
@@ -492,6 +505,7 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
         const tolerance = (this.props.config.snappingTolerance ?? 15) * view.resolution
         let best: { x: number, y: number } = null
         let bestDist = Infinity
+        const signal = this.mapAbort.signal
 
         const consider = (x: number, y: number): void => {
             const d = Math.sqrt((x - clickedMapPoint.x) ** 2 + (y - clickedMapPoint.y) ** 2)
@@ -511,7 +525,7 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
                 q.spatialRelationship = 'intersects'
                 q.returnGeometry = true
                 q.outSpatialReference = view.spatialReference
-                const fs = await layer.queryFeatures(q)
+                const fs = await layer.queryFeatures(q, { signal } as any)
                 for (const f of fs.features) {
                     const g: any = f.geometry
                     if (!g) continue
@@ -846,7 +860,14 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
 
         if (forceZoom && this.effectiveStart4326) {
             const projectedStart = await geo.getProjectedGeometry(this.effectiveStart4326, mapSR)
-            void view.goTo({ target: projectedStart, scale: Math.min(view.scale, 2500) }).catch(() => { })
+            // a newer zoom replaces an older one; no animation when the person has
+            // asked for reduced motion
+            this.zoomAbort?.abort()
+            this.zoomAbort = new AbortController()
+            void (view as any).goTo(
+                { target: projectedStart, scale: Math.min(view.scale, 2500) },
+                { signal: this.zoomAbort.signal, animate: !prefersReducedMotion() }
+            ).catch(() => { })
         }
     }
 
@@ -871,18 +892,32 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
     // ------------------------------------------------------------ edit traverse
 
     async loadTraverseFromLines(clickedMapPoint: Point): Promise<void> {
+        // a second click replaces the first: cancel the lookup still running
+        this.editAbort?.abort()
+        const abort = new AbortController()
+        this.editAbort = abort
+        const signal = abort.signal
         const lineLayer = await this.resolveLayer(this.props.config.lineLayerDsId)
+        if (signal.aborted) return
         if (!lineLayer) {
             this.setState({ message: { text: this.nls('noLineLayer'), type: 'error' } })
             return
         }
         const polygonLayer = await this.resolveLayer(this.props.config.polygonLayerDsId)
+        if (signal.aborted || !this.jimuMapView?.view) return
         const view = this.jimuMapView.view
         const tolerance = this.props.config.snappingTolerance * view.resolution
 
         // full parcel selection: polygon footprint for closed parcels, connectivity
         // walk for unclosed boundaries; lines come back chained end-to-start
-        const selection = await selectParcelAtPoint(clickedMapPoint, tolerance, lineLayer, polygonLayer)
+        let selection: Awaited<ReturnType<typeof selectParcelAtPoint>>
+        try {
+            selection = await selectParcelAtPoint(clickedMapPoint, tolerance, lineLayer, polygonLayer, signal)
+        } catch (e) {
+            if (isAbortError(e) || signal.aborted) return // cancelled, not a failure
+            throw e
+        }
+        if (signal.aborted) return
         if (!selection.lineFeatures.length) {
             this.setState({ message: { text: this.nls('noLinesAtClick'), type: 'error' } })
             return
@@ -913,6 +948,7 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
                 start = await geo.getProjectedGeometry(firstVertex, WGS84) as Point
             }
         }
+        if (signal.aborted) return
         if (!items.length || !start) {
             // Lines were found but none carried usable values: almost always a field
             // mapping that does not match this layer. Name the fields instead of the
@@ -1448,6 +1484,8 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
 
     clearAll = (): void => {
         this.beacon?.action('clear')
+        this.editAbort?.abort() // Clear also stops an Edit traverse lookup in progress
+        this.editAbort = null
         this.startPoint4326 = null
         this.effectiveStart4326 = null
         this.rotationAnchor4326 = null

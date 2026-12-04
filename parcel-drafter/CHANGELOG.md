@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 1.8.8 (2026-12-04)
+
+Checked against Esri's developer guidance for the ArcGIS Maps SDK for JavaScript 5.2.0, the version Experience Builder 1.22 ships.
+
+- Fixed: map popups are put back the way they were found. The widget turns popups off while a map tool is active and used to turn them on again afterwards no matter what, which switched popups on in apps where the author had turned them off. It now remembers the prior state and only restores it.
+- Changed: the Edit traverse lookup and the snapping queries can be cancelled. A second click replaces the first lookup, and Clear, changing the map or closing the widget stops requests still running. A cancelled request is not reported as an error.
+- Changed: the zoom to the start point is cancelled by a newer zoom and does not animate when the system is set to reduce motion.
+- Docs: README names Developer Edition 1.22.
+- No change needed: no deprecated Esri widgets, queries start from `createQuery()`, geometry work uses the geometry operators, icon buttons have names, no keys or secrets are saved in the app.
+
 ## 1.8.7 (2026-12-03)
 
 - Fixed: Edit traverse could report "No parcel lines with the configured fields were found" when clicking a saved line. The widget sent the click with a search distance and relied on the server to widen it; some enterprise geodatabase feature services ignore that distance, so a click slightly off the line found nothing. It now searches with a small box around the click, which every service handles. The same change applies to snapping the start point to the configured layers.

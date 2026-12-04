@@ -19,7 +19,7 @@ body:
     attributes:
       label: Experience Builder version
       description: Developer Edition version, or the build your portal reports
-      placeholder: "1.21 Developer Edition"
+      placeholder: "1.22 Developer Edition"
     validations:
       required: true
   - type: input

@@ -58,8 +58,8 @@ Oregon, Apache-2.0 (https://github.com/ncramer11/traverse).
 
 ## Requirements
 
-- ArcGIS Experience Builder Developer Edition 1.21 (built and tested on 1.21;
-  manifest exbVersion is 1.21.0)
+- ArcGIS Experience Builder Developer Edition 1.22 (built on 1.22, ArcGIS Maps
+  SDK for JavaScript 5.2; manifest exbVersion is 1.22.0)
 - Editable point, line, and polygon feature layers for saving traverses. The default
   field names match the Esri Parcel Drafter solution schema (Direction, Distance,
   Radius, ArcLength, LineType, and so on) and are configurable in the settings panel
@@ -143,7 +143,7 @@ is optional; unmapped fields are skipped on save.
    `your-extensions\widgets\parcel-drafter\`, never nested a second level deep
    (for example `widgets\parcel-drafter\parcel-drafter`). Nesting is the usual
    cause of a widget not registering.
-3. Start the client as usual (`npm start` in the `client` folder; on a fresh 1.21
+3. Start the client as usual (`npm start` in the `client` folder; on a fresh 1.22
    install, `pnpm ci` first per Esri's setup instructions).
 4. In Builder, add the Parcel Drafter widget to a page that contains a Map widget,
    then open the widget settings to select the map and the target layers.
@@ -226,6 +226,7 @@ points are not tracked by object id), so points are only created on first save.
 
 ## Changelog
 
+- **2026-12-04, 1.8.8**: Checked against Esri's developer guidance for the Maps SDK 5.2. Map popups are put back the way they were found instead of always being switched on, and map lookups are cancelled when a newer one starts or the widget closes.
 - **2026-12-03, 1.8.7**: Edit traverse finds saved lines on enterprise geodatabase services that ignore a search distance, and says plainly whether no lines were found or the lines hold no bearing and distance values.
 - **2026-12-03, 1.8.6**: The parcel polygon no longer fails to save when a value does not fit its field or the layer has Z values enabled, and a refused layer now shows the server's reason instead of a message about permissions.
 - **2026-12-01, 1.8.5**: Save no longer reports that no target layers are configured when they are. The widget now creates the layer data sources itself instead of relying on another widget or the map to have loaded them, and a separate message covers layers that are configured but cannot be loaded.
