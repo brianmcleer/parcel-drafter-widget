@@ -234,7 +234,7 @@ points are not tracked by object id), so points are only created on first save.
 
 ## Changelog
 
-- **2026-12-23, 1.9.0**: Paste description (off by default): paste the text of a deed or plat and review the courses the widget read before adding them to the traverse. First test suite (`node --test "tests/*.test.cjs"`).
+- **2026-12-23, 1.9.1**: Paste description (off by default): paste the text of a deed or plat and review the courses the widget read before adding them to the traverse. First test suite (`node --test "tests/*.test.cjs"`).
 - **2026-12-04, 1.8.8**: Checked against Esri's developer guidance for the Maps SDK 5.2. Map popups are put back the way they were found instead of always being switched on, and map lookups are cancelled when a newer one starts or the widget closes.
 - **2026-12-03, 1.8.7**: Edit traverse finds saved lines on enterprise geodatabase services that ignore a search distance, and says plainly whether no lines were found or the lines hold no bearing and distance values.
 - **2026-12-03, 1.8.6**: The parcel polygon no longer fails to save when a value does not fit its field or the layer has Z values enabled, and a refused layer now shows the server's reason instead of a message about permissions.
