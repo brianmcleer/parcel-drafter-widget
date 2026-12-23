@@ -74,6 +74,9 @@ System.register([], function (e) {
         loadingFields: "正在装入层字段...",
         help: "帮助",
         showHelpGuide: "显示帮助指南",
+        settingEntry: "Entry",
+        pasteDescriptionEnabled: "Paste a legal description",
+        pasteDescriptionEnabledTip: "Adds a Paste description button. People paste the text of a deed or plat, the widget reads the courses, and they check the list before anything is added. Off by default.",
         showTheQuestionMarkButtonThat: "显示打开部件帮助指南的问题标记按钮"
       })
     }

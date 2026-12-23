@@ -30,6 +30,7 @@ import { InfoNote } from './components/ui-helpers'
 import { PlanSettingsPanel } from './components/plan-settings'
 import { MiscloseDetailsPanel } from './components/misclose-details'
 import { ParcelTools } from './components/parcel-tools'
+import { PasteDescription, type AcceptedCourse } from './components/paste-description'
 import { saveTraverse, type EditSession } from './lib/save-utils'
 import { selectParcelAtPoint, boxAround } from './lib/edit-utils'
 import { PopupGuard, isAbortError, prefersReducedMotion } from './lib/map-utils'
@@ -129,6 +130,8 @@ interface State {
     currentLineType: number
     helpOpen: boolean
     showFirstRunHint: boolean
+    /** The paste a legal description panel is open (only reachable when the builder turned the feature on). */
+    pasteOpen: boolean
 }
 
 export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>, State> {
@@ -198,7 +201,8 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
             saving: false,
             currentLineType: this.getDefaultLineTypeCode(props.config),
             helpOpen: false,
-            showFirstRunHint: !this.readHintDismissed(props.id)
+            showFirstRunHint: !this.readHintDismissed(props.id),
+            pasteOpen: false
         }
     }
 
@@ -232,8 +236,39 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
         return {
             pointLayer: !!config.pointLayerDsId,
             lineLayer: !!config.lineLayerDsId,
-            polygonLayer: !!config.polygonLayerDsId
+            polygonLayer: !!config.polygonLayerDsId,
+            pasteDescription: this.pasteEnabled()
         }
+    }
+
+    /** Paste a legal description is off unless the builder turned it on. */
+    pasteEnabled (): boolean {
+        return this.props.config?.pasteDescriptionEnabled === true
+    }
+
+    /** Add the courses ticked in the review table to the end of the traverse. Courses
+     *  before the Point of Beginning get the connection line type; the rest get the
+     *  line type chosen for new rows. A course the grid refuses is skipped and counted. */
+    onPasteAdd = (courses: AcceptedCourse[], statedArea: { value: number, unit: string } | null): void => {
+        const boundaryType = this.props.config.boundaryLineType
+        const tieType = this.getLineTypes().find(lt => lt.type !== boundaryType)?.type ?? this.state.currentLineType
+        const added: TraverseItem[] = []
+        let refused = 0
+        for (const c of courses) {
+            const item = this.buildItem(c.bearing, c.distance, c.radius, c.isTie ? tieType : this.state.currentLineType)
+            if (typeof item === 'string') refused++
+            else added.push(item)
+        }
+        this.beacon?.action('paste-description')
+        const text = refused > 0
+            ? __t('pasteAddedSomeRefused', { count: added.length, refused })
+            : __t('pasteAdded', { count: added.length })
+        this.setState({
+            items: [...this.state.items, ...added],
+            pasteOpen: false,
+            statedArea: this.state.statedArea === '' && statedArea ? `${statedArea.value} ${statedArea.unit}` : this.state.statedArea,
+            message: { text, type: refused > 0 || added.length === 0 ? 'error' : 'success' }
+        }, () => { void this.redraw(true) })
     }
 
     /** Default line type code from config (the entry marked isDefault, falling back
@@ -1498,6 +1533,7 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
         this.snapScratchLayer?.removeAll()
         this.dragStart = null
         this.setState({
+            pasteOpen: false,
             items: [],
             startPointSet: false,
             misclose: null,
@@ -1669,6 +1705,23 @@ export default class Widget extends React.PureComponent<AllWidgetProps<IMConfig>
 
                         {state.startPointSet && (
                             <div>
+                                {this.pasteEnabled() && !state.pasteOpen && (
+                                    <div className='pd-toolbar'>
+                                        <Tooltip title={strings.pasteOpenTip}>
+                                            <Button size='sm' type='secondary' onClick={() => { this.setState({ pasteOpen: true, message: null }) }}>
+                                                {strings.pasteOpen}
+                                            </Button>
+                                        </Tooltip>
+                                    </div>
+                                )}
+                                {this.pasteEnabled() && state.pasteOpen && (
+                                    <PasteDescription
+                                        planSettings={state.planSettings}
+                                        t={__t}
+                                        onAdd={this.onPasteAdd}
+                                        onCancel={() => { this.setState({ pasteOpen: false }) }}
+                                    />
+                                )}
                                 <TraverseGrid
                                     items={state.items}
                                     lineTypes={this.getLineTypes()}

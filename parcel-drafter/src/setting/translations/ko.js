@@ -74,6 +74,9 @@ System.register([], function (e) {
         loadingFields: "적재 층 필드 ...",
         help: "도움말",
         showHelpGuide: "공지사항",
+        settingEntry: "Entry",
+        pasteDescriptionEnabled: "Paste a legal description",
+        pasteDescriptionEnabledTip: "Adds a Paste description button. People paste the text of a deed or plat, the widget reads the courses, and they check the list before anything is added. Off by default.",
         showTheQuestionMarkButtonThat: "위젯 도움말 가이드를 열 수있는 질문 표시 버튼"
       })
     }

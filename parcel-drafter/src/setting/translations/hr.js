@@ -74,6 +74,9 @@ System.register([], function (e) {
         loadingFields: "Učitavanje polja slojeva...",
         help: "Pomoć",
         showHelpGuide: "Prikaži vodič pomoći",
+        settingEntry: "Entry",
+        pasteDescriptionEnabled: "Paste a legal description",
+        pasteDescriptionEnabledTip: "Adds a Paste description button. People paste the text of a deed or plat, the widget reads the courses, and they check the list before anything is added. Off by default.",
         showTheQuestionMarkButtonThat: "Prikaži gumb s upitnikom koji otvara vodič za pomoć widgetu"
       })
     }

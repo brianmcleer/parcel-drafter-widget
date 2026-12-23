@@ -74,6 +74,9 @@ System.register([], function (e) {
         loadingFields: "Načítavam vrstvy...",
         help: "Pomocník",
         showHelpGuide: "Zobraziť návod na pomoc",
+        settingEntry: "Entry",
+        pasteDescriptionEnabled: "Paste a legal description",
+        pasteDescriptionEnabledTip: "Adds a Paste description button. People paste the text of a deed or plat, the widget reads the courses, and they check the list before anything is added. Off by default.",
         showTheQuestionMarkButtonThat: "Zobraziť tlačidlo otázniku, ktoré otvorí sprievodcu pomocníkom"
       })
     }

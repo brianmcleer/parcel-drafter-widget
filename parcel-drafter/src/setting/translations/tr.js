@@ -74,6 +74,9 @@ System.register([], function (e) {
         loadingFields: "Yükleme tabaka alanları...",
         help: "Yardım",
         showHelpGuide: "Yardım kılavuzunu göster",
+        settingEntry: "Entry",
+        pasteDescriptionEnabled: "Paste a legal description",
+        pasteDescriptionEnabledTip: "Adds a Paste description button. People paste the text of a deed or plat, the widget reads the courses, and they check the list before anything is added. Off by default.",
         showTheQuestionMarkButtonThat: "Widget'ı açan soru işaret düğmesine göster"
       })
     }

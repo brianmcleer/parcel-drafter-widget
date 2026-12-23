@@ -74,6 +74,9 @@ System.register([], function (e) {
         loadingFields: "Cargando campos de capa...",
         help: "Ayuda",
         showHelpGuide: "Mostrar guía de ayuda",
+        settingEntry: "Entry",
+        pasteDescriptionEnabled: "Paste a legal description",
+        pasteDescriptionEnabledTip: "Adds a Paste description button. People paste the text of a deed or plat, the widget reads the courses, and they check the list before anything is added. Off by default.",
         showTheQuestionMarkButtonThat: "Mostrar el botón de la marca de preguntas que abre el widget guía de ayuda"
       })
     }

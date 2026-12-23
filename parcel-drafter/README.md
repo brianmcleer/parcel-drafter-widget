@@ -28,6 +28,14 @@ Oregon, Apache-2.0 (https://github.com/ncramer11/traverse).
   surveyor units convert to meters on entry
 - Bearings paste directly from record documents: degree, minute, and second
   symbols normalize automatically (N45°30'00"E parses the same as N45-30-00E)
+- Paste a legal description (optional, off by default; turn it on under Entry in
+  the settings): paste the text of a deed or plat and the widget reads the
+  courses into a review list. Each course is marked Ready, Check (an assumption
+  was made, and the list says which) or Type by hand. Reads quadrant bearings in
+  symbols, words or dashes, due north/south/east/west calls, feet, meters,
+  chains, rods, poles, links and varas, curves with radius, arc, chord, chord
+  bearing or central angle, and the tie from "Commencing" to the Point of
+  Beginning. Nothing is added until the person ticks the courses and presses Add
 - Draft metes and bounds legal description export following AH 215 conventions:
   commencement tie, Point of Beginning, thence courses, curve radius/arc/chord
   language, and closing acreage statement (draft only, staff review required)
@@ -226,6 +234,7 @@ points are not tracked by object id), so points are only created on first save.
 
 ## Changelog
 
+- **2026-12-23, 1.9.0**: Paste description (off by default): paste the text of a deed or plat and review the courses the widget read before adding them to the traverse. First test suite (`node --test "tests/*.test.cjs"`).
 - **2026-12-04, 1.8.8**: Checked against Esri's developer guidance for the Maps SDK 5.2. Map popups are put back the way they were found instead of always being switched on, and map lookups are cancelled when a newer one starts or the widget closes.
 - **2026-12-03, 1.8.7**: Edit traverse finds saved lines on enterprise geodatabase services that ignore a search distance, and says plainly whether no lines were found or the lines hold no bearing and distance values.
 - **2026-12-03, 1.8.6**: The parcel polygon no longer fails to save when a value does not fit its field or the layer has Z values enabled, and a refused layer now shows the server's reason instead of a message about permissions.

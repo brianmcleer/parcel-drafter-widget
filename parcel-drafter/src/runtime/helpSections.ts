@@ -10,6 +10,8 @@ export interface HelpFeatures {
   pointLayer: boolean
   lineLayer: boolean
   polygonLayer: boolean
+  /** The builder turned on Paste description. */
+  pasteDescription: boolean
 }
 
 type T = (id: string, values?: Record<string, string>) => string
@@ -47,6 +49,14 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
       intro: t('helpEnterIntro'),
       body: [t('helpEnterFormats'), t('helpEnterShortcuts'), t('helpEnterNumpad'), t('helpEnterLineType'), t('helpEnterRows')]
     },
+    ...(f.pasteDescription
+      ? [{
+          key: 'paste',
+          icon: 'paste',
+          title: t('helpPasteTitle'),
+          body: [t('helpPaste1'), t('helpPaste2'), t('helpPaste3'), t('helpPaste4')]
+        }]
+      : []),
     {
       key: 'draw',
       icon: 'map',
@@ -84,6 +94,7 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
         ...when(f.lineLayer, 'helpTroubleEditNothing'),
         ...when(anyLayer, 'helpTroubleFields'),
         ...when(anyLayer, 'helpTroubleSaveFailed'),
+        ...when(f.pasteDescription, 'helpTroublePaste'),
         t('helpTroubleNoClicks'),
         t('helpTroubleContact')
       ]

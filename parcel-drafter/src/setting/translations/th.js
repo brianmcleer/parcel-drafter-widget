@@ -74,6 +74,9 @@ System.register([], function (e) {
         loadingFields: "กําลังโหลดช่องข้อมูลเลเยอร์...",
         help: "ตัวช่วย",
         showHelpGuide: "แสดงคําแนะนํา",
+        settingEntry: "Entry",
+        pasteDescriptionEnabled: "Paste a legal description",
+        pasteDescriptionEnabledTip: "Adds a Paste description button. People paste the text of a deed or plat, the widget reads the courses, and they check the list before anything is added. Off by default.",
         showTheQuestionMarkButtonThat: "แสดงปุ่ม เครื่องหมายคําถามที่เปิดวิดเจ็ตคําแนะนํา"
       })
     }

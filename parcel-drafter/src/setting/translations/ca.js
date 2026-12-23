@@ -74,6 +74,9 @@ System.register([], function (e) {
         loadingFields: "S' estan carregant els camps de la capa...",
         help: "Ajuda",
         showHelpGuide: "Mostra la guia d' ajuda",
+        settingEntry: "Entry",
+        pasteDescriptionEnabled: "Paste a legal description",
+        pasteDescriptionEnabledTip: "Adds a Paste description button. People paste the text of a deed or plat, the widget reads the courses, and they check the list before anything is added. Off by default.",
         showTheQuestionMarkButtonThat: "Mostra el botó Pregunta- marca que obre la guia d' ajuda de l' estri"
       })
     }

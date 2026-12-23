@@ -74,6 +74,9 @@ System.register([], function (e) {
         loadingFields: "Nahrávám vrstvená pole...",
         help: "Nápověda",
         showHelpGuide: "Zobrazit nápovědu",
+        settingEntry: "Entry",
+        pasteDescriptionEnabled: "Paste a legal description",
+        pasteDescriptionEnabledTip: "Adds a Paste description button. People paste the text of a deed or plat, the widget reads the courses, and they check the list before anything is added. Off by default.",
         showTheQuestionMarkButtonThat: "Zobrazit tlačítko question- mark, které otevře nápovědu widget"
       })
     }

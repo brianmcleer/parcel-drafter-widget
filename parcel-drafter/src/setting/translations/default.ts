@@ -78,5 +78,8 @@ export default {
   loadingFields: 'Loading layer fields...',
   help: 'Help',
   showHelpGuide: 'Show help guide',
+  settingEntry: 'Entry',
+  pasteDescriptionEnabled: 'Paste a legal description',
+  pasteDescriptionEnabledTip: 'Adds a Paste description button. People paste the text of a deed or plat, the widget reads the courses, and they check the list before anything is added. Off by default.',
   showTheQuestionMarkButtonThat: 'Show the question-mark button that opens the widget help guide'
 }

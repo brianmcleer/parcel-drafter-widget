@@ -42,6 +42,9 @@ export interface Config {
   /** Show the question-mark button that opens the help guide. Undefined means on,
    *  so apps configured before this setting existed keep their help button. */
   showHelp?: boolean
+  /** Show the Paste description button, which reads a pasted metes and bounds
+   *  description into courses for review. Off unless set to true. */
+  pasteDescriptionEnabled?: boolean
   startOrRotationSymbol: any
   pointSymbol: any
   lineTypes: LineTypeConfig[]

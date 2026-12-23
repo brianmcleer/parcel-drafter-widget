@@ -2,6 +2,17 @@
 
 Newest first.
 
+## 1.9.0 (2026-12-23)
+
+- New (off by default): Paste description. Turn on **Paste a legal description** under Entry in the settings and a Paste description button appears above the grid. Paste the text of a deed or plat, press Read description, and the courses are listed for review as Ready, Check or Type by hand. Check means an assumption was made (a direction word with no angle, no unit written, a chord or arc worked out from the other, a curve side taken from the turn), and the list says which. Ticked courses are added to the end of the traverse; courses before the Point of Beginning are added as connection lines. A stated area in the text fills the stated area box when it is empty.
+- The reader handles quadrant bearings written with symbols, words or dashes, decimal degrees, chains with links, rods, poles, links and varas, curves given by radius with arc, chord, chord bearing or central angle (including plat style R=, L=, CB=, CH=), and tangent curves with no chord bearing. It does not guess at calls with no bearing ("along the fence"); those are listed for typing by hand.
+- Notes for a course are shown on their own full-width row under it, so they read as sentences in a narrow panel.
+- Seen in a running app (EB 1.22, Chrome): a six-course description read as 3 ready, 2 to check and 1 to type by hand, and Add put 5 courses in the grid.
+- Help guide: a Pasting a legal description section and a troubleshooting line, shown only when the setting is on.
+- Tests: the widget has its first test suite, 25 tests for the reader, the help guide and the off-by-default setting. Run from the widget folder with `node --test "tests/*.test.cjs"`.
+- Apps already built are unchanged until the setting is turned on.
+- Translations: the new text is English until the next `exb-i18n sync`.
+
 ## 1.8.8 (2026-12-04)
 
 Checked against Esri's developer guidance for the ArcGIS Maps SDK for JavaScript 5.2.0, the version Experience Builder 1.22 ships.
